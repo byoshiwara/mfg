@@ -8,19 +8,19 @@
 <p>In this section, we introduce a new mathematical tool called a <term>logarithm</term>, which will help us solve exponential equations.</p>
 
 <p>Suppose that a colony of bacteria doubles in size every day. If the colony starts with <m>50</m> bacteria, how long will it be before there are <m>800</m> bacteria? We answered questions of this type in <xref ref="Exponential-Functions" text="type-global"/> by writing and solving an exponential equation. The function
-	<me>P(t) = 50 \cdot 2^t</me>
+	<md><mrow>P(t) = 50 \cdot 2^t</mrow></md>
 gives the number of bacteria present on day <m>t</m>, so we must solve the equation
-	<me>800 = 50 \cdot 2^t</me>
+	<md><mrow>800 = 50 \cdot 2^t</mrow></md>
 Dividing both sides by 50 yields
-	<me>16 = 2^t</me>
+	<md><mrow>16 = 2^t</mrow></md>
 The solution of this equation is the answer to the following question:</p> 
 	<p>To what power must we raise <m>2</m> in order to get <m>16</m>?</p>
 
 <p>The value of <m>t</m> that solves the equation is called the <term>base</term> <m>2</m> <term>logarithm</term><idx>logarithm</idx> of <m>16</m>. Because <m>2^4 = 16</m>, the base <m>2</m> logarithm of <m>16</m> is <m>4</m>. We write this as
-	<me>\log_{2}(16) = 4</me>
+	<md><mrow>\log_{2}(16) = 4</mrow></md>
 In other words, we solve an exponential equation by computing a logarithm. You can check that <m>t = \alert{4}</m>
 	solves the problem stated above:
-	<me>P(\alert{4}) = 50 \cdot 2^{\alert{4}}= 800</me></p>
+	<md><mrow>P(\alert{4}) = 50 \cdot 2^{\alert{4}}= 800</mrow></md></p>
 
 <p>Thus, the unknown exponent is called a logarithm. In general, for positive values of <m>b</m> and <m>x</m>, we make the following definition.</p>
 
@@ -44,7 +44,7 @@ In other words, we solve an exponential equation by computing a logarithm. You c
 
 <solution><p><ol marker="a.">
     <li><p>To evaluate <m>\log_3 (9)</m>, we ask what exponent on base <m>3</m> will produce <m>9</m>. Or, 3 to what power equals 9? The exponent we need is <m>\alert{2}</m>, so
-        <me>\log_3 (9)  = \alert{2} ~~~ \text{because} ~~~ 3^{\alert{2}}  = 9</me>
+        <md><mrow>\log_3 (9)  = \alert{2} ~~~ \text{because} ~~~ 3^{\alert{2}}  = 9</mrow></md>
     We use similar reasoning to compute the other logarithms.</p></li>
     <li><p><m>\log_5(125) = \alert{3}~~ \text{ because } ~~5^{\alert{3}} = 125</m></p></li>
     <li><p><m>\log_4(\dfrac{1}{16})= \alert{-2} ~~\text{ because } ~~4^{\alert{-2}} = \dfrac{1}{16}</m></p></li>
@@ -118,7 +118,7 @@ In other words, we solve an exponential equation by computing a logarithm. You c
 
 <assemblage><title>Logarithms and Exponents: Conversion Equations</title>
 <p>If <m>b \gt 0</m>, <m>b\ne 1</m>, and <m>x \gt 0</m>,
-	<me>\blert{y = \log_b (x)}~~~ \text{ if and only if }~~~ \blert{ x = b^y}</me>
+	<md><mrow>\blert{y = \log_b (x)}~~~ \text{ if and only if }~~~ \blert{ x = b^y}</mrow></md>
 </p></assemblage>
 
 <p>In other words, the logarithm, <m>y</m>, is the same as the <em>exponent</em> in <m>x = b^y</m>. We see again that <em>a logarithm is an exponent</em>; it is the exponent to which <m>b</m> must be raised to yield <m>x</m>.</p> 
@@ -129,11 +129,11 @@ In other words, we solve an exponential equation by computing a logarithm. You c
 For any base <m>b \gt 0, b\ne 1</m>,</p>
 
 <assemblage><title>Some Useful Logarithms</title>
-<p><!--*****--><me>\begin{aligned}[t]
+<p><!--*****--><md><mrow>\begin{aligned}[t]
 	               \log_b (b) \amp = 1~~~ \text{ because } ~~~b^1 = b \\
 	               \log_b (1) \amp = 0 ~~~ \text{ because } ~~~b^0 = 1 \\
 	               \log_b(b^x) \amp = x~~~ \text{ because } ~~~b^x = b^x
-	               \end{aligned}</me><!--*****-->
+	               \end{aligned}</mrow></md><!--*****-->
 </p></assemblage>
 
 <example xml:id="example-useful-logarithms"><statement><p><ol marker="a." cols="3">
@@ -209,15 +209,15 @@ For any base <m>b \gt 0, b\ne 1</m>,</p>
 <subsection><title>Using the Conversion Equations</title>
 
 <p>We use logarithms to solve exponential equations, just as we use square roots to solve quadratic equations. Consider the two equations
-	<me>x^2 = 25 ~~~~ \text{ and } ~~~~ 2^x = 8</me>
+	<md><mrow>x^2 = 25 ~~~~ \text{ and } ~~~~ 2^x = 8</mrow></md>
 We solve the first equation by taking a square root, and we solve the second equation by computing a logarithm:
-	<me>x = \pm\sqrt{25} = \pm 5 ~~~~ \text{ and } ~~~~ x = \log_{2}(8) = 3</me>
+	<md><mrow>x = \pm\sqrt{25} = \pm 5 ~~~~ \text{ and } ~~~~ x = \log_{2}(8) = 3</mrow></md>
 The operation of taking a base <m>b</m> logarithm is the inverse operation for raising the base <m>b</m> to a power, just as extracting square roots is the inverse of squaring a number.</p>
 
 <p>Every exponential equation can be rewritten in logarithmic form by using the conversion equations. Thus,
-	<me>3 = \log_{2}(8)~~~~ \text{ and }~~~~ 8 = 2^3</me>
+	<md><mrow>3 = \log_{2}(8)~~~~ \text{ and }~~~~ 8 = 2^3</mrow></md>
 are equivalent statements, just as
-	<me>5 = \sqrt{25}~~~~ \text{ and }~~~~ 25 = 5^2</me>
+	<md><mrow>5 = \sqrt{25}~~~~ \text{ and }~~~~ 25 = 5^2</mrow></md>
 are equivalent statements. Rewriting an equation in logarithmic form is a basic  strategy for finding its solution.</p>
 
 <exercise component="webwork"><title>QuickCheck 3</title>
@@ -330,12 +330,12 @@ are equivalent statements. Rewriting an equation in logarithmic form is a basic 
 <subsection><title>Approximating Logarithms</title>
 
 <p>Suppose we would like to solve the equation
-	<me>2^x = 26</me>
+	<md><mrow>2^x = 26</mrow></md>
 The solution of this equation is <m>x = \log_{2}(26)</m>, but can we find a decimal approximation for this value? There is no integer power of <m>2</m> that equals <m>26</m>, because
-	<!--*****--><me>\begin{aligned}[t]
+	<!--*****--><md><mrow>\begin{aligned}[t]
 	               2^4 \amp = 16 \\
 	               \text{and }~~~~ 2^5 \amp = 32
-	               \end{aligned}</me><!--*****--> 
+	               \end{aligned}</mrow></md><!--*****--> 
 Thus, <m>\log_{2}(26)</m> must be between <m>4</m> and <m>5</m>. We can use trial and error to find the value of <m>\log_{2}(26)</m> to the nearest tenth. Use your calculator to make a table of values for <m>y = 2^x</m>, starting with <m>x = 4</m> and using increments of <m>0.1</m>.</p>
 
 <tabular halign="center" right="minor" left="minor" bottom="minor"><col top="minor" /><col top="minor" /><col top="none"/>
@@ -386,7 +386,7 @@ Thus, <m>\log_{2}(26)</m> must be between <m>4</m> and <m>5</m>. We can use tria
 
 <solution><p>If <m>\log_{3}(7)=x</m>, then <m>3^x = 7</m>. We will use the graph of <m>y = 3^x</m> to approximate a solution to <m>3^x = 7</m>.</p>
 <p> We graph <m>Y_1 =3</m><kbd>^</kbd> X and <m>Y_2 = 7</m> in the standard window (<kbd>ZOOM</kbd> 6) to obtain the graph shown below. Next we activate the intersect feature to find that the two graphs intersect at the point <m>(1.7712437, 7)</m>. Because this point lies on the graph of <m>y = 3^x</m> , we know that
-	<me>3^{1.7712437} \approx 7~~~\text{, or }~~~ \log_{3}(7) \approx 1.7712437</me>
+	<md><mrow>3^{1.7712437} \approx 7~~~\text{, or }~~~ \log_{3}(7) \approx 1.7712437</mrow></md>
 To the nearest hundredth, <m>\log_{3}(7) \approx 1.77</m>.</p>
     <image width="45%" source="images/fig-GC-approx-log"><description>GC intersection of exponential curve and horizontal line</description></image>
 </solution></example>
@@ -439,7 +439,7 @@ To the nearest hundredth, <m>\log_{3}(7) \approx 1.77</m>.</p>
 <subsection><title>Base 10 Logarithms</title>
 
 <p>Some logarithms are used so frequently in applications that their values are programmed into scientific and graphing calculators. These are the base <m>10</m> logarithms, such as 
-	<me>\log_{10}{1000} = 3 ~~~\text{ and }~~~ \log_{10}{0.01} = -2</me>
+	<md><mrow>\log_{10}{1000} = 3 ~~~\text{ and }~~~ \log_{10}{0.01} = -2</mrow></md>
 Base <m>10</m> logarithms are called <term>common logarithms</term><idx>common logarithms</idx>, and the subscript <m>10</m> is often omitted, so that <m>\log (x)</m> (or simply <m>\log x</m>) is understood to mean <m>\log_{10}(x)</m>.</p>
 
 <exercise component="webwork"><title>QuickCheck 4</title>
@@ -496,10 +496,10 @@ Base <m>10</m> logarithms are called <term>common logarithms</term><idx>common l
 	</ol></p></solution></example>
 
 <note><p>We can check the approximations found in <xref ref="example-calculator-log" text="type-global"/> with our conversion equations. Remember that a logarithm is an exponent, and in this example the base is <m>10</m>. We find that
-	<!--*****--><me>\begin{aligned}[t]
+	<!--*****--><md><mrow>\begin{aligned}[t]
 	               \amp\amp 10^{0.81} \amp\approx 6.45654229 \\
 	               \text{and} \amp\amp 10^{2.41} \amp\approx 257.0395783
-	               \end{aligned}</me><!--*****-->
+	               \end{aligned}</mrow></md><!--*****-->
 so our approximations are reasonable, although you can see that rounding a logarithm to <m>2</m> decimal places does lose some accuracy.</p>
 	
 <p>For this reason, <em>rounding logarithms to <m>4</m> decimal places is customary.</em></p></note>
@@ -557,11 +557,11 @@ so our approximations are reasonable, although you can see that rounding a logar
 <subsection><title>Solving Exponential Equations</title>
 
 <p>We can now solve any exponential equation with base <m>10</m>. For instance, to solve the equation
-	<me>16 \cdot 10^t = 360</me>, 
+	<md><mrow>16 \cdot 10^t = 360</mrow></md>, 
 we first divide both sides by <m>16</m> to obtain
-	<me>10^t = 22.5</me>
+	<md><mrow>10^t = 22.5</mrow></md>
 Then we convert the equation to logarithmic form and evaluate:
-	<me>t = \log_{10}(22.5) \approx 1.352182518</me>
+	<md><mrow>t = \log_{10}(22.5) \approx 1.352182518</mrow></md>
 To <m>4</m> decimal places, the solution is <m>1.3522</m>.</p>
 
 <p>To solve exponential equations involving powers of 10, we can use the following steps.</p>
@@ -572,14 +572,14 @@ To <m>4</m> decimal places, the solution is <m>1.3522</m>.</p>
 </statement>
 
 <solution><p>First, we isolate the power of <m>10</m>: We subtract <m>95</m> from both sides of the equation and divide by <m>-15</m> to obtain
-	<!--*****--><me>\begin{aligned}[t]
+	<!--*****--><md><mrow>\begin{aligned}[t]
 	               -57 \amp = -15 \cdot 10^{0.4x} \amp\amp \blert{\text{Divide by }{-15}.} \\
 	               3.8 \amp = 10^{0.4x}
-	               \end{aligned}</me><!--*****-->
+	               \end{aligned}</mrow></md><!--*****-->
 Next, we convert the equation to logarithmic form as
-	<me>\log_{10}(3.8) = 0.4x</me>
+	<md><mrow>\log_{10}(3.8) = 0.4x</mrow></md>
 Solving for <m>x</m> yields
-	<me>\frac{\log_{10}(3.8)}{0.4}= x</me>
+	<md><mrow>\frac{\log_{10}(3.8)}{0.4}= x</mrow></md>
 We can evaluate this expression on the calculator by entering</p>
 
 <p><kbd>LOG</kbd> <m>3.8</m> <kbd>)</kbd> <kbd>÷</kbd> <m>0.4</m> <kbd>ENTER</kbd></p>
@@ -662,17 +662,17 @@ We can evaluate this expression on the calculator by entering</p>
 To answer the first question, we evaluate the function <m>P(t)</m> at the appropriate value. To answer the second question, we must solve an exponential equation, and this usually involves logarithms.</p>
 
 <example xml:id="example-tractor-depreciates"><statement><p>The value of a large tractor originally worth $<m>30,000</m> depreciates exponentially according to the formula 
-    <me>V(t) = 30,000(10)^{-0.04t}</me> 
+    <md><mrow>V(t) = 30,000(10)^{-0.04t}</mrow></md> 
 where <m>t</m> is in years. When will the tractor be worth half its original value?</p></statement>
 
 <solution><p>We want to find the value of <m>t</m> for which <m>V(t) = 15,000</m>. That is, we want to solve the equation
-	<me>15,000 = 30,000(10)^{-0.04t}</me>
+	<md><mrow>15,000 = 30,000(10)^{-0.04t}</mrow></md>
 We divide both sides by 30,000 to obtain
-	<me>0.5 = 10^{-0.04t}</me>
+	<md><mrow>0.5 = 10^{-0.04t}</mrow></md>
 We convert the equation to logarithmic form as
-	<me>\log_{10}(0.5) = -0.04t</me>
+	<md><mrow>\log_{10}(0.5) = -0.04t</mrow></md>
 and divide by <m>-0.04</m> to obtain
-	<me>\frac{\log_{10}(0.5)}{-0.04} = t </me>
+	<md><mrow>\frac{\log_{10}(0.5)}{-0.04} = t </mrow></md>
 To evaluate this expression, we key in</p>
 <p><kbd>LOG</kbd> <m>0.5</m> <kbd>)</kbd> <kbd>÷</kbd> <kbd>(-)</kbd> <m>0.04</m> <kbd>ENTER</kbd></p>
 <p>to find <m>t \approx 7.525749892</m>. The tractor will be worth $15,000 in approximately <m>7\frac{1}{2}</m> years.</p>
@@ -700,7 +700,7 @@ To evaluate this expression, we key in</p>
         </pg-code> 
         <statement>
             <p>The percentage of American homes with computers grew exponentially from 1994 to 1999. For <m>t = 0</m> in 1994, the growth law was 
-            <me>P(t) = <var name="$f"/></me> 
+            <md><mrow>P(t) = <var name="$f"/></mrow></md> 
             [Source: Los Angeles Times, August 20, 1999]<ol marker="a">
                 <li><p>What percent of American homes had computers in 1994?</p>
                 <p>Answer: <var name="$p0" width="4"/>%</p></li>
