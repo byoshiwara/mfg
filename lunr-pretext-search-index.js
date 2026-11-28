@@ -36403,7 +36403,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "8.3",
   "title": "Solving Linear Systems Using Matrices",
-  "body": " Solving Linear Systems Using Matrices   In this section, we consider a mathematical tool called a matrix matrix (plural: matrices) that has wide application in mathematics, business, science, and engineering. A matrix is a rectangular array of numbers or entries entries . These entries are ordinarily displayed in rows and columns, and the entire matrix is enclosed in brackets or parentheses. Thus, are matrices. A matrix of order order , or dimension dimension , (read \" by \") has (horizontal) rows and (vertical) columns.  The matrices above are , , and , respectively. The first matrix—in which the number of rows is equal to the number of columns—is an example of a square matrix square matrix .   Coefficient Matrix and Augmented Matrix of a System  We will use matrices to solve systems of linear equations. For a system of linear equations of the form the matrices are called the coefficient matrix coefficient matrix and the augmented matrix augmented matrix , respectively. Each row of the augmented matrix represents one of the equations of the system. For example, the augmented matrix of the system    is   and the augmented matrix of the system    is   The augmented matrix of this last system, which has all zero entries in the lower left corner (below the diagonal), is said to be in upper triangular form upper triangular form . As we saw in , it is easy to find the solution of such a system by back-substitution.  Pause and Reflect  What is the difference between a coefficient matrix and an augmented matrix?   Elementary Row Operations  The method of elimination depends on two properties of linear systems that allow us to change one system into an equivalent one, that is, one that has the same solutions as the original system.  Properties of Linear Systems   Multiplying a linear equation by a (nonzero) constant does not change its solutions. That is, any solution of the equation is also a solution of the equation  Adding (or subtracting) two linear equations does not change their common solutions. That is, any solution of the system is also a solution of the equation   These properties apply to linear systems of any size. Thus, we can perform the following operations on the equations of a system:  Multiply both sides of an equation by a nonzero real number.  Add a constant multiple of one equation to another equation.  Interchange two equations.  Because each equation of the system corresponds to a row in the augmented matrix, the three operations above correspond to three elementary row operations for the augmented matrix. We can perform one or more of these operations on a matrix without changing the solution of the system it represents.  Elementary Row Operations   Multiply the entries of any row by a nonzero real number.  Add a constant multiple of one row to another row.  Interchange two rows.   QuickCheck 1  Which of the following is not an allowed row operation?   Divide the entries in a row by a nonzero number  Add two rows together  Interchange two elements in a row  Interchange the first and last rows    and  represent equivalent systems because we can multiply each entry in the second row of by to obtain .  and  represent equivalent systems because we can interchange the first and third rows of to obtain .  and  represent equivalent systems becausewe can add times each entry of the first row of to the corresponding entry of the second row of to obtain .   Practice 1  Subtract times row 2 from row 3.     Use row operations to form an equivalent matrix with the given elements:  To obtain as the first entry in the second row, we can multiply the first row by and add the result to the second row. That is, we add to :  Practice 2  Use row operations to form an equivalent matrix with the given elements:      Use row operations on the first matrix to form an equivalent matrix in upper triangular form.  We perform the transformation in two steps. First, we obtain zeros in the lower two entries of the first column. We get these zeros by adding suitable multiples of the first row to the second and third rows: Next we obtain a zero as the second entry of the third row by adding a suitable multiple of the second row. For this matrix, we add to : The last matrix is in upper triangular form.  Practice 3  Use the suggested row operations to form an equivalent matrix in upper triangular form.  Add to .  Add to .  Multiply by .  Add to .      Matrix Reduction  We use elementary row operations to apply Gaussian reduction to the augmented matrix of a linear system. This matrix method can be used to solve linear systems of any size and is well suited for implementation by a computer program. The method has three steps.  Solving a Linear System by Matrix Reduction   Write the augmented matrix for the system.  Using elementary row operations, transform the matrix into an equivalent one in upper triangular form.  Use back-substitution to find the solution to the system.   Use matrix reduction to solve the system.  The augmented matrix is We use row operations to obtain in the first entry of the second row. The last matrix is upper triangular and corresponds to the system Now we use back-substitution to solve the system. From Equation (2), . Substitute for in Equation (1) to find The solution is the ordered pair .  Practice 4  Use matrix reduction to solve the system Follow the suggested steps:  Write the augmented matrix for the system.  Add to .  Solve the resulting system by back-substitution.    Pause and Reflect  Why do we want to put a matrix into upper triangular form?   Reducing a Matrix  Although there are many ways to reduce an augmented matrix to upper triangular form, the following two-step procedure may help you organize the row operations.  Strategy for Matrix Reduction   If the first entry in the first row is zero, interchange that row with another. Obtain zeros in the first entries of the second and third rows by adding suitable multiples of the first row to the second and third rows.  If the second entry of the second row is zero, interchange the second and third rows. Obtain a zero in the second entry of the third row by adding a suitable multiple of the second row to the third row.   If you cannot obtain nonzero entries on the diagonal, then the system does not have a unique solution; the system is either inconsistent or dependent. See Homework Problems 45 48.  QuickCheck 2  What happens if we cannot obtain nonzero entries on the diagonal?   There is no solution.  There is no unique solution.  We should reduce the matrix.  We should augment the matrix.   Use matrix reduction to solve the system.  The augmented matrix is We obtain as the first entry of the first row by multiplying each entry in the first row by . This will make it easier to obtain zeros in the first entries of the second and third rows.            Next, we obtain zeros in the first entries of the second and third rows by adding suitable multiples of the first row:       Finally, we obtain a zero in the second entry of the third row by adding to :      The system is now in upper triangular form, and we use back-substitution to find the solution. We solve the last equation to get and substitute for in the second equation to find . Finally, we substitute for and for in the first equation to find . The solution is the ordered triple .   Practice 5  Use matrix reduction to solve the system Follow the suggested steps:  Write the augmented matrix for the system.  Add (row 1) to (row 2).  Add (row 1) to (row 3).  Add (row 2) to (row 3).  Solve the resulting system by back-substitution.    It is a good idea to make the first entry in the first row equal to , as we did in , to simplify the calculations that follow. However, if that entry is zero we can interchange two rows. For example, to reduce the matrix we begin by interchanging the first and second rows to obtain We then follow the two-step procedure described above to find  QuickCheck 3  What should you do if the first entry in the first row is zero?   Interchange two columns  Interchange two rows  Add the first row to the second row  Obtain zeros below that entry    Solving Larger Systems  Systems of linear equations in business and economics may involve hundreds of linear equations and hundreds of variables. The study of airflow for aircraft design can involve systems of millions of linear equations and variables. These large systems are solved using matrix methods.  Write the augmented matrix for the system Use matrix reduction and back-substitution to solve the system.  The augmented matrix is We use row operations to put the matrix in upper triangular form. First, we add multiples of the first row to the rows below it to get s in the first column.         The second row has as its second entry, so we interchange the second and third rows to put a nonzero entry in the second column. Now we want s in the last two rows of the second column. The third row already has in the second column, so we only need to add a multiple of the second row to the fourth row.         Finally, we add a multiple of the third row to the fourth row to get 0 in the third column.         This triangular matrix corresponds to the system which we solve by back-substitution.  From the last equation, we find , and by substituting for in the third equation, we find . Next, we substitute for and for in the second equation to find , and finally, we substitute , , into the first equation to find .  The solution is the ordered four-tuple . We can verify that these values satisfy all four equations of the original system.  Our strategy for reducing augmented matrices can be generalized for larger matrices, as demonstrated in . Starting with the first row, we work our way along the diagonal, using row operations to obtain nonzero entries on the diagonal and zeros below the diagonal entry.  Practice 6  Use matrix reduction to solve the system    Reduced Row Echelon Form  The triangular matrix we obtain by row reduction is an example of row echelon form row echelon form . In a row echelon matrix,  The first nonzero entry in any row is farther to the right than the first nonzero entry in the rows above it.  The entries directly below the first nonzero entry in any row are all zeros.  Any row consisting entirely of zeros is below all rows with any nonzero entry.  If we divide each row by its leading nonzero entry, so that the leading entry is , and if we use row reduction to obtain 0's above the leading as well as below it, the resulting matrix is said to be in reduced row echelon form reduced row echelon form . This form is especially convenient because we do not have to use back-substitution to finish solving the system; we can read off the solutions directly from the matrix.  For example, you can check that the matrix corresponds to the system From this system, it is easy to read the solutions , , , and   Graphing calculators and other graphing utilitiues typically have a command for finding the reduced row echelon form of a matrix.  Solve the system by finding the reduced row echelon form of the augmented matrix.  The augmented matrix is We enter this matrix into the calculator as follows: First access the MATRIX menu by pressing 2nd  on a TI-84 or MATRX on a TI-83. You will see the menu shown in figure (a). We will use matrix [A], which is already selected, and we presss   ENTER to EDIT (or enter) the matrix, shown in figure(b).  GC windows to edit or create a matrix  We want to enter a matrix, so we press ENTER ENTER , and we see the display in figure (a) below. Now type in the first row of the matrix, pressing ENTER after each entry. The calculator automatically moves to the second row. Continue filling in the rest of the augmented matrix, as shown in figure (b).  GC windows of matrices being edited  To make sure you have entered the values correctly, press 2nd MODE to quit to the home screen, then open the matrix menu again. Press ENTER to retrieve matrix [A]; the calculator display should look like figure (a) below. To check the rest of the matrix, press the right arrow key until you see the last column, as in figure (b).  GC windows scrolling to see a matrix  Now we are ready to compute the reduced row echelon form of the matrix. Access the matrix menu again, but this time press the right arrow once to highlight MATH as shown in figure (a). Scroll down until the rref( command is highlighted, as shown in figure (b), and press ENTER .  GC windows to manipulate a matrix  Finally, enter matrix [A] after the rref( command by pressing 2nd   )  ENTER or  )  ENTER . The display should now look like figure (a) below. The last column of the matrix gives decimal approximations for the solutions.  GC windows showing rref  The calculator can also display the rational form of the solutions: Press MATH  ENTER  ENTER to see figure(b). The reduced row echelon form of the augmented matrix is thus and the solution is the ordered four-tuple . You can verify that these values satisfy each of the original four equations.   Practice 7   Find the row reduced echelon form of the augmented matrix for the system   What third degree polynomial has a graph that passes through the points , , , and ?         Section Summary  Vocabulary  Look up the definitions of new terms in the Glossary.  Matrix  Row echelon form  Upper triangular form  Coefficient matrix  Dimension  Entry  Reduced row echelon form  Elementary row operation  Augmented matrix  Square matrix  Order     CONCEPTS    We can use a matrix to represent a system of linear equations. Each row of the matrix consists of the coefficients in one of the equations of the system.  We operate on a matrix by using the elementary row operations.  Elementary Row Operations   Multiply the entries of any row by a nonzero real number.  Add a constant multiple of one row to another row.  Interchange two rows.   We can solve a linear system by matrix reduction.  Solving a Linear System by Matrix Reduction   Write the augmented matrix for the system.  Using elementary row operations, transform the matrix into an equivalent one in upper triangular form.  Use back-substitution to find the solution to the system.   Strategy for Matrix Reduction   If the first entry in the first row is zero, interchange that row with another. Obtain zeros in the first entries of the second and third rows by adding suitable multiples of the first row to the second and third rows.  If the second entry of the second row is zero, interchange the second and third rows. Obtain a zero in the second entry of the third row by adding a suitable multiple of the second row to the third row.   To reduce larger matrices, we start with the first row and work our way along the diagonal, using row operations to obtain nonzero entries on the diagonal and zeros below the diagonal entry.    STUDY QUESTIONS   What are the coefficient matrix and the augmented matrix for a system of equations?  What does it mean for a matrix to be in upper triangular form?  State the three elementary row operations.  Describe a two-step procedure for reducing a matrix to upper triangular form.  Once the matrix is in upper triangular form, how do we complete the solution of the system?  Why is the reduced row echelon form of an augmented matrix convenient for solving a system?    SKILLS Practice each skill in the Homework problems listed.  Perform elementary row operations: #1 8  Choose an elementry row operation to convert a matrix: #9 18  Solve a system by matrix reduction: #19 34  Solve a system using the reduced row echelon form of the augmented matrix: #35 40       Homework 8.3  In Problems 1 8, perform the given elementary row operation on the matrices.  Multiply by :   Multiply by :  Add to :   Add to :  Interchange and :   Interchange and :  Add to :   Add to :   In Problems 9 18, use row operations on the first matrix to form an equivalent matrix with the given entries.                  In Problems 19 26, use matrix reduction on the augmented matrix to solve the system.               In Problems 27 34, use matrix reduction on the augmented matrix to solve the system.               In Problems 35-40, solve the system by finding the reduced row echelon form of the augmented matrix.            For Problems 41 44, use a linear system of equations to find each polynomial with the given properties. Hint: The coefficients of the polynomial will be the unknowns of the system.   Find a third-degree polynomial that satisfies and .  Find a third-degree polynomial that satisfies and .        Find a third-degree polynomial that satisfies and .  Find a third-degree polynomial that satisfies and .   Find a fourth-degree polynomial that satisfies and   Find a fourth-degree polynomial that satisfies and .   Problems 45 48 consider inconsistent and dependent systems.  Suppose that the reduced row echelon form of an augmented matrix is  To what equation does the last row of the matrix correspond?  Is there a solution to the system?     No   Suppose that the reduced row echelon form of an augmented matrix is  To what equation does the third row of the matrix correspond?  Is there a solution to the system?   Suppose that the reduced row echelon form of an augmented matrix is  To what equation does the last row of the matrix correspond?  If the variables of the system are , , , and , what do you know about , , and ?  Is there more than one ordered four-tuple that makes all the equations true? ( Hint : Does the value of affect any of the equations?)      Yes (infinitely many)   Suppose that the reduced row echelon form of an augmented matrix is  To what equation does the last row of the matrix correspond?  If the variables of the system are , , , and , what do you know about and ?  Is there more than one ordered four-tuple that makes all the equations true? ( Hint : If you specify any value of , will you be able to find values of , , and that make all the equations true?)      "
+  "body": " Solving Linear Systems Using Matrices   In this section, we consider a mathematical tool called a matrix matrix (plural: matrices) that has wide application in mathematics, business, science, and engineering. A matrix is a rectangular array of numbers or entries entries . These entries are ordinarily displayed in rows and columns, and the entire matrix is enclosed in brackets or parentheses. Thus, are matrices. A matrix of order order , or dimension dimension , (read \" by \") has (horizontal) rows and (vertical) columns.  The matrices above are , , and , respectively. The first matrix—in which the number of rows is equal to the number of columns—is an example of a square matrix square matrix .   Coefficient Matrix and Augmented Matrix of a System  We will use matrices to solve systems of linear equations. For a system of linear equations of the form the matrices are called the coefficient matrix coefficient matrix and the augmented matrix augmented matrix , respectively. Each row of the augmented matrix represents one of the equations of the system. For example, the augmented matrix of the system    is   and the augmented matrix of the system    is   The augmented matrix of this last system, which has all zero entries in the lower left corner (below the diagonal), is said to be in upper triangular form upper triangular form . As we saw in , it is easy to find the solution of such a system by back-substitution.  Pause and Reflect  What is the difference between a coefficient matrix and an augmented matrix?   Elementary Row Operations  The method of elimination depends on two properties of linear systems that allow us to change one system into an equivalent one, that is, one that has the same solutions as the original system.  Properties of Linear Systems   Multiplying a linear equation by a (nonzero) constant does not change its solutions. That is, any solution of the equation is also a solution of the equation  Adding (or subtracting) two linear equations does not change their common solutions. That is, any solution of the system is also a solution of the equation   These properties apply to linear systems of any size. Thus, we can perform the following operations on the equations of a system:  Multiply both sides of an equation by a nonzero real number.  Add a constant multiple of one equation to another equation.  Interchange two equations.  Because each equation of the system corresponds to a row in the augmented matrix, the three operations above correspond to three elementary row operations for the augmented matrix. We can perform one or more of these operations on a matrix without changing the solution of the system it represents.  Elementary Row Operations   Multiply the entries of any row by a nonzero real number.  Add a constant multiple of one row to another row.  Interchange two rows.   QuickCheck 1  Which of the following is not an allowed row operation?   Divide the entries in a row by a nonzero number  Add two rows together  Interchange two elements in a row  Interchange the first and last rows    and  represent equivalent systems because we can multiply each entry in the second row of by to obtain .  and  represent equivalent systems because we can interchange the first and third rows of to obtain .  and  represent equivalent systems becausewe can add times each entry of the first row of to the corresponding entry of the second row of to obtain .   Practice 1  Subtract times row 2 from row 3.     Use row operations to form an equivalent matrix with the given elements:  To obtain as the first entry in the second row, we can multiply the first row by and add the result to the second row. That is, we add to :  Practice 2  Use row operations to form an equivalent matrix with the given elements:      Use row operations on the first matrix to form an equivalent matrix in upper triangular form.  We perform the transformation in two steps. First, we obtain zeros in the lower two entries of the first column. We get these zeros by adding suitable multiples of the first row to the second and third rows: Next we obtain a zero as the second entry of the third row by adding a suitable multiple of the second row. For this matrix, we add to : The last matrix is in upper triangular form.  Practice 3  Use the suggested row operations to form an equivalent matrix in upper triangular form.  Add to .  Add to .  Multiply by .  Add to .      Matrix Reduction  We use elementary row operations to apply Gaussian reduction to the augmented matrix of a linear system. This matrix method can be used to solve linear systems of any size and is well suited for implementation by a computer program. The method has three steps.  Solving a Linear System by Matrix Reduction   Write the augmented matrix for the system.  Using elementary row operations, transform the matrix into an equivalent one in upper triangular form.  Use back-substitution to find the solution to the system.   Use matrix reduction to solve the system.  The augmented matrix is We use row operations to obtain in the first entry of the second row. The last matrix is upper triangular and corresponds to the system Now we use back-substitution to solve the system. From Equation (2), . Substitute for in Equation (1) to find The solution is the ordered pair .  Practice 4  Use matrix reduction to solve the system Follow the suggested steps:  Write the augmented matrix for the system.  Add to .  Solve the resulting system by back-substitution.    Pause and Reflect  Why do we want to put a matrix into upper triangular form?   Reducing a Matrix  Although there are many ways to reduce an augmented matrix to upper triangular form, the following two-step procedure may help you organize the row operations.  Strategy for Matrix Reduction   If the first entry in the first row is zero, interchange that row with another. Obtain zeros in the first entries of the second and third rows by adding suitable multiples of the first row to the second and third rows.  If the second entry of the second row is zero, interchange the second and third rows. Obtain a zero in the second entry of the third row by adding a suitable multiple of the second row to the third row.   If you cannot obtain nonzero entries on the diagonal, then the system does not have a unique solution; the system is either inconsistent or dependent. See Homework Problems 45 48.  QuickCheck 2  What happens if we cannot obtain nonzero entries on the diagonal?   There is no solution.  There is no unique solution.  We should reduce the matrix.  We should augment the matrix.   Use matrix reduction to solve the system.  The augmented matrix is We obtain as the first entry of the first row by multiplying each entry in the first row by . This will make it easier to obtain zeros in the first entries of the second and third rows.            Next, we obtain zeros in the first entries of the second and third rows by adding suitable multiples of the first row:       Finally, we obtain a zero in the second entry of the third row by adding to :      The system is now in upper triangular form, and we use back-substitution to find the solution. We solve the last equation to get and substitute for in the second equation to find . Finally, we substitute for and for in the first equation to find . The solution is the ordered triple .   Practice 5  Use matrix reduction to solve the system Follow the suggested steps:  Write the augmented matrix for the system.  Add (row 1) to (row 2).  Add (row 1) to (row 3).  Add (row 2) to (row 3).  Solve the resulting system by back-substitution.    It is a good idea to make the first entry in the first row equal to , as we did in , to simplify the calculations that follow. However, if that entry is zero we can interchange two rows. For example, to reduce the matrix we begin by interchanging the first and second rows to obtain We then follow the two-step procedure described above to find  QuickCheck 3  What should you do if the first entry in the first row is zero?   Interchange two columns  Interchange two rows  Add the first row to the second row  Obtain zeros below that entry    Solving Larger Systems  Systems of linear equations in business and economics may involve hundreds of linear equations and hundreds of variables. The study of airflow for aircraft design can involve systems of millions of linear equations and variables. These large systems are solved using matrix methods.  Write the augmented matrix for the system Use matrix reduction and back-substitution to solve the system.  The augmented matrix is We use row operations to put the matrix in upper triangular form. First, we add multiples of the first row to the rows below it to get s in the first column.         The second row has as its second entry, so we interchange the second and third rows to put a nonzero entry in the second column. Now we want s in the last two rows of the second column. The third row already has in the second column, so we only need to add a multiple of the second row to the fourth row.         Finally, we add a multiple of the third row to the fourth row to get 0 in the third column.         This triangular matrix corresponds to the system which we solve by back-substitution.  From the last equation, we find , and by substituting for in the third equation, we find . Next, we substitute for and for in the second equation to find , and finally, we substitute , , into the first equation to find .  The solution is the ordered four-tuple . We can verify that these values satisfy all four equations of the original system.  Our strategy for reducing augmented matrices can be generalized for larger matrices, as demonstrated in . Starting with the first row, we work our way along the diagonal, using row operations to obtain nonzero entries on the diagonal and zeros below the diagonal entry.  Practice 6  Use matrix reduction to solve the system    Reduced Row Echelon Form  The triangular matrix we obtain by row reduction is an example of row echelon form row echelon form . In a row echelon matrix,  The first nonzero entry in any row is farther to the right than the first nonzero entry in the rows above it.  The entries directly below the first nonzero entry in any row are all zeros.  Any row consisting entirely of zeros is below all rows with any nonzero entry.  If we divide each row by its leading nonzero entry, so that the leading entry is , and if we use row reduction to obtain 0's above the leading as well as below it, the resulting matrix is said to be in reduced row echelon form reduced row echelon form . This form is especially convenient because we do not have to use back-substitution to finish solving the system; we can read off the solutions directly from the matrix.  For example, you can check that the matrix corresponds to the system From this system, it is easy to read the solutions , , , and  QuickCheck 4  Why is reduced row echelon form useful?   It makes the elements in each row smaller.  It lets us read the solutions of a system.  It reduces the number of rows.  It solves the matrix.    Graphing calculators and other graphing utilitiues typically have a command for finding the reduced row echelon form of a matrix.  Solve the system by finding the reduced row echelon form of the augmented matrix.  The augmented matrix is We enter this matrix into the calculator as follows: First access the MATRIX menu by pressing 2nd  on a TI-84 or MATRX on a TI-83. You will see the menu shown in figure (a). We will use matrix [A], which is already selected, and we presss   ENTER to EDIT (or enter) the matrix, shown in figure(b).  GC windows to edit or create a matrix  We want to enter a matrix, so we press ENTER ENTER , and we see the display in figure (a) below. Now type in the first row of the matrix, pressing ENTER after each entry. The calculator automatically moves to the second row. Continue filling in the rest of the augmented matrix, as shown in figure (b).  GC windows of matrices being edited  To make sure you have entered the values correctly, press 2nd MODE to quit to the home screen, then open the matrix menu again. Press ENTER to retrieve matrix [A]; the calculator display should look like figure (a) below. To check the rest of the matrix, press the right arrow key until you see the last column, as in figure (b).  GC windows scrolling to see a matrix  Now we are ready to compute the reduced row echelon form of the matrix. Access the matrix menu again, but this time press the right arrow once to highlight MATH as shown in figure (a). Scroll down until the rref( command is highlighted, as shown in figure (b), and press ENTER .  GC windows to manipulate a matrix  Finally, enter matrix [A] after the rref( command by pressing 2nd   )  ENTER or  )  ENTER . The display should now look like figure (a) below. The last column of the matrix gives decimal approximations for the solutions.  GC windows showing rref  The calculator can also display the rational form of the solutions: Press MATH  ENTER  ENTER to see figure(b). The reduced row echelon form of the augmented matrix is thus and the solution is the ordered four-tuple . You can verify that these values satisfy each of the original four equations.   Practice 7   Find the row reduced echelon form of the augmented matrix for the system   What third degree polynomial has a graph that passes through the points , , , and ?         Section Summary  Vocabulary  Look up the definitions of new terms in the Glossary.  Matrix  Row echelon form  Upper triangular form  Coefficient matrix  Dimension  Entry  Reduced row echelon form  Elementary row operation  Augmented matrix  Square matrix  Order     CONCEPTS    We can use a matrix to represent a system of linear equations. Each row of the matrix consists of the coefficients in one of the equations of the system.  We operate on a matrix by using the elementary row operations.  Elementary Row Operations   Multiply the entries of any row by a nonzero real number.  Add a constant multiple of one row to another row.  Interchange two rows.   We can solve a linear system by matrix reduction.  Solving a Linear System by Matrix Reduction   Write the augmented matrix for the system.  Using elementary row operations, transform the matrix into an equivalent one in upper triangular form.  Use back-substitution to find the solution to the system.   Strategy for Matrix Reduction   If the first entry in the first row is zero, interchange that row with another. Obtain zeros in the first entries of the second and third rows by adding suitable multiples of the first row to the second and third rows.  If the second entry of the second row is zero, interchange the second and third rows. Obtain a zero in the second entry of the third row by adding a suitable multiple of the second row to the third row.   To reduce larger matrices, we start with the first row and work our way along the diagonal, using row operations to obtain nonzero entries on the diagonal and zeros below the diagonal entry.    STUDY QUESTIONS   What are the coefficient matrix and the augmented matrix for a system of equations?  What does it mean for a matrix to be in upper triangular form?  State the three elementary row operations.  Describe a two-step procedure for reducing a matrix to upper triangular form.  Once the matrix is in upper triangular form, how do we complete the solution of the system?  Why is the reduced row echelon form of an augmented matrix convenient for solving a system?    SKILLS Practice each skill in the Homework problems listed.  Perform elementary row operations: #1 8  Choose an elementry row operation to convert a matrix: #9 18  Solve a system by matrix reduction: #19 34  Solve a system using the reduced row echelon form of the augmented matrix: #35 40       Homework 8.3  In Problems 1 8, perform the given elementary row operation on the matrices.  Multiply by :   Multiply by :  Add to :   Add to :  Interchange and :   Interchange and :  Add to :   Add to :   In Problems 9 18, use row operations on the first matrix to form an equivalent matrix with the given entries.                  In Problems 19 26, use matrix reduction on the augmented matrix to solve the system.               In Problems 27 34, use matrix reduction on the augmented matrix to solve the system.               In Problems 35 40, solve the system by finding the reduced row echelon form of the augmented matrix.            For Problems 41 44, use a linear system of equations to find each polynomial with the given properties. Hint: The coefficients of the polynomial will be the unknowns of the system.   Find a third-degree polynomial that satisfies , , and .  Find a third-degree polynomial that satisfies and .        Find a third-degree polynomial that satisfies , , , and .  Find a third-degree polynomial that satisfies , , and .   Find a fourth-degree polynomial that satisfies , , , and   Find a fourth-degree polynomial that satisfies , , , and .   Problems 45 48 consider inconsistent and dependent systems.  Suppose that the reduced row echelon form of an augmented matrix is  To what equation does the last row of the matrix correspond?  Is there a solution to the system?     No   Suppose that the reduced row echelon form of an augmented matrix is  To what equation does the third row of the matrix correspond?  Is there a solution to the system?   Suppose that the reduced row echelon form of an augmented matrix is  To what equation does the last row of the matrix correspond?  If the variables of the system are , , , and , what do you know about , , and ?  Is there more than one ordered four-tuple that makes all the equations true? ( Hint : Does the value of affect any of the equations?)      Yes (infinitely many)   Suppose that the reduced row echelon form of an augmented matrix is  To what equation does the last row of the matrix correspond?  If the variables of the system are , , , and , what do you know about and ?  Is there more than one ordered four-tuple that makes all the equations true? ( Hint : If you specify any value of , will you be able to find values of , , and that make all the equations true?)      "
 },
 {
   "id": "Solving-Linear-Systems-Using-Matrices-2-1",
@@ -36616,26 +36616,35 @@ var ptx_lunr_docs = [
   "id": "Solving-Linear-Systems-Using-Matrices-8-4",
   "level": "2",
   "url": "Solving-Linear-Systems-Using-Matrices.html#Solving-Linear-Systems-Using-Matrices-8-4",
-  "type": "Technology",
+  "type": "Checkpoint",
   "number": "8.62",
-  "title": "",
-  "body": " Graphing calculators and other graphing utilitiues typically have a command for finding the reduced row echelon form of a matrix. "
+  "title": "QuickCheck 4.",
+  "body": "QuickCheck 4  Why is reduced row echelon form useful?   It makes the elements in each row smaller.  It lets us read the solutions of a system.  It reduces the number of rows.  It solves the matrix.  "
 },
 {
   "id": "Solving-Linear-Systems-Using-Matrices-8-5",
   "level": "2",
   "url": "Solving-Linear-Systems-Using-Matrices.html#Solving-Linear-Systems-Using-Matrices-8-5",
-  "type": "Example",
+  "type": "Technology",
   "number": "8.63",
   "title": "",
-  "body": "Solve the system by finding the reduced row echelon form of the augmented matrix.  The augmented matrix is We enter this matrix into the calculator as follows: First access the MATRIX menu by pressing 2nd  on a TI-84 or MATRX on a TI-83. You will see the menu shown in figure (a). We will use matrix [A], which is already selected, and we presss   ENTER to EDIT (or enter) the matrix, shown in figure(b).  GC windows to edit or create a matrix  We want to enter a matrix, so we press ENTER ENTER , and we see the display in figure (a) below. Now type in the first row of the matrix, pressing ENTER after each entry. The calculator automatically moves to the second row. Continue filling in the rest of the augmented matrix, as shown in figure (b).  GC windows of matrices being edited  To make sure you have entered the values correctly, press 2nd MODE to quit to the home screen, then open the matrix menu again. Press ENTER to retrieve matrix [A]; the calculator display should look like figure (a) below. To check the rest of the matrix, press the right arrow key until you see the last column, as in figure (b).  GC windows scrolling to see a matrix  Now we are ready to compute the reduced row echelon form of the matrix. Access the matrix menu again, but this time press the right arrow once to highlight MATH as shown in figure (a). Scroll down until the rref( command is highlighted, as shown in figure (b), and press ENTER .  GC windows to manipulate a matrix  Finally, enter matrix [A] after the rref( command by pressing 2nd   )  ENTER or  )  ENTER . The display should now look like figure (a) below. The last column of the matrix gives decimal approximations for the solutions.  GC windows showing rref  The calculator can also display the rational form of the solutions: Press MATH  ENTER  ENTER to see figure(b). The reduced row echelon form of the augmented matrix is thus and the solution is the ordered four-tuple . You can verify that these values satisfy each of the original four equations.  "
+  "body": " Graphing calculators and other graphing utilitiues typically have a command for finding the reduced row echelon form of a matrix. "
 },
 {
   "id": "Solving-Linear-Systems-Using-Matrices-8-6",
   "level": "2",
   "url": "Solving-Linear-Systems-Using-Matrices.html#Solving-Linear-Systems-Using-Matrices-8-6",
-  "type": "Checkpoint",
+  "type": "Example",
   "number": "8.64",
+  "title": "",
+  "body": "Solve the system by finding the reduced row echelon form of the augmented matrix.  The augmented matrix is We enter this matrix into the calculator as follows: First access the MATRIX menu by pressing 2nd  on a TI-84 or MATRX on a TI-83. You will see the menu shown in figure (a). We will use matrix [A], which is already selected, and we presss   ENTER to EDIT (or enter) the matrix, shown in figure(b).  GC windows to edit or create a matrix  We want to enter a matrix, so we press ENTER ENTER , and we see the display in figure (a) below. Now type in the first row of the matrix, pressing ENTER after each entry. The calculator automatically moves to the second row. Continue filling in the rest of the augmented matrix, as shown in figure (b).  GC windows of matrices being edited  To make sure you have entered the values correctly, press 2nd MODE to quit to the home screen, then open the matrix menu again. Press ENTER to retrieve matrix [A]; the calculator display should look like figure (a) below. To check the rest of the matrix, press the right arrow key until you see the last column, as in figure (b).  GC windows scrolling to see a matrix  Now we are ready to compute the reduced row echelon form of the matrix. Access the matrix menu again, but this time press the right arrow once to highlight MATH as shown in figure (a). Scroll down until the rref( command is highlighted, as shown in figure (b), and press ENTER .  GC windows to manipulate a matrix  Finally, enter matrix [A] after the rref( command by pressing 2nd   )  ENTER or  )  ENTER . The display should now look like figure (a) below. The last column of the matrix gives decimal approximations for the solutions.  GC windows showing rref  The calculator can also display the rational form of the solutions: Press MATH  ENTER  ENTER to see figure(b). The reduced row echelon form of the augmented matrix is thus and the solution is the ordered four-tuple . You can verify that these values satisfy each of the original four equations.  "
+},
+{
+  "id": "Solving-Linear-Systems-Using-Matrices-8-7",
+  "level": "2",
+  "url": "Solving-Linear-Systems-Using-Matrices.html#Solving-Linear-Systems-Using-Matrices-8-7",
+  "type": "Checkpoint",
+  "number": "8.65",
   "title": "Practice 7.",
   "body": "Practice 7   Find the row reduced echelon form of the augmented matrix for the system   What third degree polynomial has a graph that passes through the points , , , and ?      "
 },
@@ -37015,7 +37024,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "41",
   "title": "",
-  "body": " Find a third-degree polynomial that satisfies and .  Find a third-degree polynomial that satisfies and .      "
+  "body": " Find a third-degree polynomial that satisfies , , and .  Find a third-degree polynomial that satisfies and .      "
 },
 {
   "id": "section-8-3-exercises-7-3",
@@ -37024,7 +37033,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "42",
   "title": "",
-  "body": " Find a third-degree polynomial that satisfies and .  Find a third-degree polynomial that satisfies and .  "
+  "body": " Find a third-degree polynomial that satisfies , , , and .  Find a third-degree polynomial that satisfies , , and .  "
 },
 {
   "id": "section-8-3-exercises-7-4",
@@ -37033,7 +37042,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "43",
   "title": "",
-  "body": "Find a fourth-degree polynomial that satisfies and  "
+  "body": "Find a fourth-degree polynomial that satisfies , , , and  "
 },
 {
   "id": "section-8-3-exercises-7-5",
@@ -37042,7 +37051,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "44",
   "title": "",
-  "body": "Find a fourth-degree polynomial that satisfies and . "
+  "body": "Find a fourth-degree polynomial that satisfies , , , and . "
 },
 {
   "id": "section-8-3-exercises-8-2",
@@ -37112,7 +37121,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-4-4",
   "type": "Caution",
-  "number": "8.65",
+  "number": "8.66",
   "title": "",
   "body": "Be careful when isolating : We must remember to reverse the direction of the inequality whenever we multiply or divide by a negative number. (See Algebra Skills Refresher if you would like to review solving inequalities.) "
 },
@@ -37121,7 +37130,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-4-5",
   "type": "Example",
-  "number": "8.66",
+  "number": "8.67",
   "title": "",
   "body": "Graph  We solve the inequality for . We graph the corresponding line Note that the -intercept is and the slope is . (See to review the slope-intercept method of graphing.) Finally, we shade the half-plane below the line. The completed graph is shown below.  linear inequality in two variables  "
 },
@@ -37130,7 +37139,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-4-6",
   "type": "Checkpoint",
-  "number": "8.67",
+  "number": "8.68",
   "title": "Practice 1.",
   "body": "Practice 1   Find one -value that satisfies the inequality for each of the -values in the table.             Graph the line . Then plot your solutions from part (a) on the same grid.  Graph the solutions of the inequality .                linear inequality in two variables  See graph.  "
 },
@@ -37139,7 +37148,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-4-7",
   "type": "Checkpoint",
-  "number": "8.68",
+  "number": "8.69",
   "title": "QuickCheck 1.",
   "body": "QuickCheck 1  The solutions of all lie to which side of the boundary line?   Above  Below  To the left  To the right  "
 },
@@ -37148,7 +37157,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#example-linear-inequality-test-point",
   "type": "Example",
-  "number": "8.69",
+  "number": "8.70",
   "title": "",
   "body": "Graph the solutions of the inequality   First, we graph the line , as shown below. We will use the intercept method. The intercepts are and , so we sketch the boundary line through those points.  Next, we choose a test point. Because does not lie on the line, we choose it as our test point. We substitute the coordinates of the test point into the inequality to obtain Because this is a true statement, is a solution of the inequality. Since all the solutions lie on the same side of the boundary line, we shade the half-plane that contains the test point. In this example, the boundary line is a dashed line because the original inequality was strict.  strict linear inequality in two variables "
 },
@@ -37157,7 +37166,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-5-6",
   "type": "Checkpoint",
-  "number": "8.70",
+  "number": "8.71",
   "title": "QuickCheck 2.",
   "body": "QuickCheck 2  Which point would not be a good test point for the inequality ?       "
 },
@@ -37166,7 +37175,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-5-9",
   "type": "Checkpoint",
-  "number": "8.71",
+  "number": "8.72",
   "title": "Practice 2.",
   "body": "Practice 2  Graph the solutions of the inequality  Graph the line . (Use the slope-intercept method.)  Choose a test point. (Do not choose !)  Decide which side of the line to shade.  Should the boundary line be dashed or solid?   linear inequality in two variables  "
 },
@@ -37175,7 +37184,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-5-11",
   "type": "Example",
-  "number": "8.72",
+  "number": "8.73",
   "title": "",
   "body": "Graph in the plane.  First, we graph the equation ; its graph is a vertical line. Because the origin does not lie on this line, we can use it as a test point. Substitute for (there is no ) into the inequality to obtain Since this is a false statement, we shade the half-plane that does not contain the origin. We see in the figure below that the graph of the inequality contains all points whose -coordinates are greater than or equal to .  graph of x greater or equal to 2 in the plane  "
 },
@@ -37184,7 +37193,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-5-12",
   "type": "Checkpoint",
-  "number": "8.73",
+  "number": "8.74",
   "title": "Practice 3.",
   "body": "Practice 3  Graph in the plane.  linear compound inequality in two variables "
 },
@@ -37193,7 +37202,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-6-3",
   "type": "Example",
-  "number": "8.74",
+  "number": "8.75",
   "title": "",
   "body": "Laura is a finicky eater, and she dislikes most foods that are high in calcium. Her morning cereal satisfies some of her calcium requirements, but she needs an additional 500 milligrams of calcium, which she will get from a combination of broccoli, at 160 milligrams per serving, and zucchini, at 30 milligrams per serving. Draw a graph representing the possible combinations of broccoli and zucchini that fulfill Laura’s calcium requirements.   Number of servings of broccoli:  Number of servings of zucchini:  To consume at least milligrams of calcium, Laura must choose and so that It makes no sense to consider negative values of or of , since Laura cannot eat a negative number of servings. Thus, we have two more inequalities to satisfy:  We graph all three inequalities on the same axes. The inequalities and restrict the solutions to lie in the first quadrant. The solutions common to all three inequalities are shown below.   system of three inequalities   Laura can choose any combination of broccoli and zucchini represented by points in the shaded region. For example, the point is a solution to the system of inequalities, so Laura could choose to eat servings of broccoli and serving of zucchini.  "
 },
@@ -37202,7 +37211,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-6-4",
   "type": "Checkpoint",
-  "number": "8.75",
+  "number": "8.76",
   "title": "Practice 4.",
   "body": "Practice 4  Use the following steps to graph the solutions of the system  Graph the boundary line .  Lightly shade the solutions of the inequality .  Graph the boundary line .  Lightly shade the solutions of .  Shade the intersection of the two solutions sets.   linear system of inequalities in two variables "
 },
@@ -37211,7 +37220,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-6-5",
   "type": "Checkpoint",
-  "number": "8.76",
+  "number": "8.77",
   "title": "Pause and Reflect.",
   "body": "Pause and Reflect  Why do we shade the intersection of the solution sets when solving a system of inequalities? "
 },
@@ -37229,7 +37238,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-6-7",
   "type": "Example",
-  "number": "8.77",
+  "number": "8.78",
   "title": "",
   "body": "Graph the solution set of the system below and find the coordinates of its vertices.  The last two inequalities, and , restrict the solutions to the first quadrant.  First, we graph the line and use the test point to shade the half-plane, including the origin. Then we graph the line and again use the test point to shade the half-plane below the line. The intersection of the shaded regions is shown below.  system of four inequalities  To find the coordinates of the vertices , , , and , we solve simultaneously the equations of the two lines that intersect at each vertex. Thus,   for , we solve the system   to find    for , we solve the system   to find    for , we solve the system   to find    for , we solve the system   to find   The vertices are the points , , , and . "
 },
@@ -37238,7 +37247,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-6-8",
   "type": "Checkpoint",
-  "number": "8.78",
+  "number": "8.79",
   "title": "QuickCheck 3.",
   "body": "QuickCheck 3  The first quadrant includes all the solutions of       "
 },
@@ -37247,7 +37256,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-6-9",
   "type": "Checkpoint",
-  "number": "8.79",
+  "number": "8.80",
   "title": "Practice 5.",
   "body": "Practice 5   Graph the system of inequalities  Find the coordinates of the vertices of the solution set.    system of linear inequalities in two variables   "
 },
@@ -37256,7 +37265,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Inequalities.html#Linear-Inequalities-6-10",
   "type": "Checkpoint",
-  "number": "8.80",
+  "number": "8.81",
   "title": "QuickCheck 4.",
   "body": "QuickCheck 4  To find the vertices of the solution set for a system of inequalities, we   use a test point.  use the vertex formula.  solve a system of equations.  find the -intercepts.  "
 },
@@ -37688,7 +37697,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-3-6",
   "type": "Checkpoint",
-  "number": "8.81",
+  "number": "8.82",
   "title": "QuickCheck 1.",
   "body": "QuickCheck 1  Which of these could be an objective function?       "
 },
@@ -37706,7 +37715,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#example-TrailGear",
   "type": "Example",
-  "number": "8.82",
+  "number": "8.83",
   "title": "",
   "body": "  Verify that the points and represent feasible solutions for the problem above. Show that is not a feasible solution.  Find the values of the objective function at the two feasible solutions in part (a).    The two points and lie within the shaded region above, but does not. We can also verify that the coordinates of and satisfy each of the constraint inequalities.  For , we have For , we have  "
 },
@@ -37715,7 +37724,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-4-5",
   "type": "Checkpoint",
-  "number": "8.83",
+  "number": "8.84",
   "title": "QuickCheck 2.",
   "body": "QuickCheck 2  What is the set of feasible solutions?   The vertices of the solution set  The values of the objective function  The set of points that satisfy the constraints  The boundary lines of the inequalities  "
 },
@@ -37724,7 +37733,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-4-6",
   "type": "Checkpoint",
-  "number": "8.84",
+  "number": "8.85",
   "title": "Practice 1.",
   "body": "Practice 1   Determine which of the points , , , and represent feasible solutions for the TrailGear problem.  Find the values of the objective function at the feasible solutions in part (a).    , , and  At , ; at , ; at ,  "
 },
@@ -37733,7 +37742,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-4-7",
   "type": "Checkpoint",
-  "number": "8.85",
+  "number": "8.86",
   "title": "Pause and Reflect.",
   "body": "Pause and Reflect  Explain how to find the set of feasible solutions. "
 },
@@ -37751,7 +37760,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-5-6",
   "type": "Checkpoint",
-  "number": "8.86",
+  "number": "8.87",
   "title": "QuickCheck 3.",
   "body": "QuickCheck 3  What is an optimal solution?   The largest or smallest feasible solution  The largest or smallest value of the objective function in the set of feasible solutions  The vertex farthest from the origin  The largest or smallest constrained -value  "
 },
@@ -37760,7 +37769,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-5-7",
   "type": "Example",
-  "number": "8.87",
+  "number": "8.88",
   "title": "",
   "body": "The figure below shows the feasible solutions for another linear programming problem. The objective function is .  system of inequalities defining the feasible solutions   Find the value of at the point . Are there other feasible solutions that give the same value of ?  Find all feasible solutions that result in an objective value of .  How many feasible solutions result in an objective value of ?  Is it possible for a feasible solution to result in an objective value of 45?    The objective value at the point is Another point with the same objective value is . In fact, all points on the line have an objective value of . This line intersects the set of feasible solutions in a line segment, as shown in below. Thus, there are infinitely many feasible solutions with objective value .  system of inequalities defining the feasible solutions  Points that give an objective value of lie on the line , as shown in the figure. There are infinitely many feasible solutions that lie on this line; for example, one such point is .  The line intersects the set of feasible solutions in only one point, the point . This is the only feasible solution that yields an objective value of .  The line includes all points for which . This line does not intersect the set of feasible solutions, as we see in the figure. Thus, there are no feasible solutions that result in an objective value of .  "
 },
@@ -37769,7 +37778,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-5-8",
   "type": "Checkpoint",
-  "number": "8.88",
+  "number": "8.89",
   "title": "Practice 2.",
   "body": "Practice 2   Returning to this section's opening Example regarding TrailGear profits for selling hiking boots, find all feasible solutions for which the objective function has a value of .  Find all feasible solutions that result in an objective value of .     None  "
 },
@@ -37778,7 +37787,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-5-13",
   "type": "Example",
-  "number": "8.89",
+  "number": "8.90",
   "title": "",
   "body": "Find TrailGear's maximum weekly profit.  The figure below shows the lines corresponding to the objective values , , and .  system of inequalities defining the feasible solutions  The maximum value of the profit, , corresponds to the topmost line that intersects the region of feasible solutions. This is the line that passes through the vertex where the lines and intersect, namely the vertex at . The profit for that point is so the maximum weekly profit is . "
 },
@@ -37787,7 +37796,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-5-14",
   "type": "Checkpoint",
-  "number": "8.90",
+  "number": "8.91",
   "title": "Practice 3.",
   "body": "Practice 3  The figure below shows the feasible solutions for a linear programming problem. The objective function is .  system of inequalities defining the feasible solutions   Sketch lines for objective values of , , , and .  Evaluate the objective function at each vertex of the shaded region.  Which vertex corresponds to the maximum value of the objective function? What is the maximum value?  Which vertex corresponds to the minimum value of the objective function? What is the minimum value?    feasible solutions and objective function lines  At , ; at , ; at ,  The maximum value of occurs at . The maximum value is .  The minimum value of occurs at . The minimum value is .  "
 },
@@ -37796,7 +37805,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-5-17",
   "type": "Checkpoint",
-  "number": "8.91",
+  "number": "8.92",
   "title": "QuickCheck 4.",
   "body": "QuickCheck 4  Linear programming is used to   find the vertices of a region.  solve a system of inequalities.  write a set of inequalities in two variables.  find an optimal solution subject to a set of constraints.  "
 },
@@ -37805,7 +37814,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#example-unbounded-feasible-set",
   "type": "Example",
-  "number": "8.92",
+  "number": "8.93",
   "title": "",
   "body": "Each week, the Healthy Food Store buys both granola and muesli in bulk from two cereal companies. The store requires at least kilograms of granola and kilograms of muesli.  Company A charges $ for a package that contains kilograms of granola and kilogram of muesli.  Company B charges $ for a package of kilograms of granola and kilograms of muesli.  How much should the Healthy Food Store purchase from each company in order to minimize its costs and still meet its needs for granola and muesli? What is the minimum cost?   First, we write the objective function. The store would like to minimize its cost, so Next, we write the constraints. These will be a system of inequalities. It may help to organize the information into a table.     Company A  Company B  Required   Granola    12   Muesli    9   The Healthy Food Store will have kilograms of granola and kilograms of muesli from Company A, and kilograms of granola and kilograms of muesli from Company B. The store requires that Because the store cannot purchase negative quantities, we also have  We graph the solutions to the constraint system. The feasible solutions form the shaded region shown below. Any ordered point on this graph corresponds to a way to purchase granola and muesli that meets the store’s needs, but some of these choices cost more than others.   unbounded set of feasible solutions    We know that the minimum cost will occur at one of the vertex points, which are labeled in the figure. The coordinates of and are easy to see. To find the coordinates of , we notice that it is the intersection of the lines and . Thus, we must solve the system Subtracting the second equation from the first, we find that . Substituting this value into either of the original two equations, we find that . Thus the point has coordinates .  Now we evaluate the objective function at each of the three vertices. The minimum cost occurs at point .  The Healthy Food Store should buy three packages from Company A and two packages from Company B. It will pay $ for its stock of granola and muesli.  "
 },
@@ -37814,7 +37823,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-5-20",
   "type": "Checkpoint",
-  "number": "8.93",
+  "number": "8.94",
   "title": "Practice 4.",
   "body": "Practice 4  Find the maximum value of the objective function, , subject to the constraints   The maximum value is (which occurs at the vertex ). "
 },
@@ -37823,7 +37832,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-5-21",
   "type": "Checkpoint",
-  "number": "8.94",
+  "number": "8.95",
   "title": "Pause and Reflect.",
   "body": "Pause and Reflect  What fact helps us find the optimal solution? "
 },
@@ -37832,7 +37841,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Linear-Programming.html#Linear-Programming-5-22",
   "type": "Technology",
-  "number": "8.95",
+  "number": "8.96",
   "title": "Using a Graphing Calculator.",
   "body": "Using a Graphing Calculator  You can use your graphing calculator to solve the problem in . Set the window values at Next, graph the set of feasible solutions. We have already taken care of the constraints and by setting Xmin and Ymin to zero. Solve each of the other constraints for to get For each constraint, the set of feasible solutions lies above the boundary line, because is greater than the expression in . To shade the regions above the graphs of and , move the cursor onto the backslash in front of the equations and press ENTER twice, as shown in figure (a). Then press GRAPH . Your display should look like figure (b).  GCdisplays for graphing systems of inequalities  The feasible solutions lie in the crosshatched region that is shaded with both the vertical and horizontal lines. We will use the calculator to evaluate the objective function at each vertex. First, use the TRACE (or value or intersect feature) to find the coordinates of one of the vertices, say . Then press 2nd  QUIT to get back to the Home screen; enter the formula for the objective function by keying in (Enter by pressing ALPHA  .) Your calculator has stored the values and from the TRACE key, so when you press ENTER , the calculator returns for the value of at that point. Thus, when and , .  Similarly, you can verify that when and , and that when and , . Thus, the minimum cost of occurs when and . "
 },
@@ -38615,7 +38624,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap8-rev-projects.html#project-age-women",
   "type": "Project",
-  "number": "8.96",
+  "number": "8.97",
   "title": "Ages of US women.",
   "body": "Ages of US women  According to the Bureau of the Census, the average age of the U.S. population is steadily rising. The table gives data for two types of average, the mean and the median, for the ages of women. (Consult the Glossary for the definitions of mean and median .)    Date  July 1990  July 1992  July 1994  July 1996  July 1998   Median age        Mean age         Which is growing more rapidly, the mean age or the median age?  Plot the data for median age versus the date, using July 1990 as . Draw a line through the data.  What is the meaning of the slope of the line in part (b)?  Plot the data for mean age versus date on the same axes. Draw a line that fits the data.  Use your graph to estimate when the mean age and the median age will be the same.  For the data given, the mean age of women in the United States is greater than the median age. What does this tell you about the U.S. population of women?  "
 },
@@ -38624,7 +38633,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap8-rev-projects.html#project-age-men",
   "type": "Project",
-  "number": "8.97",
+  "number": "8.98",
   "title": "Ages of US men.",
   "body": "Ages of US men  Repeat for the mean and median ages of U.S. men, given in the table below.    Date  July 1990  July 1992  July 1994  July 1996  July 1998   Median age        Mean age       "
 },
@@ -38633,7 +38642,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap8-rev-projects.html#chap8-rev-projects-5",
   "type": "Project",
-  "number": "8.98",
+  "number": "8.99",
   "title": "Ages of US women Part II.",
   "body": "Ages of US women Part II  Refer to .  Find an equation for the line you graphed in part (b), median age versus date.  Find an equation for the line you graphed in part (d), mean age versus date.  Solve the system of equations algebraically. How does your answer compare to the solution you found by graphing?  "
 },
@@ -38642,7 +38651,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap8-rev-projects.html#chap8-rev-projects-6",
   "type": "Project",
-  "number": "8.99",
+  "number": "8.100",
   "title": "Ages of US men Part II.",
   "body": "Ages of US men Part II  Refer to .  Find an equation for the line you graphed in part (b), median age versus date.  Find an equation for the line you graphed in part (d), mean age versus date.  Solve the system of equations algebraically. How does your answer compare to the solution you found by graphing?  "
 },
@@ -38651,7 +38660,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap8-rev-projects.html#chap8-rev-projects-7",
   "type": "Project",
-  "number": "8.100",
+  "number": "8.101",
   "title": "Salinity and freezing point.",
   "body": "Salinity and freezing point  Water slowly contracts as it cools, causing it to become denser, until just before freezing, when the density decreases slightly. The salinity of water affects its freezing point and also the temperature at which it reaches its maximum density: The higher the salinity, the lower the temperature at which the maximum density occurs.  Pure water is densest at C and freezes at C. Water that is saline is densest at C and freezes at C.  Write an equation for the water's temperature of maximum density in terms of its salinity in percent.  Write an equation for the water's freezing point in terms of its salinity in percent.  Graph the system of equations.  Solve the system to find the salinity of water that freezes when it is densest. What is the freezing point?  "
 },
@@ -38660,7 +38669,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap8-rev-projects.html#chap8-rev-projects-8",
   "type": "Project",
-  "number": "8.101",
+  "number": "8.102",
   "title": "Charles’s Law.",
   "body": "Charles's Law  Charles's law says that the temperature of a gas is related to its volume by a linear equation. A gas that occupied one liter at C expanded to liters at a temperature of C. A second sample of gas that occupied liters at C expanded to liters at C.  Find a linear equation for temperature, , in terms of volume, , for the first sample of gas, and a second linear equation for the second sample of gas.  Graph the system of equations.  Solve the system. What is the significance of the intersection point?  Show that both equations from part (a) can be written in the form , where is the volume of the gas at C.  "
 },
@@ -38669,7 +38678,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap8-rev-projects.html#project-ground-squirrel",
   "type": "Project",
-  "number": "8.102",
+  "number": "8.103",
   "title": "Ground Squirrels.",
   "body": "Ground Squirrels  The Columbian ground squirrel eats forb, a type of flowering weed, and grass. One gram of forb provides kilocalories, and one gram of grass provides kilocalories. For survival, the squirrel needs at least kilocalories per day. However, the squirrel can digest no more than wet grams of food daily. Each dry gram of forb becomes wet grams in the squirrel's stomach, and each dry gram of grass becomes wet grams.  In addition, the squirrel has at most minutes available for grazing each day. It takes the squirrel minutes to eat one gram of forb and minutes to eat one gram of grass.   Write a system of inequalities for the number of grams of grass and forb the squirrel can eat and survive.  Graph the system.  Give two possible combinations of grass and forb that satisfy the squirrel's feeding requirements.  If the squirrel can find only grass on a given day, how much grass will it need to eat? If the squirrel can find only forb, how much forb will it need?  "
 },
@@ -38678,7 +38687,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap8-rev-projects.html#project-moose",
   "type": "Project",
-  "number": "8.103",
+  "number": "8.104",
   "title": "Isle Royale Moose.",
   "body": "Isle Royale Moose  The Isle Royale moose eats deciduous leaves, which provide kilocalories of energy per gram, and aquatic plants, which provide kilocalories per gram. The moose needs at least kilocalories of food per day, and its daily sodium requirement must be met by consuming at least grams of aquatic plants. It takes the moose minute to eat one gram of aquatic plants and minute to eat each gram of leaves.  To maintain its thermal balance, the moose cannot spend more than minutes each day standing in water and eating aquatics plants, or more than minutes eating leaves. Each gram of aquatic plants becomes wet grams in the moose's stomach, and each gram of leaves becomes wet grams, and the stomach can hold no more than wet grams of food daily.  Write a system of inequalities for the number of grams of aquatic plants and of leaves the moose can eat.  Graph the system.  Give two possible combinations of aquatic plants and leaves that satisfy the moose’s feeding requirements.  Can the moose survive by eating only aquatic plants?  "
 },
@@ -38687,7 +38696,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap8-rev-projects.html#chap8-rev-projects-12",
   "type": "Project",
-  "number": "8.104",
+  "number": "8.105",
   "title": "Ground Squirrels Part II.",
   "body": "Ground Squirrels Part II  described the diet of the Colombian ground squirrel. Refer to the system of constraints and the set of feasible solutions you found in that problem.  Write a formula for the squirrel’s energy consumption. What is the optimum diet for the squirrel if it wants to maximize its energy consumption? Round your answers to one decimal place.  Write a formula for the squirrel's foraging time. What is the optimum diet for the squirrel if it wants to minimize its time foraging? Round your answer to one decimal place.  The actual observed diet of the squirrel consists of approximately grams of forb and grams of grass. Does the squirrel appear to be trying to maximize its caloric intake or to minimize its time eating? (Because of the food available to the squirrel is grass, its diet is not determined by convenience.)  "
 },
@@ -38696,7 +38705,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap8-rev-projects.html#chap8-rev-projects-13",
   "type": "Project",
-  "number": "8.105",
+  "number": "8.106",
   "title": "Isle Royale Moose Part II.",
   "body": "Isle Royale Moose Part II  described the diet of the Isle Royale moose. Refer to the system of constraints and the set of feasible solutions you found in that problem.  Write a formula for the moose's energy consumption. What is the optimum diet for the moose if it wants to maximize its energy consumption? Round your answers to one decimal place.  Write a formula for the moose's foraging time. What is the optimum diet for the moose if it wants to minimize its time foraging? Round your answer to one decimal place.  The actual observed diet of the moose consists of approximately grams of aquatic plants and grams of leaves. Does the moose appear to be trying to maximize its caloric intake or to minimize its time eating?  "
 },

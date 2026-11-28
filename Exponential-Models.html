@@ -69,14 +69,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.1';
+eBookConfig.runestone_version = '8.4.4';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.82b21a4699b89209.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.35a40fea06647cf2.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7062ede5334282a6.css">
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdn.geogebra.org/apps/deployggb.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -1610,42 +1610,42 @@ let ggbParams = {
 <div class="para logical" id="example-fit-exponential-2-1">
 <div class="para">We would like to find values of <span class="process-math">\(a\)</span> and <span class="process-math">\(b\)</span> so that the given function values satisfy <span class="process-math">\(f (x) = ab^x\)</span> . By substituting the function values into the formula, we can write two equations.</div>
 <div class="displaymath process-math" id="example-fit-exponential-2-1-4">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 f(2) \amp= 4.5~~~ \text{ means }~~~x = 2, y = 4.5, \amp\amp\text{so }ab^2 = 4.5\\
 f(5) \amp= 121.5~~~ \text{ means }~~~x = 5, y = 121.5, \amp\amp\text{so }ab^5 = 121.5
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">This is a system of equations in the two unknowns, <span class="process-math">\(a\)</span> and <span class="process-math">\(b\text{,}\)</span> but it is not a linear system. We can solve the system by the method of elimination, but we will divide one of the equations by the other.</div>
 <div class="displaymath process-math" id="example-fit-exponential-2-1-7">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 \frac{ab^5}{ab^2}\amp= \frac{121.5}{4.5}\\
 b^3 \amp = 27
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">Note that by dividing the two equations, we eliminated <span class="process-math">\(a\text{,}\)</span> and we can now solve for <span class="process-math">\(b\text{.}\)</span>
 </div>
 <div class="displaymath process-math" id="example-fit-exponential-2-1-10">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 b^3 \amp = 27 \\
 b \amp = \sqrt[3]{27} = 3
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">Next we substitute <span class="process-math">\(b = 3\)</span> into either of the two equations and solve for <span class="process-math">\(a\text{.}\)</span>
 </div>
 <div class="displaymath process-math" id="example-fit-exponential-2-1-13">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 a(3)^2 \amp = 4.5 \\
 a \amp= \frac{4.5}{9} \\
 \amp = 0.5
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">Thus, <span class="process-math">\(a = 0.5\)</span> and <span class="process-math">\(b = 3\text{,}\)</span> so the function is <span class="process-math">\(f (x) = 0.5(3^ x )\text{.}\)</span>
 </div>
@@ -1666,13 +1666,13 @@ a \amp= \frac{4.5}{9} \\
 <div class="para logical" id="Exponential-Models-2-4-2-1">
 <div class="para">You can check that the three functions below all satisfy <span class="process-math">\(f(2) = 4.5\)</span> and <span class="process-math">\(f(5) = 121.5\text{.}\)</span> The graphs of the functions are shown at right.</div>
 <div class="displaymath process-math" id="Exponential-Models-2-4-2-1-3">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 L(x) \amp = -73.5 + 39x \\
 P(x) \amp = 0.372x^{3.6} \\
 E(x) \amp = 0.5(3^x ) \\
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Exponential-Models-2-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -1723,12 +1723,12 @@ E(x) \amp = 0.5(3^x ) \\
 <div class="para logical" id="Exponential-Models-2-7-3-1">
 <div class="para">We solve the system</div>
 <div class="displaymath process-math" id="Exponential-Models-2-7-3-1-1">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 a(b)^1 \amp = 20 \\
 a(b)^3 \amp = 125 \\
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">to find <span class="process-math">\(f(x) = 8(2.5)^x\)</span>
 </div>
@@ -1785,32 +1785,32 @@ a(b)^3 \amp = 125 \\
 <div class="para logical" id="example-cedi-inflation-2-1">
 <div class="para">We want to find a function <span class="process-math">\(C(t) = ab^t\)</span> for the number of cedi to the dollar, where <span class="process-math">\(t = 0\)</span> in 1986. We have two function values, <span class="process-math">\(C(7) = 720\text{,}\)</span> and <span class="process-math">\(C(10) = 1620\text{,}\)</span> and with these values we can write two equations.</div>
 <div class="displaymath process-math" id="example-cedi-inflation-2-1-5">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 ab^7 \amp = 720 \\
 ab^{10} \amp = 1620
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">We divide the second equation by the first to find</div>
 <div class="displaymath process-math" id="example-cedi-inflation-2-1-6">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 \frac{ab^{10}}{ab^7} \amp= \frac{1620}{720} \\
 b^3 \amp= 2.25
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">Now we can solve this last equation for <span class="process-math">\(b\)</span> to get <span class="process-math">\(b = \sqrt[3]{2.25}\approx 1.31\text{.}\)</span> Finally, we substitute <span class="process-math">\(b = 1.31\)</span> into the first equation to find <span class="process-math">\(a\text{.}\)</span>
 </div>
 <div class="displaymath process-math" id="example-cedi-inflation-2-1-11">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 a(1.31)^7 \amp = 720 \\
 a \amp = \frac{720}{1.317} \\
 \amp = 108.75
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">Thus, <span class="process-math">\(C(t) = 108.75(1.31)^t\)</span> , and the annual inflation rate was <span class="process-math">\(31\)</span>%.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-cedi-inflation-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1848,12 +1848,12 @@ a \amp = \frac{720}{1.317} \\
 <div class="para logical" id="Exponential-Models-2-11-3-1-1-1-1">
 <div class="para">We solve the system</div>
 <div class="displaymath process-math" id="Exponential-Models-2-11-3-1-1-1-1-1">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 a(b)^5 \amp = 7480 \\
 a(b)^6 \amp = 793 \\
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">to find <span class="process-math">\(N(m) = 558,526,329(0.106)^m\)</span>
 </div>
@@ -1912,7 +1912,7 @@ a(b)^6 \amp = 793 \\
 <div class="para logical" id="example-doubling-time-2-1-1-1-1">
 <div class="para">The population of Egypt is growing according to the formula <span class="process-math">\(P(t) = 74(1.02)^t\text{,}\)</span> where <span class="process-math">\(t\)</span> is in years and <span class="process-math">\(P(t)\)</span> is in millions. We would like to know when the population will reach <span class="process-math">\(148\)</span> million (twice <span class="process-math">\(74\)</span> million), so we solve the equation</div>
 <div class="displaymath process-math" id="example-doubling-time-2-1-1-1-1-6">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 74(1.02)^t \amp= 148\amp\amp \blert{\text{Divide both sides by }74.}\\
 1.02^t \amp= 2\amp\amp \blert{\text{Take the log of both sides.}}\\
@@ -1920,7 +1920,7 @@ t \log (1.02) \amp= \log (2)\amp\amp \blert{\text{Divide both sides by log (1.02
 t \amp= \frac{\log (2)}{\log (1.02)}\\
 \amp\approx 35 \text{ years}
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">It will take the population about <span class="process-math">\(35\)</span> years to double.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-doubling-time-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1931,7 +1931,7 @@ t \amp= \frac{\log (2)}{\log (1.02)}\\
 <div class="para logical" id="example-doubling-time-2-1-1-2-1">
 <div class="para">Twice 148 million is 296 million, so we solve the equation</div>
 <div class="displaymath process-math" id="example-doubling-time-2-1-1-2-1-1">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 148(1.02)^t \amp= 296\amp\amp \blert{\text{Divide both sides by }148.}\\
 1.02^t \amp= 2\amp\amp \blert{\text{Take the log of both sides.}}\\
@@ -1939,7 +1939,7 @@ t \log (1.02) \amp= \log (2)\amp\amp \blert{\text{Divide both sides by log (1.02
 t \amp= \frac{\log (2)}{\log (1.02)}\\
 \amp\approx 35 \text{ years}
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">It will take the population about <span class="process-math">\(35\)</span> years to double again.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-doubling-time-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2057,9 +2057,9 @@ t \amp= \frac{\log (2)}{\log (1.02)}\\
 <div class="para logical" id="Exponential-Models-3-8">
 <div class="para">If we know the doubling time for a population, we can immediately write down its growth law. Because the population of Egypt doubles in 35 years, we can write</div>
 <div class="displaymath process-math" id="Exponential-Models-3-8-1">
-\begin{equation*}
+\begin{gather*}
 P(t) = 74 \cdot  2^{t/35}
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">In this form, the growth factor for the population is <span class="process-math">\(2^{1/35}\text{,}\)</span> and you can check that, to five decimal places, <span class="process-math">\(2^{1/35} = 1.02000\text{.}\)</span>
 </div>
@@ -2069,9 +2069,9 @@ P(t) = 74 \cdot  2^{t/35}
 <div class="para logical" id="Exponential-Models-3-9-3">
 <div class="para">If <span class="process-math">\(D\)</span> is the doubling time for an exponential function <span class="process-math">\(P(t)\text{,}\)</span> then</div>
 <div class="displaymath process-math" id="Exponential-Models-3-9-3-3">
-\begin{equation*}
+\begin{gather*}
 P(t) = P_0 ~ 2^{t/D}
-\end{equation*}
+\end{gather*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Exponential-Models-3-9-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -2138,9 +2138,9 @@ P(t) = P_0 ~ 2^{t/D}
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-US-population-2-1-1">
 <li id="example-US-population-2-1-1-1">
 <div class="para" id="p-derived-example-US-population-2-1-1-1">The current population of the United States is not given, so we represent it by <span class="process-math">\(P_0\text{.}\)</span> With <span class="process-math">\(t\)</span> expressed in years, the formula is then<div class="displaymath process-math" id="example-US-population-2-1-1-1-3">
-\begin{equation*}
+\begin{gather*}
 P(t) = P_0 2^{t/115.87}
-\end{equation*}
+\end{gather*}
 </div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-US-population-2-1-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
@@ -2216,7 +2216,7 @@ P(t) = P_0 2^{t/115.87}
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-ibuprofen-2-1-1">
 <li id="example-ibuprofen-2-1-1-1">
 <div class="para" id="p-derived-example-ibuprofen-2-1-1-1">To find the half-life, we calculate the time elapsed when only half the original amount, or <span class="process-math">\(100\)</span> mg, is left.<div class="displaymath process-math" id="example-ibuprofen-2-1-1-1-2">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 200(0.73)^t \amp = 100\amp\amp \blert{\text{Divide both sides by 200.}} \\
 0.73^t \amp = 0.5\amp\amp \blert{\text{Take the log of both sides.}} \\
@@ -2224,7 +2224,7 @@ t\log (0.73) \amp = \log (0.5)\amp\amp \blert{\text{Divide both sides by log (0.
 t \amp= \frac{\log (0.5)}{\log (0.73)} \\
 \amp= 2.2
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>The half-life is <span class="process-math">\(2.2\)</span> hours.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-ibuprofen-2-1-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
 </li>
@@ -2347,9 +2347,9 @@ t \amp= \frac{\log (0.5)}{\log (0.73)} \\
 <div class="para logical" id="Exponential-Models-4-6">
 <div class="para">Just as we can write an exponential growth law in terms of its doubling time, we can use the half-life to write a formula for exponential decay. For example, the  half-life of ibuprofen is <span class="process-math">\(2.2\)</span> hours, so every <span class="process-math">\(2.2\)</span> hours the amount remaining is reduced by a factor of <span class="process-math">\(0.5\text{.}\)</span> After <span class="process-math">\(t\)</span> hours a <span class="process-math">\(200\)</span>-mg dose will be reduced to</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/example-ibuprofen.html" id="Exponential-Models-4-6-6">
-\begin{equation*}
+\begin{gather*}
 Q(t) = 200(0.5)^{t/2.2}
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">Once again, you can check that this formula is equivalent to the decay function given in <a href="Exponential-Models.html#example-ibuprofen" class="xref" data-knowl="./knowl/xref/example-ibuprofen.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 4.109">Example 4.109</a>.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Exponential-Models-4-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2358,9 +2358,9 @@ Q(t) = 200(0.5)^{t/2.2}
 <div class="para logical" id="Exponential-Models-4-7-3">
 <div class="para">If <span class="process-math">\(H\)</span> is the half-life for an exponential function <span class="process-math">\(Q(t)\text{,}\)</span> then</div>
 <div class="displaymath process-math" id="Exponential-Models-4-7-3-3">
-\begin{equation*}
+\begin{gather*}
 Q(t)=Q_0~ (0.5)^{t/H}
-\end{equation*}
+\end{gather*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Exponential-Models-4-7-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -2393,18 +2393,18 @@ Q(t)=Q_0~ (0.5)^{t/H}
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-cobalt-60-2-1-1">
 <li id="example-cobalt-60-2-1-1-1">
 <div class="para" id="p-derived-example-cobalt-60-2-1-1-1">We let <span class="process-math">\(Q(t)\)</span> denote the amount of cobalt-60 left after <span class="process-math">\(t\)</span> years, and let <span class="process-math">\(Q_0\)</span> denote the initial amount. Every <span class="process-math">\(5.27\)</span> years, <span class="process-math">\(Q(t)\)</span> is reduced by a factor of <span class="process-math">\(0.5\text{,}\)</span> so<div class="displaymath process-math" id="example-cobalt-60-2-1-1-1-7">
-\begin{equation*}
+\begin{gather*}
 Q(t) = Q_0 (0.5)^{t/5.27}
-\end{equation*}
+\end{gather*}
 </div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-cobalt-60-2-1-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
 </li>
 <li id="example-cobalt-60-2-1-1-2">
 <div class="para" id="p-derived-example-cobalt-60-2-1-1-2">We rewrite the decay law in the form <span class="process-math">\(Q(t) = Q_0 (1 - r )^t\)</span> as follows:<div class="displaymath process-math" id="example-cobalt-60-2-1-1-2-2">
-\begin{equation*}
+\begin{gather*}
 Q(t) = Q_0 (0.5)^{t/5.27}=Q_0 \left((0.5)^{1/5.27}\right)^t = Q_0 (0.8768)^t
-\end{equation*}
+\end{gather*}
 </div>Thus, <span class="process-math">\(1 - r = 0.8768\text{,}\)</span> so <span class="process-math">\(r = 0.1232\text{,}\)</span> or <span class="process-math">\(12.32\)</span>%.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#example-cobalt-60-2-1-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
 </li>
@@ -2448,9 +2448,9 @@ Q(t) = Q_0 (0.5)^{t/5.27}=Q_0 \left((0.5)^{1/5.27}\right)^t = Q_0 (0.8768)^t
 <div class="para logical" id="Exponential-Models-5-3-2">
 <div class="para">If you make <span class="process-math">\(n\)</span> payments per year for <span class="process-math">\(t\)</span> years into an annuity that pays interest rate <span class="process-math">\(r\)</span> compounded <span class="process-math">\(n\)</span> times per year, the <dfn class="terminology">future value</dfn>, <span class="process-math">\(FV\text{,}\)</span> of the annuity is</div>
 <div class="displaymath process-math" id="Exponential-Models-5-3-2-8">
-\begin{equation*}
+\begin{gather*}
 FV =\dfrac{P\left[\left(1+\dfrac{r}{n}\right)^{nt}-1\right]}{\dfrac{r}{n}}
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">where each payment is <span class="process-math">\(P\)</span> dollars.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Exponential-Models-5-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2482,20 +2482,20 @@ FV =\dfrac{P\left[\left(1+\dfrac{r}{n}\right)^{nt}-1\right]}{\dfrac{r}{n}}
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-future-value-2-1-1">
 <li id="example-future-value-2-1-1-1">
 <div class="para" id="p-derived-example-future-value-2-1-1-1">We evaluate the formula for <span class="process-math">\(FV\)</span> when <span class="process-math">\(P = 200\text{,}\)</span> <span class="process-math">\(r = 0.05\text{,}\)</span> <span class="process-math">\(n = 12\text{,}\)</span> and <span class="process-math">\(t = 15\text{.}\)</span> Substituting these values into the formula, we find<div class="displaymath process-math" id="example-future-value-2-1-1-1-6">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 FV \amp=\frac{200\left[\left(1+\frac{0.05}{12}\right)^{12(15)}-1\right]}{\frac{0.05}{12}} \\
 \amp = \frac{200[(1.00416)^{180}-1]}{0.0041\overline{6}} \\
 \amp = 53,457.79
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>In <span class="process-math">\(15\)</span> years, Greta’s retirement fund will be worth $<span class="process-math">\(53,457.79\text{.}\)</span>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-future-value-2-1-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
 </li>
 <li id="example-future-value-2-1-1-2">
 <div class="para" id="p-derived-example-future-value-2-1-1-2">We would like to find the value of <span class="process-math">\(t\)</span> when <span class="process-math">\(P = 200\text{,}\)</span> <span class="process-math">\(r = 0.05\text{,}\)</span> <span class="process-math">\(n = 12\text{,}\)</span> and <span class="process-math">\(FV = 100,000\text{,}\)</span> so we must solve the equation<div class="displaymath process-math" id="example-future-value-2-1-1-2-6">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 100,000\amp=\frac{200\left[\left(1+\frac{0.05}{12}\right)^{12t}-1\right]}{\frac{0.05}{12}}\\
 \amp \blert{\text{Isolate the expression in brackets.}} \\
@@ -2508,7 +2508,7 @@ FV \amp=\frac{200\left[\left(1+\frac{0.05}{12}\right)^{12(15)}-1\right]}{\frac{0
 t\amp = \frac{\log (3.08\overline{3})}{12\log(1.0041\overline{6})}\\
 \amp\approx 22.6
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>Greta must contribute for over <span class="process-math">\(22\)</span> years in order to accumulate $<span class="process-math">\(100,000\text{.}\)</span>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#example-future-value-2-1-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
@@ -2532,9 +2532,9 @@ t\amp = \frac{\log (3.08\overline{3})}{12\log(1.0041\overline{6})}\\
 <div class="para">We solve the future value formula for <span class="process-math">\(t\text{:}\)</span>
 </div>
 <div class="displaymath process-math" id="Exponential-Models-5-5-3-1-2">
-\begin{equation*}
+\begin{gather*}
 20,000 = 2500\left(\dfrac{(1.04)^t-1}{0.4}\right)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">to find <span class="process-math">\(t= 8~\)</span> years</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Exponential-Models-5-5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2550,9 +2550,9 @@ t\amp = \frac{\log (3.08\overline{3})}{12\log(1.0041\overline{6})}\\
 <div class="para logical" id="Exponential-Models-5-7-2">
 <div class="para">If you wish to receive <span class="process-math">\(n\)</span> payments per year for <span class="process-math">\(t\)</span> years from a fund that earns interest rate <span class="process-math">\(r\)</span> compounded <span class="process-math">\(n\)</span> times per year, the <dfn class="terminology">present value</dfn>, <span class="process-math">\(PV\text{,}\)</span> of the annuity must be</div>
 <div class="displaymath process-math" id="Exponential-Models-5-7-2-8">
-\begin{equation*}
+\begin{gather*}
 PV =\frac{P\left[1-\left(1+\dfrac{r}{n}\right)^{-nt}\right]}{\dfrac{r}{n}}
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">where each payment is <span class="process-math">\(P\)</span> dollars.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Exponential-Models-5-7-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2571,13 +2571,13 @@ PV =\frac{P\left[1-\left(1+\dfrac{r}{n}\right)^{-nt}\right]}{\dfrac{r}{n}}
 <div class="para logical" id="example-present-value-2-1">
 <div class="para">We would like to find the present value of an annuity in which <span class="process-math">\(P = 400\text{,}\)</span> <span class="process-math">\(r = 0.04\text{,}\)</span> <span class="process-math">\(n = 12\text{,}\)</span> and <span class="process-math">\(t = 5\text{.}\)</span> Substituting these values into the formula gives</div>
 <div class="displaymath process-math" id="example-present-value-2-1-5">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 PV \amp = \frac{400\left[1-\left(1+\frac{0.04}{12}\right)^{-(12)(5)}\right]}{\frac{0.04}{12}}\\
 \amp= \frac{400[1 - (1.00\overline{3})]^{-60}}{0.00\overline{3}}\\
 \amp= 21,719.63
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">Delbert’s Aunt Welthy should deposit $<span class="process-math">\(21,719.63\text{.}\)</span>
 </div>
@@ -2601,9 +2601,9 @@ PV \amp = \frac{400\left[1-\left(1+\frac{0.04}{12}\right)^{-(12)(5)}\right]}{\fr
 <div class="para">We solve the present value formula for <span class="process-math">\(P\text{:}\)</span>
 </div>
 <div class="displaymath process-math" id="Exponential-Models-5-10-3-1-2">
-\begin{equation*}
+\begin{gather*}
 250,000 = \dfrac{P\left[1-\left(1+\dfrac{0.06}{12}\right)^{(12)(30)}\right]}{\dfrac{0.06}{12}}
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">to find <span class="process-math">\(~P=\$1498.88\)</span>
 </div>
@@ -2710,9 +2710,9 @@ PV \amp = \frac{400\left[1-\left(1+\frac{0.04}{12}\right)^{-(12)(5)}\right]}{\fr
 <div class="para logical" id="summary-4-5-3-2-1-5-1-2">
 <div class="para">If you make <span class="process-math">\(n\)</span> payments per year for <span class="process-math">\(t\)</span> years into an annuity that pays interest rate <span class="process-math">\(r\)</span> compounded <span class="process-math">\(n\)</span> times per year, the <dfn class="terminology">future value</dfn>, <span class="process-math">\(FV\text{,}\)</span> of the annuity is</div>
 <div class="displaymath process-math" id="summary-4-5-3-2-1-5-1-2-8">
-\begin{equation*}
+\begin{gather*}
 FV =\dfrac{P\left[\left(1+\dfrac{r}{n}\right)^{nt}-1\right]}{\dfrac{r}{n}}
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">where each payment is <span class="process-math">\(P\)</span> dollars.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#summary-4-5-3-2-1-5-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2728,9 +2728,9 @@ FV =\dfrac{P\left[\left(1+\dfrac{r}{n}\right)^{nt}-1\right]}{\dfrac{r}{n}}
 <div class="para logical" id="summary-4-5-3-2-1-6-1-2">
 <div class="para">If you wish to receive <span class="process-math">\(n\)</span> payments per year for <span class="process-math">\(t\)</span> years from a fund that earns interest rate <span class="process-math">\(r\)</span> compounded <span class="process-math">\(n\)</span> times per year, the <dfn class="terminology">present value</dfn>, <span class="process-math">\(PV\text{,}\)</span> of the annuity must be</div>
 <div class="displaymath process-math" id="summary-4-5-3-2-1-6-1-2-8">
-\begin{equation*}
+\begin{gather*}
 PV =\frac{P\left[1-\left(1+\dfrac{r}{n}\right)^{-nt}\right]}{\dfrac{r}{n}}
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">where each payment is <span class="process-math">\(P\)</span> dollars.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#summary-4-5-3-2-1-6-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -3319,9 +3319,9 @@ PV =\frac{P\left[1-\left(1+\dfrac{r}{n}\right)^{-nt}\right]}{\dfrac{r}{n}}
 <div class="para logical" id="section-4-5-exercises-18-1-1-4-1-1">
 <div class="para">Suppose that the value of <span class="process-math">\(y\)</span> doubles from <span class="process-math">\(t = 0\)</span> to <span class="process-math">\(t = D\text{,}\)</span> so that</div>
 <div class="displaymath process-math" id="section-4-5-exercises-18-1-1-4-1-1-4">
-\begin{equation*}
+\begin{gather*}
 f (D) = 2\cdot f (0)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">Rewrite this fact as an equation in terms of <span class="process-math">\(a\text{,}\)</span> <span class="process-math">\(b\text{,}\)</span> and <span class="process-math">\(D\text{.}\)</span>
 </div>
@@ -3358,9 +3358,9 @@ f (D) = 2\cdot f (0)
 <div class="para logical" id="section-4-5-exercises-19-1-1-4-1-1">
 <div class="para">Suppose that the value of <span class="process-math">\(y\)</span> is halved from <span class="process-math">\(t = 0\)</span> to <span class="process-math">\(t = H\text{,}\)</span> so that</div>
 <div class="displaymath process-math" id="section-4-5-exercises-19-1-1-4-1-1-4">
-\begin{equation*}
+\begin{gather*}
 g(H) = \dfrac{1}{2}\cdot g(0)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">Rewrite this fact as an equation in terms of <span class="process-math">\(a\text{,}\)</span> <span class="process-math">\(b\text{,}\)</span> and <span class="process-math">\(H\text{.}\)</span>
 </div>
@@ -3593,9 +3593,9 @@ g(H) = \dfrac{1}{2}\cdot g(0)
 <div class="para logical" id="section-4-5-exercises-26-1-1">
 <div class="para">If the population of a particular animal is very small, inbreeding will cause a loss of genetic diversity. In a population of <span class="process-math">\(N\)</span> individuals, the percent of the species’ original genetic variation that remains after <span class="process-math">\(t\)</span> generations is given by</div>
 <div class="displaymath process-math" id="section-4-5-exercises-26-1-1-3">
-\begin{equation*}
+\begin{gather*}
 V=V_0\left(1-\dfrac{1}{2N} \right)^t 
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">(Source: Chapman and Reiss, 1992)</div>
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="section-4-5-exercises-26-1-1-4">

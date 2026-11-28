@@ -69,14 +69,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.1';
+eBookConfig.runestone_version = '8.4.4';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.82b21a4699b89209.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.35a40fea06647cf2.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7062ede5334282a6.css">
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdn.geogebra.org/apps/deployggb.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -1661,9 +1661,9 @@ let ggbParams = {
 <div class="para logical" id="Logarithm-Scales-2-12">
 <div class="para">We’d need to keep in mind that we are plotting the logs of the animals’ masses, and not the actual masses. However, remember that a logarithm is really an exponent! For example, the mass of the horse is 300 kg, and</div>
 <div class="displaymath process-math" id="Logarithm-Scales-2-12-1">
-\begin{equation*}
+\begin{gather*}
 \text{since} ~~~\log_{10}(300) = {\blert{2.48}}, ~~~\text{then} ~~~ 10^{\blert{2.48}} = 300
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">So instead of plotting the logs from the table, we will plot powers of 10 that give the actual masses of the animals, like this:</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Logarithm-Scales-2-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1977,12 +1977,12 @@ let ggbParams = {
 <div class="para logical" id="Logarithm-Scales-4-8">
 <div class="para">As we move from left to right on this scale, we <em class="emphasis">multiply</em> the value at the previous tick mark by <span class="process-math">\(10^{0.1}\text{,}\)</span> or about <span class="process-math">\(1.258\text{.}\)</span> For example,</div>
 <div class="displaymath process-math" id="Logarithm-Scales-4-8-4">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 10^{0.2} \amp = 1.258 \times   10^{0.1} = 1.585\\
 10^{0.3} \amp = 1.585 \times   10^{0.1} = 1.995
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="para">and so on. Moving up by equal increments on a log scale does not add equal amounts to the values plotted; it <em class="emphasis">multiplies</em> the values by equal <em class="emphasis">factors</em>.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Logarithm-Scales-4-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2038,12 +2038,12 @@ let ggbParams = {
 <div class="para logical" id="example-logscale-half-step-2-3">
 <div class="para">Now, <span class="process-math">\(10^{1.5} = 10\sqrt{10}\text{,}\)</span> or approximately <span class="process-math">\(31.62\text{.}\)</span> Note how equal increments of <span class="process-math">\(0.5\)</span> on the log scale correspond to equal factors of <span class="process-math">\(10^{0.5}\)</span> in the values plotted:</div>
 <div class="displaymath process-math" id="example-logscale-half-step-2-3-5">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 10 \times 3.162 \amp = 31.62~~~~ \text{ and }~~~~ 31.62 \times 3.162 = 100\\
 10^1 \times 10^{0.5} \amp = 101.5~~~~ \text{ and }~~~~  101.5 \times 10^{0.5} = 10^2
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-logscale-half-step-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -2223,9 +2223,9 @@ let ggbParams = {
 <div class="para logical" id="Logarithm-Scales-5-2">
 <div class="para">You may have already encountered log scales in some everyday applications. A simple example is the <dfn class="terminology">pH scale</dfn>, used by chemists to measure the acidity of a substance or chemical compound. This scale is based on the concentration of hydrogen ions in the substance, denoted by <span class="process-math">\([H^+]\text{.}\)</span> The pH value is defined by the formula</div>
 <div class="displaymath process-math" id="Logarithm-Scales-5-2-4">
-\begin{equation*}
+\begin{gather*}
 \text{pH}=-\log_{10}\left([H^+]\right)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">Values for pH fall between <span class="process-math">\(0\)</span> and <span class="process-math">\(14\text{,}\)</span> with <span class="process-math">\(7\)</span> indicating a neutral solution. The lower the pH value, the more acidic the substance. Some common substances and their pH values are shown in the table.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Logarithm-Scales-5-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2297,9 +2297,9 @@ let ggbParams = {
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-pH-2-1-1">
 <li id="example-pH-2-1-1-1">
 <div class="para" id="p-derived-example-pH-2-1-1-1">We use a calculator to evaluate the pH formula with <span class="process-math">\([H^+] = 3.98\times10^{-5}\text{.}\)</span><div class="displaymath process-math" id="example-pH-2-1-1-1-2">
-\begin{equation*}
+\begin{gather*}
 \text{pH} = -\log_{10}{(3.98 \times   10^{-5})} \approx 4.4
-\end{equation*}
+\end{gather*}
 </div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-pH-2-1-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
@@ -2308,21 +2308,21 @@ let ggbParams = {
 <div class="para logical" id="example-pH-2-1-1-2-1">
 <div class="para">We solve the equation</div>
 <div class="displaymath process-math" id="example-pH-2-1-1-2-1-1">
-\begin{equation*}
+\begin{gather*}
 7.5 = -\log_{10}\left([H^+]\right)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">for <span class="process-math">\([H^+]\text{.}\)</span> First, we write</div>
 <div class="displaymath process-math" id="example-pH-2-1-1-2-1-3">
-\begin{equation*}
+\begin{gather*}
 -7.5 = \log_{10}\left([H^+]\right)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">Then we convert the equation to exponential form to get</div>
 <div class="displaymath process-math" id="example-pH-2-1-1-2-1-4">
-\begin{equation*}
+\begin{gather*}
 [H^+] = 10^{-7.5}\approx 3.2 \times 10^{-8}
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">The hydrogen ion concentration of the water is <span class="process-math">\(3.2 \times 10^{-8}\text{.}\)</span>
 </div>
@@ -2364,9 +2364,9 @@ let ggbParams = {
 <div class="para logical" id="Logarithm-Scales-6-2">
 <div class="para">The <dfn class="terminology">decibel scale</dfn>, used to measure the loudness or intensity of a sound, is another example of a logarithmic scale. The loudness of a sound is measured in decibels, <span class="process-math">\(D, \)</span> by</div>
 <div class="displaymath process-math" id="Logarithm-Scales-6-2-4">
-\begin{equation*}
+\begin{gather*}
 D=10 \log_{10}\left(\frac{I}{10^{-12}}\right)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">where <span class="process-math">\(I\)</span> is the intensity of its sound waves (in watts per square meter). The table below shows the intensity of some common sounds, measured in watts per square meter.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Logarithm-Scales-6-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2411,10 +2411,10 @@ D=10 \log_{10}\left(\frac{I}{10^{-12}}\right)
 <div class="para logical" id="Logarithm-Scales-6-4">
 <div class="para">Consider the ratio of the intensity of thunder to that of a whisper:</div>
 <div class="displaymath process-math" id="Logarithm-Scales-6-4-1">
-\begin{equation*}
+\begin{gather*}
 \frac{\text{Intensity of thunder}}{\text{Intensity of a whisper}}
 = \frac{10^{-1}}{10^{-10}}= 10^9
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">Thunder is <span class="process-math">\(10^9\text{,}\)</span> or one billion times more intense than a whisper. It would be impossible to show such a wide range of values on a graph. When we use a log scale, however, there is a difference of only 90 decibels between a whisper and thunder.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Logarithm-Scales-6-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2443,37 +2443,37 @@ D=10 \log_{10}\left(\frac{I}{10^{-12}}\right)
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-decibels-2-1-1">
 <li id="example-decibels-2-1-1-1">
 <div class="para" id="p-derived-example-decibels-2-1-1-1">We evaluate the decibel formula with <span class="process-math">\(I = \alert{10^{-11}}\)</span> to find<div class="displaymath process-math" id="example-decibels-2-1-1-1-2">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 D \amp = 10 \log_{10}\left(\frac{\alert{10^{-11}}} {10^{-12}}\right)
 = 10 \log_{10} {(10^1)}\\ 
 \amp = 10(1) = 10 \text{ decibels}
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#example-decibels-2-1-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
 </li>
 <li id="example-decibels-2-1-1-2">
 <div class="para" id="p-derived-example-decibels-2-1-1-2">We let <span class="process-math">\(I_b\)</span> stand for the sound intensity of breathing, and <span class="process-math">\(I_c\)</span> stand for the intensity of normal conversation. We are looking for the ratio <span class="process-math">\(I_c/I_b\text{.}\)</span> From part (a), we know that<div class="displaymath process-math" id="example-decibels-2-1-1-2-4">
-\begin{equation*}
+\begin{gather*}
 I_w = 10^{-11}
-\end{equation*}
+\end{gather*}
 </div>and from the formula for decibels, we have<div class="displaymath process-math" id="example-decibels-2-1-1-2-5">
-\begin{equation*}
+\begin{gather*}
 40 = 10 \log_{10}\left(\frac{I_c}{10^{-12}}\right)
-\end{equation*}
+\end{gather*}
 </div>which we can solve for <span class="process-math">\(I_c\text{.}\)</span> Dividing both sides of the equation by <span class="process-math">\(10\)</span> and rewriting in exponential form, we have<div class="displaymath process-math" id="example-decibels-2-1-1-2-8">
-\begin{equation*}
+\begin{align*}
 \begin{aligned}[t]
 \dfrac{I_c}{10^{-12}} \amp = 10^4\amp\amp \blert{\text{Multiply both sides by }10^{-12}.}\\
 I_c \amp = 10^4(10^{-12}) = 10^{-8}
 \end{aligned}
-\end{equation*}
+\end{align*}
 </div>Finally, we compute the ratio <span class="process-math">\(\dfrac{I_c}{I_b}\text{:}\)</span><div class="displaymath process-math" id="example-decibels-2-1-1-2-10">
-\begin{equation*}
+\begin{gather*}
 \frac{I_c}{I_b}= \frac{10^{-8}}{10^{-11}}= 10^3
-\end{equation*}
+\end{gather*}
 </div>Normal conversation is <span class="process-math">\(1000\)</span> times more intense than breathing.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#example-decibels-2-1-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
 </li>
@@ -2544,9 +2544,9 @@ I_c \amp = 10^4(10^{-12}) = 10^{-8}
 <div class="para logical" id="Logarithm-Scales-7-2">
 <div class="para">One method for measuring the magnitude of an earthquake compares the amplitude <span class="process-math">\(A\)</span> of its seismographic trace with the amplitude <span class="process-math">\(A_0\)</span> of the smallest detectable earthquake. The log of their ratio is the Richter magnitude, <span class="process-math">\(M\text{.}\)</span> Thus,</div>
 <div class="displaymath process-math" id="Logarithm-Scales-7-2-5">
-\begin{equation*}
+\begin{gather*}
 M=\log_{10}\left(\frac{A}{A_0} \right)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#Logarithm-Scales-7-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -2574,17 +2574,17 @@ M=\log_{10}\left(\frac{A}{A_0} \right)
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="example-northridge-earthquake-2-1-1">
 <li id="example-northridge-earthquake-2-1-1-1">
 <div class="para" id="p-derived-example-northridge-earthquake-2-1-1-1">The amplitude <span class="process-math">\(A\)</span> of the Northridge quake is given by<div class="displaymath process-math" id="example-northridge-earthquake-2-1-1-1-2">
-\begin{equation*}
+\begin{gather*}
 6.9 = \log_{10}\left(\dfrac{A}{A_0}\right)
-\end{equation*}
+\end{gather*}
 </div>and by rewriting in exponential form we find<div class="displaymath process-math" id="example-northridge-earthquake-2-1-1-1-3">
-\begin{equation*}
+\begin{gather*}
 A = 10^{6.9}A_0
-\end{equation*}
+\end{gather*}
 </div>An earthquake 100 times as powerful would have amplitude<div class="displaymath process-math" id="example-northridge-earthquake-2-1-1-1-4">
-\begin{equation*}
+\begin{gather*}
 100 A = 100 \cdot 10^{6.9}A_0 = 10^{8.9}A_0
-\end{equation*}
+\end{gather*}
 </div>Thus, the magnitude of the more powerful quake is<div class="displaymath process-math" id="example-northridge-earthquake-2-1-1-1-5">
 \begin{align*}
 M \amp = \log_{10}\left(\dfrac{10^{8.9}A_0}{A_0}\right)\\
@@ -2596,17 +2596,17 @@ M \amp = \log_{10}\left(\dfrac{10^{8.9}A_0}{A_0}\right)\\
 </li>
 <li id="example-northridge-earthquake-2-1-1-2">
 <div class="para" id="p-derived-example-northridge-earthquake-2-1-1-2">In part (a) we used the Richter formula to find that the amplitude of the Northridge quake was<div class="displaymath process-math" id="example-northridge-earthquake-2-1-1-2-1">
-\begin{equation*}
+\begin{gather*}
 A = 10^{6.9}A_0
-\end{equation*}
+\end{gather*}
 </div>Similarly, the amplitude of the San Francisco quake was<div class="displaymath process-math" id="example-northridge-earthquake-2-1-1-2-2">
-\begin{equation*}
+\begin{gather*}
 A = 10^{7.1}A_0
-\end{equation*}
+\end{gather*}
 </div>So the ratio of their amplitudes is<div class="displaymath process-math" id="example-northridge-earthquake-2-1-1-2-3">
-\begin{equation*}
+\begin{gather*}
 \frac{10^{7.1}A_0}{10^{6.9}A_0}= 10^{0.2}
-\end{equation*}
+\end{gather*}
 </div>The San Francisco earthquake was <span class="process-math">\(10^{0.2}\text{,}\)</span> or approximately 1.58 times as powerful as the Northridge quake.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#example-northridge-earthquake-2-1-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
 </li>
@@ -2753,9 +2753,9 @@ A = 10^{7.1}A_0
 <div class="para logical" id="summary-5-4-3-2-1-3-1">
 <div class="para">The pH value of a substance is defined by the formula</div>
 <div class="displaymath process-math" id="summary-5-4-3-2-1-3-1-1">
-\begin{equation*}
+\begin{gather*}
 \text{pH}=-\log_{10}\left([H^+]\right)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">where <span class="process-math">\([H^+]\)</span> denotes the concentration of hydrogen ions in the substance.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#summary-5-4-3-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2766,9 +2766,9 @@ A = 10^{7.1}A_0
 <div class="para logical" id="summary-5-4-3-2-1-4-1">
 <div class="para">The loudness of a sound is measured in decibels, <span class="process-math">\(D\text{,}\)</span> by</div>
 <div class="displaymath process-math" id="summary-5-4-3-2-1-4-1-2">
-\begin{equation*}
+\begin{gather*}
 D=10 \log_{10}\left(\frac{I}{10^{-12}}\right)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">where <span class="process-math">\(I\)</span> is the intensity of its sound waves (in watts per square meter).</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#summary-5-4-3-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2779,9 +2779,9 @@ D=10 \log_{10}\left(\frac{I}{10^{-12}}\right)
 <div class="para logical" id="summary-5-4-3-2-1-5-1">
 <div class="para">The Richter magnitude, <span class="process-math">\(M\text{,}\)</span> of an earthquake is given by</div>
 <div class="displaymath process-math" id="summary-5-4-3-2-1-5-1-2">
-\begin{equation*}
+\begin{gather*}
 M=\log_{10}\left(\frac{A}{A_0} \right)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">where <span class="process-math">\(A\)</span> is the amplitude of its seismographic trace and <span class="process-math">\(A_0\)</span> is the amplitude of the smallest detectable earthquake.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#summary-5-4-3-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -2968,9 +2968,9 @@ M=\log_{10}\left(\frac{A}{A_0} \right)
 <div class="para logical" id="section-5-4-exercises-12-1-1">
 <div class="para">The magnitude of a star is a measure of its brightness. It is given by the formula</div>
 <div class="displaymath process-math" id="section-5-4-exercises-12-1-1-1">
-\begin{equation*}
+\begin{gather*}
 m = 4.83 - 2.5 \log L
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">where <span class="process-math">\(L\)</span> is the luminosity of the star, measured in solar units. Calculate the magnitude of the stars whose luminosities are given in the figure.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-5-4-exercises-12-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -3242,9 +3242,9 @@ m = 4.83 - 2.5 \log L
 <div class="para logical" id="section-5-4-exercises-22-21-1-1">
 <div class="para">The magnitude, <span class="process-math">\(m\text{,}\)</span> of a star is a function of its luminosity, <span class="process-math">\(L\text{,}\)</span> given by</div>
 <div class="displaymath process-math" id="section-5-4-exercises-22-21-1-1-3">
-\begin{equation*}
+\begin{gather*}
 m = 4.83 - 2.5 \log (L)
-\end{equation*}
+\end{gather*}
 </div>
 <div class="para">If one star is <span class="process-math">\(10\)</span> times as luminous as another star,  is the difference in their magnitudes?</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-5-4-exercises-22-21-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
