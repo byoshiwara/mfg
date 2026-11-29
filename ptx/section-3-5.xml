@@ -8,14 +8,14 @@
 
 <p>So far, we have studied functions that relate values of an output variable to values of a single input variable. But it is not uncommon for an output variable to depend on two or more inputs. Many familiar formulas describe functions of several variables.</p>
 <p>For example, the perimeter of a rectangle depends on its length and width. The volume of a cylinder depends on its radius and height. The distance you travel depends on your speed and the time you spent traveling. Each of these formulas can be written with function notation.
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                     \amp P = f(l,w) = 2l + 2w \amp\amp \text{Perimeter is a function of length and width.}\\
                     \amp V = f(r, h) = \pi r^2h \amp\amp \text{Volume is a function of radius and height.}\\
                     \amp d = f(r, t) = rt \amp\amp \text{Distance is a function of rate and time.}
-                    \end{aligned}</me><!--*****--></p>
+                    \end{aligned}</mrow></md><!--*****--></p>
 
 <example xml:id="example-rental-car"><statement><p>The cost, <m>C</m>, of driving a rental car is given by the function
-    <me>C = f(t,g) = 129.95t + 3.80g</me>
+    <md><mrow>C = f(t,g) = 129.95t + 3.80g</mrow></md>
 where <m>t</m> is the number of days you rent the car and <m>g</m> is the number of gallons of gas you buy.
     <ol marker="a.">
         <li><p>Evaluate <m>f(3,10)</m> and explain what it means.</p></li>
@@ -24,14 +24,14 @@ where <m>t</m> is the number of days you rent the car and <m>g</m> is the number
 
 <solution><p><ol marker="a.">
     <li><p>We substitute <m>3</m> for <m>t</m> and <m>10</m> for <m>g</m> to find
-        <me>f(3, 10) = 129.95(3) + 3.80(10) = 417.85</me>
+        <md><mrow>f(3, 10) = 129.95(3) + 3.80(10) = 417.85</mrow></md>
     It will cost $<m>417.85</m> to rent a car for <m>3</m> days and buy <m>10</m> gallons of gas.</p></li>
     <li><p>We would like to find the value of <m>g</m> when <m>t = 2</m> and <m>C = 350</m>. That is, we want to solve the equation
-        <!--*****--><me>\begin{aligned}[t]
+        <!--*****--><md><mrow>\begin{aligned}[t]
                         350 \amp = f(2,g) = 129.95(2) + 3.80g \\
                         350 \amp = 259.90 + 3.80g \\
                         g \amp = 23.7
-                        \end{aligned}</me><!--*****-->
+                        \end{aligned}</mrow></md><!--*****-->
     You can buy <m>23.7</m> gallons of gas.</p></li>
 </ol></p></solution></example>
 
@@ -87,7 +87,7 @@ where <m>t</m> is the number of days you rent the car and <m>g</m> is the number
         </pg-code> 
         <statement>
             <p>The maximum height that the water stream from a fire hose can reach depends on the water pressure and the diameter of the nozzle, and is given by the function
-            <me>H = f(P, n) = 26 + \dfrac{5}{8}P + 5n</me>
+            <md><mrow>H = f(P, n) = 26 + \dfrac{5}{8}P + 5n</mrow></md>
             where <m>P</m> is the nozzle pressure in psi, and <m>n</m> is measured in <m>\dfrac{1}{8}</m>-inch increments over the standard nozzle diameter of <m>\dfrac{3}{4}</m> inch.</p>
             <p><ol marker="a">
                 <li><p>Evaluate <m>f(40, 2)</m> and explain what it means.</p>
@@ -107,7 +107,7 @@ where <m>t</m> is the number of days you rent the car and <m>g</m> is the number
 
 <exercise component="main"><title>Practice 1</title>
 <statement><p>The maximum height that the water stream from a fire hose can reach depends on the water pressure and the diameter of the nozzle, and is given by the function
-            <me>H = f(P, n) = 26 + \dfrac{5}{8}P + 5n</me>
+            <md><mrow>H = f(P, n) = 26 + \dfrac{5}{8}P + 5n</mrow></md>
 where <m>P</m> is the nozzle pressure in psi, and <m>n</m> is measured in <m>\dfrac{1}{8}</m>-inch increments over the standard nozzle diameter of <m>\dfrac{3}{4}</m> inch.</p>
     <p><ol marker="a.">
         <li><p>Evaluate <m>f(40, 2)</m> and explain what it means.</p></li>
@@ -587,7 +587,7 @@ where <m>P</m> is the nozzle pressure in psi, and <m>n</m> is measured in <m>\df
 <p component="webwork">In <xref ref="exercise-loadw" text="title"/>, you should find that the load varies directly with width when the depth is <m>3</m> centimeters. In fact, the load varies directly with width for any fixed depth.</p>
     
 <p> In <xref ref="example-load" text="type-global"/>, we saw that the load varies with the square of depth when the width is <m>3</m> centimeters, and this relationship also holds for any value of <m>w</m>. Consequently, we can find a constant <m>k</m> such that 
-    <me>\text{load} = k \cdot \text{width} \cdot \text{depth}^2</me>
+    <md><mrow>\text{load} = k \cdot \text{width} \cdot \text{depth}^2</mrow></md>
 This relationship between variables is an example of <term>joint variation</term><idx>joint variation</idx>.</p>
 
 <xi:include href="./assemblage-joint-variation.xml" /> 
@@ -623,11 +623,11 @@ This relationship between variables is an example of <term>joint variation</term
 
 <example xml:id="example-load2"><statement><p>Find a formula for load as a function of width and depth for the data in <xref ref="example-load" text="type-global"/>.</p></statement>
 <solution><p>The function we want has the form
-    <me>L = f (w, d) = kwd^2</me>
+    <md><mrow>L = f (w, d) = kwd^2</mrow></md>
 for some value of <m>k</m>. We use the fact that <m>L = 10</m> when <m>w = 1</m> and <m>d = 1</m>. Then
-    <me>10 = k(1)(1^2)</me>
+    <md><mrow>10 = k(1)(1^2)</mrow></md>
 so <m>k = 10</m>. The formula for load as a function of width and depth is
-    <me>L = 10wd^2</me>
+    <md><mrow>L = 10wd^2</mrow></md>
 You can check that this formula works for all the values in the table.</p></solution></example>
 
 <exercise component="webwork"><title>Practice 4</title>
@@ -820,7 +820,7 @@ You can check that this formula works for all the values in the table.</p></solu
 <p>It is possible to make graphs in three dimensions for functions of two variables, but we will not do that here. Instead, we will represent such functions graphically by holding one of the two variables constant.</p>
 
 <example xml:id="example-load3"><statement><p>In <xref ref="example-load2" text="type-global"/>, we found a formula for the load a beam can support,
-    <me>L = 10wd^2</me>
+    <md><mrow>L = 10wd^2</mrow></md>
 <ol marker="a.">
         <li><p>Graph <m>L</m> as a function of <m>w</m> for <m>d = 1, 2, 3,</m> and <m>4</m>.</p></li>
         <li><p>Graph <m>L</m> as a function of <m>d</m> for <m>w = 1, 2, 3,</m> and <m>4</m>.</p></li>
@@ -828,24 +828,24 @@ You can check that this formula works for all the values in the table.</p></solu
 
 <solution><p><ol marker="a.">
     <li><p>We make four graphs on the same grid, one for each value of <m>d</m>:
-        <!--*****--><me>\begin{aligned}[t]
+        <!--*****--><md><mrow>\begin{aligned}[t]
                         \text{when } d \amp= 1, \amp\amp L = 10w \\
                         \text{when } d \amp= 2, \amp\amp L = 40w \\
                         \text{when } d \amp= 3, \amp\amp L = 90w \\
                         \text{when } d \amp= 4, \amp\amp L = 160w
-                        \end{aligned}</me><!--*****-->
+                        \end{aligned}</mrow></md><!--*****-->
     The graphs are shown at left below. We can see that <m>L</m> varies directly with the width of the beam for any fixed value of its depth.</p>
         <sidebyside widths="45% 45%">
             <image source="images/fig-load-vs-width"><description>graphs of load vs width</description></image>
             <image source="images/fig-load-vs-depth2"><description>graphs of load vs depth</description></image>
         </sidebyside></li>
     <li><p>We make one graph for each value of <m>w</m>:
-        <!--*****--><me>\begin{aligned}[t]
+        <!--*****--><md><mrow>\begin{aligned}[t]
                         \text{when } w \amp= 1, \amp\amp L = 10d^2 \\
                         \text{when } w \amp= 2, \amp\amp L = 20d^2 \\
                         \text{when } w \amp= 3, \amp\amp L = 30d^2 \\
                         \text{when } w \amp= 4, \amp\amp L = 40d^2
-                        \end{aligned}</me><!--*****-->
+                        \end{aligned}</mrow></md><!--*****-->
     The graphs are shown at right above. For any fixed value of its width, <m>L</m> varies directly with the square of depth.</p></li>
 </ol></p></solution></example>
 

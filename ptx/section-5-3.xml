@@ -5,13 +5,13 @@
 <title>The Natural Base</title><idx><em>e</em></idx>
 
 <introduction><p>We have looked at logarithms with various bases, and in particular we studied the common or base 10 logarithms, which often appear in applications. There is another base for logarithms and exponential functions that is often used in applications. This base is an irrational number called <m>e</m>, where
-	<me>\blert{e \approx 2.71828182845}</me>
+	<md><mrow>\blert{e \approx 2.71828182845}</mrow></md>
 The number <m>e</m> is essential for many advanced topics, and it is often called the <term>natural base</term>.<idx>natural base</idx> It may seem strange to use an irrational number as the base for exponential functions, but just as the irrational number <m>\pi</m> arises naturally in geometry, so does <m>e</m> arise in calculus and its applications. At the end of this section we'll look at a specific case of how base <m>e</m> occurs, and how its use is connected to the ideas and techniques of calculus.</p></introduction>
 
 <subsection><title>The Natural Exponential Function</title>
 
 <p>The <term>natural exponential function</term><idx>natural exponential function</idx> is the function 
-    <me>f(x) = e^x</me> 
+    <md><mrow>f(x) = e^x</mrow></md> 
 Values for <m>e^x</m> can be obtained with a calculator using the <m>\boxed{e^x}</m> key ( <kbd>2nd</kbd> <kbd>LN</kbd> on most calculators). For example, you can evaluate <m>e^1</m> by pressing</p>
 <p><kbd>2nd</kbd> <kbd>LN</kbd> <m>1</m></p>
 <p>to confirm the value of <m>e</m> given above. (We'll explain why we use the <kbd>2nd</kbd> <kbd>LN</kbd> key a little later.)</p>
@@ -159,7 +159,7 @@ Values for <m>e^x</m> can be obtained with a calculator using the <m>\boxed{e^x}
 <image width="70%" source="images/height.png"><description>bell curve of male height</description></image>
 
 <example><statement><p>The normal distribution above shows the heights of men in the US. The average or mean height for men is 70 inches, and the formula for the graph is
-        <me>f(x) = 0.13~ e^{-(x-70)^2/18}</me>
+        <md><mrow>f(x) = 0.13~ e^{-(x-70)^2/18}</mrow></md>
 The probability that a given man has a height between two values is the area under the curve between those values. Evaluate the function for <m>x=70</m> and for <m>x=67</m>.</p></statement>
 
 <solution><p>To evaluate the function we follow the order of operations. For <m>x=70</m> we have
@@ -175,7 +175,7 @@ The probability that a given man has a height between two values is the area und
 
 <exercise component="main"><title>Practice 2</title>
 <statement><p>The logistic function shown above models the spread of Covid in China during the 2020 epidemic. It gives the number of infections <m>N(t)</m>, in thousands, reported <m>t</m> days after January 21, 2020. The equation for this model is
-    <me>N(t) = \dfrac{83.5}{1+267~ e^{-0.214t}}</me>
+    <md><mrow>N(t) = \dfrac{83.5}{1+267~ e^{-0.214t}}</mrow></md>
 According to the model, how many cases of Covid were reported on February 20 (day <m>t=30</m>)?</p></statement>
 
 <solution><p>58,194 cases</p></solution></exercise>
@@ -197,13 +197,13 @@ According to the model, how many cases of Covid were reported on February 20 (da
 
 <assemblage><title>The Natural Logarithm</title><idx>natural logarithm</idx>
 	<p>The natural logarithm is the logarithm base <m>e</m>.
-		<me>\ln (x) = \log_{e}{(x)}, ~~~~ x\gt 0</me></p>
+		<md><mrow>\ln (x) = \log_{e}{(x)}, ~~~~ x\gt 0</mrow></md></p>
 </assemblage>
 
 <p>The natural logarithm of <m>x</m> is the exponent to which <m>e</m> must be raised to produce <m>x</m>. For example, the natural logarithm of <m>10</m>, or <m>\ln (10)</m>, is the solution of the equation
-	<me>e^y = 10</me>
+	<md><mrow>e^y = 10</mrow></md>
 You can verify on your calculator that
-	<me>e^{\alert{2.3}} ~~ \approx 10 \text{ or } ~~ \ln(10) \approx \alert{2.3}</me></p>
+	<md><mrow>e^{\alert{2.3}} ~~ \approx 10 \text{ or } ~~ \ln(10) \approx \alert{2.3}</mrow></md></p>
 
 <p>As is the case with exponential and log functions with other bases, the <term>natural log function</term><idx>natural log function</idx>, <m>y= \ln {(x)}</m>, and the natural exponential function, <m>f(x) = e^x</m>, <q>undo</q> each other, so they are inverse functions. (This is why many calculators use <kbd>2nd</kbd> <kbd>LN</kbd> to indicate <m>e^x</m>.) </p>
 
@@ -322,16 +322,16 @@ You can verify on your calculator that
 <p>Natural logs obey the same conversion formulas that work for logs to other bases.</p>
 
 <assemblage><title>Conversion Formulas for Natural Logs</title>
-    <p><me>\blert{y = \ln (x)} ~~\text{ if and only if } ~~ \blert{e^y = x}</me></p>    
+    <p><md><mrow>\blert{y = \ln (x)} ~~\text{ if and only if } ~~ \blert{e^y = x}</mrow></md></p>    
 </assemblage>
 
 <p>The conversion formulas are just another way of saying the the the natural log function, <m>g(x) = \ln (x)</m>, and the natural exponential function, <m>f(x) = e^x</m>, are inverse functions.</p> 
 
 <p>In particular,
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
     \ln(e) \amp = 1 \text{ because } e^1 = e \\
     \ln(1) \amp = 0  \text{ because } e^0 = 1 \\
-    \end{aligned}</me><!--*****--></p>
+    \end{aligned}</mrow></md><!--*****--></p>
 
 <exercise component="webwork"><title>QuickCheck 2</title>
 <webwork>
@@ -369,9 +369,9 @@ You can verify on your calculator that
 <p>Because the functions <m>~y = e^x~</m> and <m>~y = \ln x~</m> are inverse functions, the following properties are also true.</p>
 
 <assemblage><title>The Natural log and <m>e^x</m></title>
-	<p><me>
+	<p><md><mrow>
 			\ln{e^x} = x,~~\text{ for all }x, ~~~~~\text{ and }~~~e^{\ln (x)} = x,~~\text{ for }x \gt 0
-		</me></p>
+		</mrow></md></p>
 </assemblage>
 
 <example xml:id="example-simplify-ln-and-exp"><statement><p>Simplify each expression.
@@ -382,9 +382,9 @@ You can verify on your calculator that
 
 <solution><p><ol marker="a.">
 		<li><p>The natural log is the log base <m>e</m>, and hence the inverse of <m>e^x</m>. Therefore,
-			<me>\ln \left({e^{0.3x}}\right) = 0.3x</me></p></li>
+			<md><mrow>\ln \left({e^{0.3x}}\right) = 0.3x</mrow></md></p></li>
 		<li><p>First, we simplify the exponent using the third property of logs to get
-			<me>2 \ln(x + 3) = \ln\left((x + 3)^2\right)</me>
+			<md><mrow>2 \ln(x + 3) = \ln\left((x + 3)^2\right)</mrow></md>
 		Then <m>e^{2 \ln(x+3)} = e^{\ln\left((x+3)^2\right)} = (x + 3)^2</m>.</p></li>
 </ol></p></solution></example>
 
@@ -448,9 +448,9 @@ You can verify on your calculator that
 		</ol></p></statement>
 <solution><p><ol marker="a">
 		<li><p>We convert the equation to logarithmic form and evaluate using a calculator.
-			<me>x = \ln (0.24) \approx -1.427</me></p></li>
+			<md><mrow>x = \ln (0.24) \approx -1.427</mrow></md></p></li>
 		<li><p>We convert the equation to exponential form and evaluate.
-			<me>x = e^{3.5} \approx 33.1155</me></p></li>
+			<md><mrow>x = e^{3.5} \approx 33.1155</mrow></md></p></li>
 	</ol></p></solution></example>
 
 <exercise component="webwork"><title>Practice 5</title>
@@ -539,12 +539,12 @@ You can verify on your calculator that
 </solution></example>
 
 <note><p>We can also solve the equation in <xref ref="example-solve-natural-exponential" text="type-global"/>,
-	<me>7 = e^{0.4x}</me>
+	<md><mrow>7 = e^{0.4x}</mrow></md>
 by taking the natural logarithm of both sides. This gives us
-	<!--*****--><me>\begin{aligned}[t]
+	<!--*****--><md><mrow>\begin{aligned}[t]
 	               \ln (7) \amp = \ln e^{0.4x}\amp\amp \blert{\text{Simplify the right side.}} \\
 	               \ln (7) \amp = 0.4x
-	               \end{aligned}</me><!--*****-->
+	               \end{aligned}</mrow></md><!--*****-->
 because <m>\ln{(e^a)} = a</m> for any number <m>a</m>. We then proceed with the solution as before.</p></note>
 
 <exercise component="webwork"><title>Practice 6</title>
@@ -553,7 +553,7 @@ because <m>\ln{(e^a)} = a</m> for any number <m>a</m>. We then proceed with the 
             $a = Compute("-5*ln(9.7/16)");
         </pg-code> 
         <statement>
-            <p>Solve <me>80 -16e^{-0.2x} = 70.3</me></p>
+            <p>Solve <md><mrow>80 -16e^{-0.2x} = 70.3</mrow></md></p>
             <p><m>x=</m><var name="$a" width="15"/> </p>
         </statement>
         <solution>
@@ -562,28 +562,28 @@ because <m>\ln{(e^a)} = a</m> for any number <m>a</m>. We then proceed with the 
     </webwork></exercise>
 
 <exercise component="main"><title>Practice 6</title>
-<statement><p>Solve <me>~80 -16e^{-0.2x} = 70.3</me></p>
+<statement><p>Solve <md><mrow>~80 -16e^{-0.2x} = 70.3</mrow></md></p>
 </statement>
 
 <solution><p>Isolate the power, take the natural log of both sides, and solve as usual to find <m>x = -5 \ln \left(\dfrac{9.7}{16} \right)\approx 2.5023</m></p>
 </solution></exercise>
 
 <example xml:id="example-solve-logistic"><statement><p>The logistic function 
-    <me>P = \dfrac{20}{1 + 5e^{-0.4t}}</me> 
+    <md><mrow>P = \dfrac{20}{1 + 5e^{-0.4t}}</mrow></md> 
 has its upper bound at <m>~P=20</m>. Find the value of <m>t</m> for which <m>~P=10</m>.</p>
 </statement>
 
 <solution><p>We must solve the equation <m>~10 = \dfrac{20}{1 + 5e^{-0.4t}}~</m> for <m>t</m>. To begin, we multiply both sides of the equation by the denominator, <m>1 + 5e^{-0.4t}</m>, to get
-    <me>1 + 5e^{-0.4t} = \dfrac{20}{10} = 2</me> 
+    <md><mrow>1 + 5e^{-0.4t} = \dfrac{20}{10} = 2</mrow></md> 
 Then we isolate the power, <m>e^{-kt}</m>, as follows:
     <md><mrow>1 + 5e^{-0.4t} \amp = 2 \amp \amp \blert{\text{Subtract 1 from both sides, then divide by 5.}}</mrow>
         <mrow>e^{-0.4kt} \amp = 0.2 </mrow> </md>          
 Next, we take the natural logarithm of both sides to get
-        <me>\ln {(e^{-0.4t})} = \ln{(0.2)}</me>
+        <md><mrow>\ln {(e^{-0.4t})} = \ln{(0.2)}</mrow></md>
 and recall that <m>\ln {(e^x)} = x</m> to simplify the left side.
-        <me>-0.4t = \ln{(0.2)}</me>
+        <md><mrow>-0.4t = \ln{(0.2)}</mrow></md>
 Finally, we divide both sides by <m>-0.4</m> to solve for <m>t</m>.
-        <me>t =\frac{-\ln{(0.2)}}{0.4} \approx 4.02</me></p>
+        <md><mrow>t =\frac{-\ln{(0.2)}}{0.4} \approx 4.02</mrow></md></p>
 </solution></example>
 
 <exercise component="webwork"><title>Practice 7</title>
@@ -634,22 +634,22 @@ Finally, we divide both sides by <m>-0.4</m> to solve for <m>t</m>.
 <subsection><title>Exponential Growth and Decay</title>
 
 <p>In <xref ref="Exponential-Growth-and-Decay" text="type-global"/>, we considered functions of the form
-	<me>P(t) = P_0\cdot b^t </me>
+	<md><mrow>P(t) = P_0\cdot b^t </mrow></md>
 which describe exponential growth when <m>b \gt 1</m> and exponential decay when <m>0 \lt b \lt 1</m>. Exponential growth and decay can also be modeled by functions of the form
-	<me>\blert{P(t) = P_0 \cdot e^{kt}}</me>
+	<md><mrow>\blert{P(t) = P_0 \cdot e^{kt}}</mrow></md>
 where we have substituted <m>e^k</m> for the growth factor <m>b</m>, so that 
-	<!--*****--><me>\begin{aligned}[t]
+	<!--*****--><md><mrow>\begin{aligned}[t]
 	P(t) \amp = P_0 \cdot b^t\\
 	\amp = P_0 \cdot \left(e^k\right)^t = P_0 \cdot e^{kt}\\
-	\end{aligned}</me><!--*****-->
+	\end{aligned}</mrow></md><!--*****-->
 We can find the value of <m>k</m> by solving the equation <m>b = e^k</m> for <m>k</m>, to get <m>k = \ln b</m>.</p>
 
 <p>For instance, consider a colony of bacteria grows according to the formula
-	<me>P(t) = 100 \cdot \alert{3^t}</me>
+	<md><mrow>P(t) = 100 \cdot \alert{3^t}</mrow></md>
 We can express this function in the form <m>P(t) = 100 \cdot \alert{e^{kt}}</m> if we set
-	<me>3 = e^k ~ \text{ or } ~ k = \ln (3) \approx 1.0986</me>
+	<md><mrow>3 = e^k ~ \text{ or } ~ k = \ln (3) \approx 1.0986</mrow></md>
 Thus, the growth law for the colony of bacteria can be written
-	<me>P(t) \approx 100 \cdot e^{1.0986t}</me></p>
+	<md><mrow>P(t) \approx 100 \cdot e^{1.0986t}</mrow></md></p>
     
     <sidebyside widths="45% 35%" margins="0% 10%">
 
@@ -685,9 +685,9 @@ Thus, the growth law for the colony of bacteria can be written
 
 <solution><p><ol marker="a.">
 		<li><p>The growth factor was <m>b = 1 + r = 1.064</m>. The population <m>t</m> years later was
-			<me>P(t) = 768,000 (1.064)^t</me></p></li>
+			<md><mrow>P(t) = 768,000 (1.064)^t</mrow></md></p></li>
 		<li><p>We use the formula <m>P(t) = P_0 \cdot e^{kt}</m>, where <m>e^k = 1.064</m>. Solving for <m>k</m>, we find
-			<me>k = \ln (1.064) = 0.062</me>
+			<md><mrow>k = \ln (1.064) = 0.062</mrow></md>
 			so <m>P(t) = 768,000 e^{0.062t}</m>.</p></li>
 </ol></p></solution></example>
 
@@ -728,7 +728,7 @@ Thus, the growth law for the colony of bacteria can be written
 
 <exercise component="main"><title>Practice 8</title>
 <statement><p>From 1994 to 1998, the number of personal computers connected to the Internet grew according to the formula 
-    <me>N(t) = 2.8e^{0.85t}</me> 
+    <md><mrow>N(t) = 2.8e^{0.85t}</mrow></md> 
 where <m>t = 0</m> in 1994 and <m>N</m> is in millions. (Source: Los Angeles Times, September 6, 1999)</p>
 <p><ol marker="a.">
         <li><p>Evaluate <m>N(1)</m>. By what percent did the number of Internet users grow in one year?</p></li>
@@ -741,7 +741,7 @@ where <m>t = 0</m> in 1994 and <m>N</m> is in millions. (Source: Los Angeles Tim
 </ol></p></solution></exercise>
 
 <p>Now, what about exponential decay, where the the decay factor <m>b</m> is a number less than 1? If <m>k</m> is negative, then <m>e^k</m> is a number less than <m>1</m>. For example, if <m>k = -2</m>,
-	<me>e^{-2} = \frac{1}{e^2} \approx \frac{1}{7.3891} \approx 0.1353</me>
+	<md><mrow>e^{-2} = \frac{1}{e^2} \approx \frac{1}{7.3891} \approx 0.1353</mrow></md>
 Thus, for negative values of <m>k</m>, the function <m>P(t) = P_0 e^{kt}</m> describes exponential decay.</p>
 
 <xi:include href="./assemblage-exponential-growth-and-decay.xml" />
@@ -778,13 +778,13 @@ Thus, for negative values of <m>k</m>, the function <m>P(t) = P_0 e^{kt}</m> des
 <example xml:id="example-write-decay-with-e"><statement><p>Express the decay law <m>N(t) = 60 (0.8)^t</m> in the form <m>N(t) = N_0 e^{kt}</m>.</p></statement>
 
 <solution><p>For this decay law, <m>N_0 = 60</m> and <m>b = 0.8</m>. We would like to find a value for <m>k</m> so that <m>e^k = b = 0.8</m>, that is, we must solve the equation
-		<!--*****--><me>\begin{aligned}[t]
+		<!--*****--><md><mrow>\begin{aligned}[t]
 		e^k \amp = 0.8\amp\amp \blert{\text{Take natural log of both sides.}}\\
 		\ln e^k\amp = \ln (0.8)\amp\amp \blert{\text{Simplify.}}\\
 		k\amp = \ln (0.8) \approx -0.2231
-		\end{aligned}</me><!--*****-->
+		\end{aligned}</mrow></md><!--*****-->
 Replacing <m>b</m> with <m>e^k</m>, we find that the decay law is
-		<me>N(t) \approx 60e^{-0.2231t}</me></p>
+		<md><mrow>N(t) \approx 60e^{-0.2231t}</mrow></md></p>
 </solution></example>
 
 <exercise component="webwork"><title>Practice 9</title>
@@ -816,7 +816,7 @@ Replacing <m>b</m> with <m>e^k</m>, we find that the decay law is
         </pg-code> 
         <statement>
             <p>A scientist isolates <m>25</m> grams of krypton-91, which decays according to the formula
-                <me>N(t) = 25e^{-0.07t}</me>, 
+                <md><mrow>N(t) = 25e^{-0.07t}</mrow></md>, 
             where <m>t</m> is in seconds.<ol marker="a">
                     <li><p>Complete the table of values showing the amount of krypton-91 left at <m>10</m>-second intervals over the first minute.</p>
                     <tabular top="major" halign="center" right="minor" left="minor" bottom="minor">
@@ -891,7 +891,7 @@ Replacing <m>b</m> with <m>e^k</m>, we find that the decay law is
 
 <exercise component="main"><title>Practice 9</title>
 <statement><p>A scientist isolates <m>25</m> grams of krypton-91, which decays according to the formula
-                <me>N(t) = 25e^{-0.07t}</me>, 
+                <md><mrow>N(t) = 25e^{-0.07t}</mrow></md>, 
         where <m>t</m> is in seconds.</p>
 <p><ol marker="a.">
     <li><p>Complete the table of values showing the amount of krypton-91 left at <m>10</m>-second intervals over the first minute.</p>
@@ -977,7 +977,7 @@ Replacing <m>b</m> with <m>e^k</m>, we find that the decay law is
 <subsection><title>Continuous Compounding</title>
 
 <p>In <xref ref="CompAnn" text="custom"> Section 2.1 </xref> we looked at a formula for savings accounts on which the interest is compounded <m>n</m> times per year, and we saw that the amount <m>A(t)</m> on such an account increased when <m>n</m> increased. But there is a limit or upper bound to the amount, no matter how large the value of <m>n</m>. At this upper bound we say that the interest is <term>compounded continuously</term><idx>compounded continuously</idx>, and the amount is given by the function
-    <me>A(t) = Pe^{rt}</me>
+    <md><mrow>A(t) = Pe^{rt}</mrow></md>
 where <m>P</m> is the principal invested and <m>r</m> is the interest rate.</p>
 
 <example xml:id="example-continuous-compounding"><statement><p>Suppose you invest $<m>500</m> in an account that pays <m>8\%</m> interest compounded continuously. You leave the money in the account without making any additional deposits or withdrawals.</p>
@@ -991,7 +991,7 @@ where <m>P</m> is the principal invested and <m>r</m> is the interest rate.</p>
 
 <solution><p><ol marker="a.">
 		<li>We substitute <m>500</m> for <m>P</m>, and <m>0.08</m> for <m>r</m> to find
-			<me>A(t) = 500e^{0.08t}</me></li>
+			<md><mrow>A(t) = 500e^{0.08t}</mrow></md></li>
 		<li><p>We evaluate the formula for <m>A(t)</m> to obtain a table.</p>
 			<sidebyside widths="30% 50%" valigns="middle middle">
 			<tabular top="major" halign="center" right="minor" left="minor" bottom="minor">
@@ -1020,19 +1020,19 @@ where <m>P</m> is the principal invested and <m>r</m> is the interest rate.</p>
 		    <image source="images/fig-continuous-compound"  width="80%"><description>graph of continuous compounded interest</description></image></sidebyside></li>
 		<li>The graph of <m>A(t)</m> is shown above.</li>
 		<li>We evaluate <m>A(t)</m> for <m>t = 10</m>.
-			<!--*****--><me>\begin{aligned}[t]
+			<!--*****--><md><mrow>\begin{aligned}[t]
 			                 A(10) \amp= 500 e^{0.08(10)}\\
 			                 \amp = 500 e^{0.8}\\
 			                 \amp \approx 500(2.2255) = 1112.77
-			                 \end{aligned}</me><!--*****-->
+			                 \end{aligned}</mrow></md><!--*****-->
 		The account will be worth $<m>1112.77</m> after <m>10</m> years.</li>
 		<li>We substitute <m>1000</m> for <m>A(t)</m> and solve the equation.
-<!--*****--><me>\begin{aligned}[t]
+<!--*****--><md><mrow>\begin{aligned}[t]
                  1000 \amp= 500 e^{0.08t}\amp\amp \blert{\text{Divide both sides by 500.}}\\
                  2 \amp = e^{0.08t}\amp\amp \blert{\text{Take natural log of both sides.}}\\
                  \ln (2) \amp= \ln \left(e^{0.08t}\right) = 0.08t\amp\amp \blert{\text{Divide both sides by 0.08.}}\\
                  t \amp= \frac{\ln (2)}{0.08}\approx 8.6643
-                 \end{aligned}</me><!--*****--> 
+                 \end{aligned}</mrow></md><!--*****--> 
 		The account will be worth $<m>1000</m> after approximately <m>8.7</m> years.</li>
 </ol></p></solution></example>
 

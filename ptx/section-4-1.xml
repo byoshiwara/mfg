@@ -12,7 +12,7 @@
 
 <assemblage><title>Exponential Growth</title>
 <p><idx>initial value</idx><idx>growth factor</idx>
-    <me>\blert{P(t) = P_0 b^t}</me></p>
+    <md><mrow>\blert{P(t) = P_0 b^t}</mrow></md></p>
 <p><m>
     \begin{aligned}[t]
     \amp\text{where }\amp\amp P_0 = P(0)\amp\amp\text{is the } \blert{\textbf{ initial value}},\\
@@ -22,7 +22,7 @@
 </assemblage>
 
 <p>For the bacteria population, we have
-    <me>P(t) = 100 \cdot 3^t</me>
+    <md><mrow>P(t) = 100 \cdot 3^t</mrow></md>
 so <m>P_0 = 100</m> and <m>b = 3</m>.</p>
 
 <exercise component="webwork"><title>QuickCheck 1</title>
@@ -62,16 +62,16 @@ so <m>P_0 = 100</m> and <m>b = 3</m>.</p>
 
 <solution><p><ol marker="a.">
         <li><p>The initial value of the population was <m>P_0 = 300</m>, and its weekly growth factor is <m>b = 2</m>. Thus, a formula for the population after <m>t</m> weeks is
-            <me>P(t) = 300 \cdot 2^t</me></p></li>
+            <md><mrow>P(t) = 300 \cdot 2^t</mrow></md></p></li>
         <li><p>After <m>8</m> weeks, the population will be
-            <me>P(\alert{8}) = 300 \cdot 2^\alert{8} = 76,800 \text{ bacteria}</me>
+            <md><mrow>P(\alert{8}) = 300 \cdot 2^\alert{8} = 76,800 \text{ bacteria}</mrow></md>
         Because <m>5</m> days is <m>\frac{5}{7}</m> of a week, after <m>5</m> days the population will be
-            <me>P\left(\alert{\frac{5}{7}}\right)= 300 \cdot 2^{\alert{5/7}} = 492.2</me>
+            <md><mrow>P\left(\alert{\frac{5}{7}}\right)= 300 \cdot 2^{\alert{5/7}} = 492.2</mrow></md>
         We cannot have a fraction of a bacterium, so we round to the nearest whole number, <m>492</m>.</p></li>
     </ol></p></solution></example>
 
 <warning><p>In <xref ref="example-bacteria" text="type-global"/>a, note that
-    <me>300 \cdot 2^8 \ne 600^8</me>
+    <md><mrow>300 \cdot 2^8 \ne 600^8</mrow></md>
 According to the order of operations, we compute the power <m>2^8</m> first, then multiply by <m>300</m>.</p>
 </warning>
 
@@ -152,11 +152,11 @@ According to the order of operations, we compute the power <m>2^8</m> first, the
     <image width="70%" source="images/fig-table-rabbit-population"><description>table of rabbit population</description></image>
 
 <p>The variable <m>t</m> is given in months, so to write the growth formula for this population, we divide the value of <m>t</m> by <m>3.</m> The value of <m>t/3</m> gives us the number of doubling periods.
-    <me>P(t) = 60 \cdot 2^{t/3}</me>
+    <md><mrow>P(t) = 60 \cdot 2^{t/3}</mrow></md>
 Now we need some algebra to see the growth factor for the function. We use the third law of exponents to write <m>2^{t/3}</m> in another form. Recall that to raise a power to a power, we multiply exponents, so
-    <me>\left(2^{1/3}\right)^t = 2^{t (1/3)} = 2^{t/3}</me>
+    <md><mrow>\left(2^{1/3}\right)^t = 2^{t (1/3)} = 2^{t/3}</mrow></md>
 The growth law for the rabbit population is thus
-    <me>P(t) = 60 \cdot \left(2^{1/3}\right)^t</me>
+    <md><mrow>P(t) = 60 \cdot \left(2^{1/3}\right)^t</mrow></md>
 The initial value of the function is <m>P_0 = 60</m>, and the growth factor is <m>b = 2^{1/3}</m>, or approximately <m>1.26</m>. The rabbit population grows by a factor of about <m>1.26</m> every month.</p>
 
 <exercise component="webwork"><title>QuickCheck 3</title>
@@ -193,10 +193,10 @@ The initial value of the function is <m>P_0 = 60</m>, and the growth factor is <
 <example xml:id="example-compare-growth-factors"><statement><p>A lab technician compares the growth of <m>2</m> species of bacteria. She starts <m>2</m> colonies of <m>50</m> bacteria each. Species A doubles in population every <m>2</m> days, and species B triples every <m>3</m> days. Find the growth factor for each species.</p></statement>
 
 <solution><p>A function describing the growth of species A is
-    <me>P(t) = 50 \cdot 2^{t/2} = 50 \cdot \left(\alert{2^{1/2}}\right)^t</me>
+    <md><mrow>P(t) = 50 \cdot 2^{t/2} = 50 \cdot \left(\alert{2^{1/2}}\right)^t</mrow></md>
 so the growth factor for species A is <m>\alert{2^{1/2}}</m>, or approximately <m>1.41</m>.</p>
 <p>For species B,
-    <me>P(t) = 50 \cdot 3^{t/3} = 50 \cdot \left(\alert{3^{1/3}}\right)^t</me>
+    <md><mrow>P(t) = 50 \cdot 3^{t/3} = 50 \cdot \left(\alert{3^{1/3}}\right)^t</mrow></md>
 so the growth factor for species B is <m>\alert{3^{1/3}}</m>, or approximately <m>1.44</m>. Species B grows faster than species A.</p></solution></example>
 
 <exercise component="webwork"><title>Practice 2</title>
@@ -252,43 +252,43 @@ so the growth factor for species B is <m>\alert{3^{1/3}}</m>, or approximately <
 <p>Exponential growth occurs in other circumstances, too. For example, if the interest on a savings account is compounded annually, the amount of money in the account grows exponentially.</p>
 
 <p>Consider a principal of $100 invested at 5% interest compounded annually. At the end of <m>1</m> year, the amount is
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                     \text{Amount} \amp = \text{Principal}  + \text{Interest} \\
                     A \amp = P  + Pr\\
                     \amp = 100 + 100(0.05) = 105
-                    \end{aligned}</me><!--*****-->
+                    \end{aligned}</mrow></md><!--*****-->
 It will be more useful to write the formula for the amount after <m>1</m> year in factored form.
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                     A \amp = P + Pr \amp\amp \blert{\text{Factor out P.}} \\
                     \amp = P(1 + r)
-                    \end{aligned}</me><!--*****-->
+                    \end{aligned}</mrow></md><!--*****-->
 With this version of the formula, the calculation for the amount at the end of <m>1</m> year looks like this:
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                     A \amp = P(1 + r ) \\
                     \amp = 100(1 + 0.05) \\
                     \amp = 100(1.05) = \alert{105}
-                    \end{aligned}</me><!--*****--></p>
+                    \end{aligned}</mrow></md><!--*****--></p>
 
 <p>The amount, $105, becomes the new principal for the second year. To find the amount at the end of the second year, we apply the formula again, with <m>P = 105</m>.
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                     A \amp = P(1 + r ) \\
                     \amp = \alert{105}(1 + 0.05) \\
                     \amp = 105(1.05) = 110.25
-                    \end{aligned}</me><!--*****-->
+                    \end{aligned}</mrow></md><!--*****-->
 Observe that to find the amount at the end of each year, we multiply the principal by a factor of <m>1 + r = 1.05</m>. Thus, we can express the amount at the end of the second year as
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                     A \amp = [100(1.05)](1.05) \\
                     \amp = 100\alert{(1.05)^2}
-                    \end{aligned}</me><!--*****-->
+                    \end{aligned}</mrow></md><!--*****-->
 and at the end of the third year as
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                     A \amp = \left[100(1.05)^2\right](1.05) \\
                     \amp = 100\alert{(1.05)^3}
-                    \end{aligned}</me><!--*****--></p>
+                    \end{aligned}</mrow></md><!--*****--></p>
 
 <sidebyside widths="60% 40%" valigns="middle middle">
 <p>At the end of each year, we multiply the old balance by another factor of <m>1.05</m> to get the new amount. We organize our results into a table, where <m>A(t)</m> represents the amount of money in the account after <m>t</m> years. For this example, a formula for the amount after <m>t</m> years is
-    <me>A(t) = 100(1.05)^t</me></p>
+    <md><mrow>A(t) = 100(1.05)^t</mrow></md></p>
 
 <tabular top="major" halign="center" right="minor" left="minor" bottom="minor">
     <row bottom="minor">
@@ -317,13 +317,13 @@ and at the end of the third year as
 
 <assemblage><title>Compound Interest</title><idx>compound interest</idx>
 <p>The <term>amount <m>A(t)</m></term> accumulated (principal plus interest) in an account bearing interest compounded annually is
-    <me>\blert{A(t) = P(1 + r)^t}</me>
+    <md><mrow>\blert{A(t) = P(1 + r)^t}</mrow></md>
 where 
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                     \amp P \amp\amp \text{is the principal invested,} \\
                     \amp r \amp\amp \text{is the interest rate,} \\
                     \amp t \amp\amp \text{is the time period, in years.}
-                    \end{aligned}</me><!--*****--></p></assemblage>
+                    \end{aligned}</mrow></md><!--*****--></p></assemblage>
 
 <p>This function describes exponential growth with an initial value of <m>P</m> and a growth factor of <m>b = 1 + r</m>.</p> 
 
@@ -371,20 +371,20 @@ where
     <li><p>The percent increase in the price of butter is <m>12</m>% every <m>6</m> months. Therefore, the growth factor for the price of butter is <m>1 + 0.12 = 1.12</m> every half-year. If <m>P(t)</m> represents the price of butter after <m>t</m> years, then <m>P(0) = 2</m>, and every half-year we multiply the price by <m>1.12</m>, as shown in the table.</p>
         <image width="70%" source="images/fig-table-inflation"><description>table for inflation</description></image></li>
     <li><p>Look closely at the second column of the table. After <m>t</m> years of inflation, the original price of $<m>2</m> has been multiplied by <m>2t</m> factors of <m>1.12</m>. Thus,
-        <me>P = 2(1.12)^{2t}</me></p></li>
+        <md><mrow>P = 2(1.12)^{2t}</mrow></md></p></li>
     <li><p>To find the price of butter at any time after inflation began, we evaluate the function at the appropriate value of <m>t</m>.
-        <!--*****--><me>\begin{aligned}[t]
+        <!--*****--><md><mrow>\begin{aligned}[t]
                         P(\alert{3}) \amp = 2(1.12)^{2(\alert{3})} \\
                         \amp = 2(1.12)^6 \approx 3.95
-                        \end{aligned}</me><!--*****-->
+                        \end{aligned}</mrow></md><!--*****-->
     After <m>3</m> years, the price was $<m>3.95</m>. Fifteen months is <m>1.25</m> years, so we evaluate <m>P(1.25)</m>.
-        <!--*****--><me>\begin{aligned}[t]
+        <!--*****--><md><mrow>\begin{aligned}[t]
                         P(\alert{1.25}) \amp = 2(1.12)^{2(\alert{1.25})} \\
                         \amp = 2(1.12)^{2.5} \approx 2.66 
-                        \end{aligned}</me><!--*****-->
+                        \end{aligned}</mrow></md><!--*****-->
     After <m>15</m> months, the price of butter was $<m>2.66</m>.</p></li>
     <li><p>Evaluate the function
-            <me>P(t) = 2(1.12)^{2t}</me>
+            <md><mrow>P(t) = 2(1.12)^{2t}</mrow></md>
     for several values, as shown in the table below. We plot the points and connect them with a smooth curve to obtain the graph shown in the figure at right below.</p>            
         <sidebyside widths="45% 40%" margins="0% 15%" valigns="middle middle">
             <tabular top="minor" halign="center" right="minor" left="minor" bottom="minor">
@@ -411,10 +411,10 @@ where
         </li></ol></p></solution></example>
 
 <p>In <xref ref="example-inflation" text="type-global"/>, we can rewrite the formula for <m>P(t)</m> as follows:
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                     P(t)\amp = 2(1.12)^{2t} \\
                     \amp = 2\left[(1.12)^2\right]^t = 2(1.2544)^t
-                    \end{aligned}</me><!--*****-->
+                    \end{aligned}</mrow></md><!--*****-->
 Thus, the annual growth factor for the price of butter is <m>1.2544</m>, and the annual percent growth rate is <m>25.44</m>%.</p>
 
 <exercise component="webwork"><title>Practice 3</title>
@@ -685,7 +685,7 @@ Thus, the annual growth factor for the price of butter is <m>1.2544</m>, and the
 <subsection><title>Exponential Decay</title>
 
 <p>In the preceding examples, exponential growth was modeled by increasing functions of the form
-    <me>P(t) = P_0 b^t</me>
+    <md><mrow>P(t) = P_0 b^t</mrow></md>
  where <m>b \gt 1</m>. The function <m>P(t) = P_0b^t</m> is a <em>decreasing</em> function if <m>0 \lt b \lt 1</m>. In this case, we say that the function describes <term>exponential decay</term>, and the constant <m>b</m> is called the <term>decay factor</term><idx>decay factor</idx>. In <xref ref="investigation-exponential-decay" text="type-global"/>, we consider two examples of exponential decay.</p>
 
 <investigation xml:id="investigation-exponential-decay"><title>Exponential Decay</title><statement><p>
@@ -793,10 +793,10 @@ Thus, the annual growth factor for the price of butter is <m>1.2544</m>, and the
 <subsection><title>Decay Factors</title>
 
 <p>Before <xref ref="example-inflation" text="type-global"/>, we noted that a percent increase of <m>r</m> (in decimal form) corresponds to a growth factor of <m>b = 1 + r</m>. A percent <em>decrease</em> of <m>r</m> corresponds to a <em>decay</em> factor of <m>b = 1 - r</m>. In Part B of <xref ref="investigation-exponential-decay" text="type-global"/>, each millimeter of plastic reduced the amount of light by <m>25</m>%, so <m>r = 0.25</m>, and the decay factor for the function <m>P(x)</m> is
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                     b \amp = 1 - r \\
                     \amp= 1 - 0.25 = 0.75
-                    \end{aligned}</me><!--*****--></p>
+                    \end{aligned}</mrow></md><!--*****--></p>
 
 <warning><p>Note the difference in the two expressions for <m>b</m>:<ul>
         <li>A percent increase of <m>r</m> produces a growth factor of <m>b=1+r</m>.</li>
@@ -841,14 +841,14 @@ Thus, the annual growth factor for the price of butter is <m>1.2544</m>, and the
 
 <solution><p><ol marker="a.">
     <li><p>The initial value of the equipment is <m>V_0 = 50,000</m>. Every <m>18</m> months, the value of the equipment is multiplied by
-        <me>b = 1 - r = 1 - 0.50 = 0.50</me>
+        <md><mrow>b = 1 - r = 1 - 0.50 = 0.50</mrow></md>
     However, because <m>18</m> months is <m>1.5</m> years, we must divide <m>t</m> by <m>1.5</m> in our formula, giving us
-        <me>V(t) = 50,000(0.50)^{t/1.5}</me></p></li>
+        <md><mrow>V(t) = 50,000(0.50)^{t/1.5}</mrow></md></p></li>
     <li><p>After <m>1</m> year, we have
-        <me>V(\alert{1}) = 50,000(0.50)^{\alert{1}/1.5} = 50,000(0.63)</me>
+        <md><mrow>V(\alert{1}) = 50,000(0.50)^{\alert{1}/1.5} = 50,000(0.63)</mrow></md>
     The equipment is worth <m>63</m>% of its original value, so it has depreciated by <m>1 - 0.63</m>, or <m>37</m>%.</p></li>
     <li><p>After <m>5</m> years,
-        <me>V(\alert{5}) = 50,000(0.50)^{\alert{5}/1.5} = 4960.628</me>
+        <md><mrow>V(\alert{5}) = 50,000(0.50)^{\alert{5}/1.5} = 4960.628</mrow></md>
     To the nearest dollar, the equipment is worth $4961.</p></li>
 </ol></p></solution></example>
 
@@ -1030,7 +1030,7 @@ Thus, the annual growth factor for the price of butter is <m>1.2544</m>, and the
 
 <assemblage><title>Exponential Growth and Decay</title><idx>exponential growth and decay</idx>
 <p>The function
-    <me>P(t) = P_0 b^t</me>
+    <md><mrow>P(t) = P_0 b^t</mrow></md>
 models exponential growth and decay.</p>
 <p><ul>
     <li><m>P_0 =P(0)</m> is the <term>initial value</term><idx>initial value</idx> of <m>P</m>;</li>
@@ -1074,7 +1074,7 @@ models exponential growth and decay.</p>
 <subsection><title>Comparing Linear Growth and Exponential Growth</title>
 
 <p>It may be helpful to compare linear growth <idx>linear growth</idx> and <idx>exponential growth</idx> exponential growth. Consider the two functions
-    <me>L(t) = 5 + 2t ~\text{ and } ~ E(t) = 5 \cdot 2^t ~~~ (t \ge 0)</me>
+    <md><mrow>L(t) = 5 + 2t ~\text{ and } ~ E(t) = 5 \cdot 2^t ~~~ (t \ge 0)</mrow></md>
 whose graphs are shown below.</p>
 <sidebyside widths="25% 30% 30%">
 <stack><tabular top="major" halign="center" right="minor" left="minor" bottom="minor">
@@ -1164,17 +1164,17 @@ whose graphs are shown below.</p>
 
 <solution><p><ol marker="a.">
         <li><p>Let <m>L(t)</m> represent the company's total sales <m>t</m> years after starting business, where <m>t = 0</m> is the first year of operation. If sales grow linearly, then <m>L(t)</m> has the form <m>L(t) = b + mt.</m> Now <m>L(0) = 80,000</m>, so the intercept <m>b</m> is <m>80,000</m>. The slope <m>m</m> of the graph is
-            <me>
+            <md><mrow>
                 \frac{\Delta S}{\Delta t}= 
                 \frac{8000 \text{ dollars}}{1\text{ year}}= 
                 8000 \text{ dollars/year}
-            </me>
+            </mrow></md>
         where <m>\Delta S = 8000</m> is the increase in sales during the first year. Thus, <m>L(t) = 80,000 + 8000t,</m> and sales grow by adding $<m>8000</m> each year. The expected sales total for the next year is
-            <me>L(2) =  80,000 + 8000(2) = 96,000</me></p></li>
+            <md><mrow>L(2) =  80,000 + 8000(2) = 96,000</mrow></md></p></li>
         <li><p>Let <m>E(t)</m> represent the company's sales assuming that sales will grow exponentially. Then <m>E(t)</m> has the form <m>E(t) = E_0b^t</m> . The percent increase in sales over the first year was <m>r = 0.10</m>, so the growth rate is
-            <me>b = 1 + r = 1.10</me>
+            <md><mrow>b = 1 + r = 1.10</mrow></md>
         The initial value, <m>E_0</m>, is <m>80,000</m>. Thus, <m>E(t) = 80,000(1.10)^t</m>, and sales grow by being multiplied each year by <m>1.10</m>. The expected sales total for the next year is
-            <me>E(2) = 80,000(1.10)^2= 96,800</me></p></li>
+            <md><mrow>E(2) = 80,000(1.10)^2= 96,800</mrow></md></p></li>
     </ol></p>
         <p>We evaluate each function at several points to obtain the graphs shown in the figure.</p>    
         <sidebyside widths="45% 50%" valigns="middle middle">
