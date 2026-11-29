@@ -7,11 +7,11 @@
 
 <assemblage><title>Laws of Exponents</title><p><ol>
 		<li><p>To multiply two powers with the same base, add the exponents and leave the base unchanged.
-			<me>a^m \cdot a^n = a^{m+n}</me></p></li>
+			<md><mrow>a^m \cdot a^n = a^{m+n}</mrow></md></p></li>
 		<li><p>To divide two powers with the same base, subtract the exponents and leave the base unchanged.
-			<me>\frac{a^m}{a^n} = a^{m-n}</me></p></li>
+			<md><mrow>\frac{a^m}{a^n} = a^{m-n}</mrow></md></p></li>
 		<li><p>To raise a power to a power, keep the same base and multiply the exponents.
-			<me>\left(a^m\right)^n = a^{mn}</me></p></li>
+			<md><mrow>\left(a^m\right)^n = a^{mn}</mrow></md></p></li>
 	</ol></p>
 </assemblage>
 
@@ -27,24 +27,24 @@
 <assemblage><p><ol>
     <li><p>
         Property (1):
-        <!--*****--><me>\begin{aligned}[t]
+        <!--*****--><md><mrow>\begin{aligned}[t]
                         \log_{2}{(32)} =\blert{\log_{2}{(4 \cdot 8)}} \amp =\blert{\log_2 4 +\log_2 8}  \text{ because }  2^{\alert{5}}  = 2^{\alert{2}} \cdot 2^{\alert{3}} \\
                         \alert{5} \amp = \alert{2} + \alert{3}    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  32 = 4 \cdot 8\\
-                        \end{aligned}</me><!--*****--></p></li>
+                        \end{aligned}</mrow></md><!--*****--></p></li>
     <li><p>
         Property (2):
-        <!--*****--><me>\begin{aligned}[t]
+        <!--*****--><md><mrow>\begin{aligned}[t]
                         \log_{2}{(8)} =\blert{\log_{2}{\left(\frac{16}{2}\right)}} \amp=\blert{\log_2{(16)}-\log_2 {(2)}} \text{ because } 2^{\alert{3}}  = \frac{2^{\alert{4}}}{2^{\alert{1}}} \\
                         \alert{3} \amp = \alert{4}-\alert{1}  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 8 = \frac{16}{2}\\
-                        \end{aligned}</me><!--*****--></p></li>
+                        \end{aligned}</mrow></md><!--*****--></p></li>
     <li><p>
         Property (3):
          Property (3):
-        <!--*****--><me>\begin{aligned}[t]
+        <!--*****--><md><mrow>\begin{aligned}[t]
                         \log_{2}{64} =\blert{\log_{2}{(4)^3}} \amp = \blert{3\log_2(4)}  \text{ because }
                          \left(2^{\alert{2}}\right)^{\alert{3}} = 2^{\alert{6}}  \\
                         \alert{6}  \amp = \alert{3}\cdot \alert{2}  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  (4)^{\alert{3}} = 64\\
-                        \end{aligned}</me><!--*****--></p></li>
+                        \end{aligned}</mrow></md><!--*****--></p></li>
 </ol></p></assemblage>
 
 <exercise component="webwork"><title>QuickCheck 1</title>
@@ -84,11 +84,11 @@
 <example xml:id="example-use-log-property"><statement><p>Simplify <m>~~\log_{b}(\sqrt{{xy}})</m>.</p></statement>
 
 <solution><p>First, we write <m>\sqrt{xy}</m> using a fractional exponent:
-	<me>\log_{b}{(xy)} = \log_{b}{(xy)^{1/2}}</me>
+	<md><mrow>\log_{b}{(xy)} = \log_{b}{(xy)^{1/2}}</mrow></md>
 Then we apply Property (3) to rewrite the exponent as a coefficient:
-	<me>\log_{b}{(xy)^{1/2}} = \frac{1}{2}\log_{b}{(xy)}</me>
+	<md><mrow>\log_{b}{(xy)^{1/2}} = \frac{1}{2}\log_{b}{(xy)}</mrow></md>
 Finally, by Property (1) we write the log of a product as a sum of logs:
-	<me>\frac{1}{2}(\log_{b}{(xy)}) = \frac{1}{2}(\log_{b}{(x)} + \log_{b}{(y)})</me>
+	<md><mrow>\frac{1}{2}(\log_{b}{(xy)}) = \frac{1}{2}(\log_{b}{(x)} + \log_{b}{(y)})</mrow></md>
 Thus, <m>~~\log_{b}(\sqrt{xy}) = \dfrac{1}{2}(\log_{b}{(x)} + \log_{b}{(y)})</m>.</p></solution></example>
 
 <exercise component="webwork"><title>Practice 1</title>
@@ -127,9 +127,9 @@ Thus, <m>~~\log_{b}(\sqrt{xy}) = \dfrac{1}{2}(\log_{b}{(x)} + \log_{b}{(y)})</m>
 <example xml:id="example-rewrite-as-single-log"><statement><p>Express <m>~~3(\log_b (x) - \log_b (y))</m> as a single logarithm with a coefficient of <m>1</m>.</p></statement>
 
 <solution><p>We begin by applying Property (2) to combine the logs.
-	<me>3(\log_b (x) - \log_b (y)) = 3 \log_{b}\left(\frac{x}{y}\right)</me>
+	<md><mrow>3(\log_b (x) - \log_b (y)) = 3 \log_{b}\left(\frac{x}{y}\right)</mrow></md>
 Then, using Property (3), we replace the coefficient <m>3</m> by an exponent <m>3</m>.
-	<me>3 \log_{b}\left(\frac{x}{y}\right)=\log_{b}\left(\left(\frac{x}{y}\right)^3\right)</me></p></solution></example>
+	<md><mrow>3 \log_{b}\left(\frac{x}{y}\right)=\log_{b}\left(\left(\frac{x}{y}\right)^3\right)</mrow></md></p></solution></example>
 
 <exercise component="webwork"><title>Practice 2</title>
     <webwork>
@@ -183,22 +183,22 @@ Then, using Property (3), we replace the coefficient <m>3</m> by an exponent <m>
 <subsection><title>Solving Exponential Equations</title>
 
 <p>By using Property (3), we can now solve exponential equations in which the base is not <m>10</m>. For example, to solve the equation
-	<me>5^x = 7</me>
+	<md><mrow>5^x = 7</mrow></md>
 we could rewrite the equation in logarithmic form to obtain the exact solution
-	<me>x = \log_{5}{(7)}</me>
+	<md><mrow>x = \log_{5}{(7)}</mrow></md>
 However, we cannot evaluate <m>\log_{5}{(7)}</m>; there is no log base <m>5</m> button on the calculator. If we want a decimal approximation for the solution, we begin by taking the base <m>10</m> logarithm of both sides, even though the base of the power is not <m>10</m>. This gives us
-	<me>\log_{10}{(5^x)} = \log_{10}{(7)}</me>
+	<md><mrow>\log_{10}{(5^x)} = \log_{10}{(7)}</mrow></md>
 Then we use Property (3) to rewrite the left side as
-	<me>x \log_{10}{(5)} = \log_{10}{(7)}</me>
+	<md><mrow>x \log_{10}{(5)} = \log_{10}{(7)}</mrow></md>
 Note how using Property (3) allows us to solve the equation: The variable, <m>x</m>, is no longer in the exponent, and it is multiplied by a constant, <m>\log_{10}{(5)}</m>. To finish the solution, we divide both sides by <m>\log_{10}{(5)}</m> to get
-	<me>x = \frac{\log_{10}{(7)}}{\log_{10}{(5)}}</me>
+	<md><mrow>x = \frac{\log_{10}{(7)}}{\log_{10}{(5)}}</mrow></md>
 On your calculator, enter the sequence</p>
     <p><kbd>LOG</kbd> <m>7</m> <kbd>)</kbd> <kbd>÷</kbd> <kbd>LOG</kbd> <m>5</m> <kbd>)</kbd> <kbd>ENTER</kbd></p>
 <p>to find that <m>x \approx 1.2091</m>.</p>
 
 <warning><p>Do not confuse the expression <m>~\dfrac{\log_{10}{(7)}}{\log_{10}{(5)}}~</m> with <m>~\log_{10}{\left(\dfrac{7}{5}\right)}</m>; they are not the same!</p>
 <p> Property (2) allows us to simplify <m>~\log{\left(\dfrac{x}{y}\right)}</m>, but not <m>~\dfrac{\log (x)}{\log (y)}</m>. We cannot rewrite <m>~\dfrac{\log_{10}{(7)}}{\log_{10}{(5)}}</m>, so we must evaluate it as <m>~(\log 7)/(\log (5))</m>. You can check on your calculator that
-    <me>\dfrac{\log_{10}{(7)}}{\log_{10}{(5)}}\ne \log_{10}{\left(\dfrac{7}{5}\right)}= \log_{10}{(1.4)}</me>.</p></warning>
+    <md><mrow>\dfrac{\log_{10}{(7)}}{\log_{10}{(5)}}\ne \log_{10}{\left(\dfrac{7}{5}\right)}= \log_{10}{(1.4)}</mrow></md>.</p></warning>
 
 <exercise component="webwork"><title>QuickCheck 3</title>
 <webwork>
@@ -232,15 +232,15 @@ On your calculator, enter the sequence</p>
 <example xml:id="example-solve-exp-equation"><statement><p>Solve <m>~~1640 = 80 \cdot 6^{0.03x}</m></p></statement>
 
 <solution><p>First we divide both sides by <m>80</m> to obtain
-	<me>20.5 = 6^{0.03x}</me>
+	<md><mrow>20.5 = 6^{0.03x}</mrow></md>
 Next, we take the base <m>10</m> logarithm of both sides of the equation and use Property (3) of logarithms to get
-	<me>\log_{10}{(20.5)} = \log_{10}{(6^{0.03x})}= 0.03x \log_{10}{(6)}</me>
+	<md><mrow>\log_{10}{(20.5)} = \log_{10}{(6^{0.03x})}= 0.03x \log_{10}{(6)}</mrow></md>
 On the right side of the equation, <m>x</m> is multiplied by two constants, <m>0.03</m> and <m>\log_{10}{(6)}</m>. So, to solve for <m>x</m> we must divide both sides of the equation by <m>0.03 \log_{10}{(6)}</m>. We use a calculator to evaluate the answer:
-	<me>x = \frac{\log_{10}{(20.5)}}{0.03 \log_{10}{(6)}}\approx 56.19</me>
+	<md><mrow>x = \frac{\log_{10}{(20.5)}}{0.03 \log_{10}{(6)}}\approx 56.19</mrow></md>
 (On your calculator, remember to enclose the denominator, <m>0.03 \log_{10}{(6)}</m>, in parentheses.)</p></solution></example>
 
 <warning><p>In <xref ref="example-solve-exp-equation" text="type-global"/>, do not try to simplify 
-		<me>80 \cdot 6^{0.03x} \rightarrow 480^{0.03x}~~ \blert{\text{ Incorrect!}}</me>
+		<md><mrow>80 \cdot 6^{0.03x} \rightarrow 480^{0.03x}~~ \blert{\text{ Incorrect!}}</mrow></md>
 Remember that the order of operations tells us to compute the power <m>6^{0.03x}</m> before multiplying by <m>80</m>.</p>
 </warning>
 
@@ -297,21 +297,21 @@ Remember that the order of operations tells us to compute the power <m>6^{0.03x}
 <example xml:id="example-population-growth"><statement><p>The population of Silicon City was <m>6500</m> in <m>1990</m> and has been tripling every <m>12</m> years. When will the population reach <m>75,000</m>?</p></statement>
 
 <solution><p>The population of Silicon City grows according to the formula
-	<me>P(t) = 6500 \cdot 3^{t/12}</me>
+	<md><mrow>P(t) = 6500 \cdot 3^{t/12}</mrow></md>
 where <m>t</m> is the number of years after <m>1990</m>. We want to find the value of <m>t</m> for which <m>P(t) = 75,000</m>; that is, we want to solve the equation
-	<!--*****--><me>\begin{aligned}[t]
+	<!--*****--><md><mrow>\begin{aligned}[t]
 	               6500 \cdot 3^{t/12} \amp = 75,000\amp\amp \blert{\text{ Divide both sides by 6500.}}\\
 	               3^{t/12} \amp = \frac{150}{13} 
-	               \end{aligned}</me><!--*****-->
+	               \end{aligned}</mrow></md><!--*****-->
 Now we take the base <m>10</m> logarithm of both sides and solve for <m>t</m>.
-    <!--*****--><me>\begin{aligned}[t]
+    <!--*****--><md><mrow>\begin{aligned}[t]
                    \log_{10}{(3^{t/12})} \amp = \log_{10}\left(\frac{150}{13}\right)
                    \amp\amp \blert{\text{Apply Property (3).}}\\
                    \frac{t}{12}\log_{10}{(3)} \amp= \log_{10}\left(\frac{150}{13}\right)
                    \amp\amp \blert{\text{Divide by }\log_{10}{(3)}\text{; multiply by 12.}}\\
                    t \amp = \frac{12 \log_{10}\left(\dfrac{150}{13}\right)}{\log_{10}{(3)}}\\
                    \amp\approx 26.71
-                   \end{aligned}</me>
+                   \end{aligned}</mrow></md>
 <!--*****-->
 The population of Silicon City will reach <m>75,000</m> about <m>27</m> years after <m>1990</m>, or in <m>2017</m>.</p></solution>
 </example>
@@ -372,7 +372,7 @@ The population of Silicon City will reach <m>75,000</m> about <m>27</m> years af
 <subsection><title>Compound Interest</title>
 
 <p>The amount of money in an account that earns interest compounded annually grows exponentially according to the formula
-	<me>A(t) = P(1 + r )^t</me>
+	<md><mrow>A(t) = P(1 + r )^t</mrow></md>
 (See <xref ref="Exponential-Growth-and-Decay" text="type-global"/> to review compound interest.) Many accounts compound interest more frequently than once a year. If the interest is compounded <m>n</m> times per year, then in <m>t</m> years there will be <m>nt</m> compounding periods, and in each period the account earns interest at a rate of <m>\dfrac{r}{n}</m>. The amount accumulated is given by a generalization of our earlier formula.</p>
 
 <xi:include href="./assemblage-compound-interest.xml" />
@@ -386,22 +386,22 @@ The population of Silicon City will reach <m>75,000</m> about <m>27</m> years af
 
 <solution><p><ol marker="a.">
 	<li><p><em>Semiannually</em> means "twice a year,"" so we use the formula for compound interest with <m>P = 1000</m>, <m>r = 0.04</m>, <m>n = 2</m>, and <m>t = 5</m>.
-			<!--*****--><me>\begin{aligned}[t]
+			<!--*****--><md><mrow>\begin{aligned}[t]
 			                 A(5) \amp = 1000\left(1 + \frac{0.04}{2}\right)^{2(5)} \\
 			                 \amp = 1000(1.02)^{10} = 1218.99
-			                 \end{aligned}</me><!--*****-->
+			                 \end{aligned}</mrow></md><!--*****-->
 	If interest is compounded semiannually, the balance in the account after <m>5</m> years is $<m>1218.99</m>.</p></li>
 	<li><p><em>Quarterly</em> means "4 times a year,"" so we use the formula for compound interest with <m>P = 1000</m>, <m>r = 0.04</m>, <m>n = 4</m>, and <m>t = 5</m>.
-			<!--*****--><me>\begin{aligned}[t]
+			<!--*****--><md><mrow>\begin{aligned}[t]
 			                 A(5) \amp = 1000\left(1 + \frac{0.04}{4}\right)^{4(5)} \\
 			                 \amp = 1000(1.01)^{20} = 1220.19
-			                 \end{aligned}</me><!--*****-->
+			                 \end{aligned}</mrow></md><!--*****-->
 	If interest is compounded quarterly, the balance in the account after <m>5</m> years is $<m>1220.19</m>.</p></li>
 	<li><p>There are <m>12</m> months in a year, so we use the formula for compound interest with <m>P = 1000</m>, <m>r = 0.04</m>, <m>n = 12</m>, and <m>t = 5</m>.
-			<!--*****--><me>\begin{aligned}[t]
+			<!--*****--><md><mrow>\begin{aligned}[t]
 			                 A(5) \amp = 1000\left(1 + \frac{0.04}{12}\right)^{12(5)}\\
 			                 \amp = 1000(1.003)^{60} = 1221.00
-			                 \end{aligned}</me><!--*****-->
+			                 \end{aligned}</mrow></md><!--*****-->
 	If interest is compounded monthly, the balance in the account after <m>5</m> years is $<m>1221</m>.</p></li>
 	</ol></p></solution></example>
 
@@ -467,14 +467,14 @@ The population of Silicon City will reach <m>75,000</m> about <m>27</m> years af
 <example xml:id="example-exponential-formula"><statement><p>Solve <m>~~2C = Cb^{kt}~~</m> for <m>t</m>. (Assume that <m>C</m> and <m>k \ne 0</m>.)</p></statement>
 
 <solution><p>First, we divide both sides by <m>C</m> to isolate the power.
-		<me>b^{kt} = 2</me>
+		<md><mrow>b^{kt} = 2</mrow></md>
 Next, we take the log base <m>10</m> of both sides.
-		<!--*****--><me>\begin{aligned}[t]
+		<!--*****--><md><mrow>\begin{aligned}[t]
 		              \log \left(b^{kt}\right) \amp = \log 2 \amp\amp \blert{\text{Apply Log Property (3).}}\\
 		              kt \log (b) \amp = \log 2 
-		              \end{aligned}</me><!--*****-->
+		              \end{aligned}</mrow></md><!--*****-->
 Finally, we divide both sides by <m>k \log (b)</m> to solve for <m>t</m>.
-		<me>t = \frac{\log (2)}{k \log (b)}</me></p></solution></example>
+		<md><mrow>t = \frac{\log (2)}{k \log (b)}</mrow></md></p></solution></example>
 
 <exercise component="webwork"><title>Practice 6</title>
     <webwork>

@@ -320,7 +320,7 @@
 
 <exercisegroup><introduction>
 <assemblage><title>Division Algorithm for Polynomials</title><idx>division algorithm for polynomials</idx><p>If <m>f(x) </m> and <m>g(x)</m> are nonconstant polynomials with real coefficients, then there exist unique polynomials <m>q(x)</m> and <m>r (x)</m> such that
-<me>f (x) = g(x)q(x) + r(x),</me>
+<md><mrow>f (x) = g(x)q(x) + r(x),</mrow></md>
 where <m>\text{deg } r(x) \lt \text{deg }g(x)</m>.</p></assemblage>
 
 <p>In Problems 57<ndash/>60, use polynomial division to divide <m>f(x) </m> by <m>g(x) </m>, and hence find the quotient, <m>q(x) </m>, and remainder, <m>r(x) </m>. (See Algebra Skills Refresher <xref ref="appendix-Polynomials-and-Factoring" text="type-hybrid"/> to review polynomial division.)</p></introduction>
@@ -337,7 +337,7 @@ where <m>\text{deg } r(x) \lt \text{deg }g(x)</m>.</p></assemblage>
 </exercisegroup>
 
 <exercise number="61"><statement><p>The remainder theorem states: If <m>P(x)</m> is a polynomial and <m>a</m> is any real number, there is a unique polynomial <m>Q(x)</m> such that
-<me>P(x) = (x - a)Q(x) + P(a)</me>
+<md><mrow>P(x) = (x - a)Q(x) + P(a)</mrow></md>
 Follow the steps below to prove the remainder theorem
 <ol marker="a.">
     <li><p>State the division algorithm applied to the polynomials <m>P(x)</m> and <m>x-a</m>.</p></li>
@@ -346,7 +346,7 @@ Follow the steps below to prove the remainder theorem
 </ol></p></statement>
 <answer><p><ol marker="a.">
     <li><p>If <m>P(x)</m> is a nonconstant polynomial with real coefficients and <m>a</m> is any real number, then there exist unique polynomials <m>q(x)</m> and <m>r (x)</m> such that
-    <me>P(x) = (x - a)q(x) + r (x)</me> where <m>\text{deg }r (x)\lt \text{deg }(x - a)</m>.</p></li>
+    <md><mrow>P(x) = (x - a)q(x) + r (x)</mrow></md> where <m>\text{deg }r (x)\lt \text{deg }(x - a)</m>.</p></li>
     <li><p>Zero</p></li>
     <li><p><m>P(a) = (a - a)q(a) + r (a) = r (a)</m>. Because <m>\text{deg }r(x) = 0 </m>, <m>r(x) </m> is a constant. That constant value is <m>P(a) </m>, so <m>P(x) = (x - a)q(x) + P(a)</m>.</p></li>
 </ol></p></answer></exercise>
@@ -381,7 +381,7 @@ Follow the steps below to prove the remainder theorem
 <exercisegroup><introduction><p>For Problems 65<ndash/>68,
 <ol marker="a.">
      <li><p>Verify that the given value is a zero of the polynomial.</p></li>
-     <li><p>Find the other zeros. (<em>Hint</em>: Use polynomial division to write <me>P(x) = (x - a)Q(x)</me> then factor <m>Q(x).</m>)</p></li>
+     <li><p>Find the other zeros. (<em>Hint</em>: Use polynomial division to write <md><mrow>P(x) = (x - a)Q(x)</mrow></md> then factor <m>Q(x).</m>)</p></li>
  </ol></p></introduction>
 
 <exercise number="65"><statement><p><m>P(x) = x^3 - 2x^2 + 1</m>; <m>a = 1</m></p></statement>
@@ -406,7 +406,7 @@ Follow the steps below to prove the remainder theorem
 <exercise number="69" xml:id="problem-exponential-Taylor-polynomial"><statement><p>
 <ol marker="a.">
     <li><p>Graph the functions <m>f(x) = e^x</m> and
-            <me>p(x) = 1 + x + \frac{1}{2}x^2+\frac{1}{6}x^3 </me> 
+            <md><mrow>p(x) = 1 + x + \frac{1}{2}x^2+\frac{1}{6}x^3 </mrow></md> 
         in the standard window. For what values of <m>x</m> does it appear that <m>p(x)</m> would be a good approximation for <m>f(x)</m>?</p></li>
     <li><p>Change the window settings to
          <md><mrow>{\text{Xmin}} \amp = -4.7 \amp\amp {\text{Xmax}} = 4.7</mrow>
@@ -442,7 +442,7 @@ Follow the steps below to prove the remainder theorem
             <cell><m></m></cell></row>
     </tabular></li>
     <li><p>The <term>error</term> in the approximation is the difference <m>f (x) - p(x)</m>. We can reduce the error by using a polynomial of higher degree. The <m>n</m>th degree polynomial for approximating <m>e^x</m> is 
-            <me>P_n(x) = 1 + x + \frac{1}{2!}x^2+\frac{1}{3!}x^3+ \cdots +\frac{1}{n!}x^n </me>
+            <md><mrow>P_n(x) = 1 + x + \frac{1}{2!}x^2+\frac{1}{3!}x^3+ \cdots +\frac{1}{n!}x^n </mrow></md>
     where <m>n! = n(n - 1)(n - 2) \cdots 3 \cdot 2 \cdot 1</m>. Graph <m>f(x) </m> and <m>P_5(x)</m> in the same window as in part (b). What is the error in approximating <m>f(2)</m> by <m>P_5(2)</m>?</p></li>
     <li><p>Graph <m>f(x) - P_5(x)</m> in the same window as in part (b). What does the graph tell you about the error in approximating <m>f(x)</m> by <m>P_5(x)</m>?</p></li>
 </ol></p></statement>
@@ -485,7 +485,7 @@ Follow the steps below to prove the remainder theorem
 <exercise number="70"><statement><p>In <xref ref="chap2-rev-projects" text="title"/>, we investigated periodic functions. The <term>sine function</term>, <m>f(x) = \sin(x)</m>, is a useful
 periodic function.<ol marker="a.">
     <li><p>Graph the functions 
-        <me>f(x) =\sin(x)~~~~ \text{and}~~~~p(x) = x - \frac{1}{6}x^3 </me> 
+        <md><mrow>f(x) =\sin(x)~~~~ \text{and}~~~~p(x) = x - \frac{1}{6}x^3 </mrow></md> 
         in the standard window. (Check that your calculator is set in <term>Radian</term> mode.) For what values of <m>x</m> does it appear that <m>p(x)</m> would be a good approximation for <m>f (x)</m>?</p></li>
     <li><p>Change the window settings to
          <md><mrow>{\text{Xmin}} \amp = -4.7 \amp\amp {\text{Xmax}} = 4.7</mrow>

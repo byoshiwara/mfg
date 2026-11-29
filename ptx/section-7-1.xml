@@ -6,15 +6,15 @@
 <subsection><title>Introduction</title>
 
 <p>We have already encountered some examples of polynomial functions. Linear functions,
-	<me>f(x) = ax + b</me>
+	<md><mrow>f(x) = ax + b</mrow></md>
 and quadratic functions
-	<me>f(x) = ax^2 + bx + c</me>
+	<md><mrow>f(x) = ax^2 + bx + c</mrow></md>
 are special cases of polynomial functions. In general, we make the following definition.</p>
 
 <assemblage><title>Polynomial Function</title>
 
 <p>A <term>polynomial function</term><idx>polynomial function</idx> has the form
-	<me>f (x) = a_n x^n + a_{n-1}x^{n-1} + a_{n-2}x^{n-2} + \cdots + a_2x^2 + a_1x + a_0</me>
+	<md><mrow>f (x) = a_n x^n + a_{n-1}x^{n-1} + a_{n-2}x^{n-2} + \cdots + a_2x^2 + a_1x + a_0</mrow></md>
 where <m>a_0</m>, <m>a_1</m>, <m>a_2</m>, <m>\ldots</m>, <m>a_n</m> are constants and <m>a_n \ne 0</m>. The coefficient <m>a_n</m> of the highest power term is called the <term>lead coefficient</term><idx>lead coefficient</idx>.
 </p></assemblage>
 
@@ -23,7 +23,7 @@ where <m>a_0</m>, <m>a_1</m>, <m>a_2</m>, <m>\ldots</m>, <m>a_n</m> are constant
 		<mrow>p(x) \amp = x^4 + x^2 + 1 \amp q(x) \amp= 2x^{10} - x^7 + 3x^6 + 5x^3 + 3x</mrow></md></p>
 
 <p>Each of the polynomials above is written in <term>descending powers</term><idx>descending powers</idx>, which means that the highest-degree term comes first, and the degrees of the terms decrease from largest to smallest. Sometimes it is useful to write a polynomial in <term>ascending powers</term><idx>ascending powers</idx>, so that the degrees of the terms increase. For example, the polynomial <m>f(x)</m> above would be written as
-	<me>f(x) = -2 + x - 4x^2 + 6x^3</me>
+	<md><mrow>f(x) = -2 + x - 4x^2 + 6x^3</mrow></md>
 in ascending powers.</p>
 
 <exercise component="webwork"><title>QuickCheck 1</title>
@@ -177,7 +177,7 @@ in ascending powers.</p>
         <solution>
             <p><m>2</m> is the coefficient of the <m>x^4</m> term in the product.</p>
             <p>To compute the fourth-degree term in the product, we multiply a term of <m>f(x)</m> of degree 4, 3, 2, or 0 by a term of <m>g(x)</m> of degree 0, 1, 2, or 4 respectively. We add those four products of terms:
-            <me>\left(2x^4\cdot (-2)\right) + \left( (-x^3)(-4x)\right) + \left(5x^2\cdot x^2\right) + \left(1\cdot (-3x^4)\right)</me>
+            <md><mrow>\left(2x^4\cdot (-2)\right) + \left( (-x^3)(-4x)\right) + \left(5x^2\cdot x^2\right) + \left(1\cdot (-3x^4)\right)</mrow></md>
             So the fourth-degree term in the product is <m>2x^4</m>, and the coefficient is <m>2</m>.</p>
         </solution>
     </webwork></exercise>
@@ -188,7 +188,7 @@ in ascending powers.</p>
         
 <solution><p><m>2</m> is the coefficient of the <m>x^4</m> term in the product.</p>
     <p>To compute the fourth-degree term in the product, we multiply a term of <m>f(x)</m> of degree 4, 3, 2, or 0 by a term of <m>g(x)</m> of degree 0, 1, 2, or 4 respectively. We add those four products of terms:
-            <me>\left(2x^4\cdot (-2)\right) + \left( (-x^3)(-4x)\right) + \left(5x^2\cdot x^2\right) + \left(1\cdot (-3x^4)\right)</me>
+            <md><mrow>\left(2x^4\cdot (-2)\right) + \left( (-x^3)(-4x)\right) + \left(5x^2\cdot x^2\right) + \left(1\cdot (-3x^4)\right)</mrow></md>
     So the fourth-degree term in the product is <m>2x^4</m>, and the coefficient is <m>2</m>.</p>
 </solution></exercise>
 
@@ -430,11 +430,11 @@ $multians = MultiAnswer($fac1,$fac2)->with(
 
 <solution><p><ol marker="a.">
 		<li><p>The surface area of a box is the sum of the areas of its six faces,
-				<me>S = 2lh + 2wh + 2lw</me>
+				<md><mrow>S = 2lh + 2wh + 2lw</mrow></md>
 		Substituting <m>x</m> for <m>l</m> and <m>w</m>, and <m>8</m> for <m>h</m> gives us
-				<me>S(x) = 2(8)x + 2(8)x + 2x^2 = 2x^2 + 32x</me></p></li>
+				<md><mrow>S(x) = 2(8)x + 2(8)x + 2x^2 = 2x^2 + 32x</mrow></md></p></li>
 		<li><p>We evaluate the polynomial for <m>x = 18</m> to find
-				<me>S(18) = 2(18)^2 + 32(18) = 1224 \text{ square inches}</me></p></li>
+				<md><mrow>S(18) = 2(18)^2 + 32(18) = 1224 \text{ square inches}</mrow></md></p></li>
 </ol></p></solution></example>
 
 <exercise component="webwork"><title>Practice 5</title>
@@ -493,7 +493,7 @@ $multians = MultiAnswer($fac1,$fac2)->with(
 <p>Cubic polynomials are often used in economics to model cost functions. The cost of producing <m>x</m> items is an increasing function of <m>x</m>, but its rate of increase is usually not constant.</p>
 
 <example xml:id="example-cubic-cost-function"><statement><p>Pegasus Printing, Ltd. is launching a new magazine. The cost of printing <m>x</m> thousand copies is given by
-		<me>C(x) = x^3 - 24x^2 + 195x + 250</me></p>
+		<md><mrow>C(x) = x^3 - 24x^2 + 195x + 250</mrow></md></p>
 <p><ol marker="a.">
 		<li><p>What are the <term>fixed costs</term>, that is, the costs incurred before any copies are printed?</p></li>
 		<li><p>Graph the cost function in the window below and describe the graph.
@@ -508,7 +508,7 @@ $multians = MultiAnswer($fac1,$fac2)->with(
 		<li><p>The graph is shown in figure (a). It is increasing from a vertical intercept of <m>250</m>. The graph is concave down for <m>x \lt 8</m> approximately, and concave up for <m>x\gt 8</m>.</p>
 			<image width="100%" source="images/fig-GC-cubic-cost-function.jpg" ><description>GC graphs of a cubic cost function</description></image>
 		<p>We must solve the equation		
-            <me>x^3 - 24x^2 + 195x + 250 = 1200</me>
+            <md><mrow>x^3 - 24x^2 + 195x + 250 = 1200</mrow></md>
 		We will solve the equation graphically, as shown in figure (b). Graph <m>y = 1200</m> along with the cost function, and use the <em>intersect</em> command to find the intersection point of the graphs, <m>(15.319, 1200)</m>. <m>C(x) = 1200</m> when <m>x</m> is about <m>15.319</m>, so <m>15,319</m> copies can be printed for $<m>1200</m>.</p></li>
 		<li><p>Although the cost is always increasing, it increases very slowly from about <m>x = 5</m> to about <m>x = 11</m>. The flattening of the graph in this interval is a result of economy of scale: By buying supplies in bulk and using time efficiently, the cost per magazine can be minimized. However, if the production level is too large, costs begin to rise rapidly again.</p></li>
 </ol></p></solution></example>
@@ -555,16 +555,16 @@ $multians = MultiAnswer($fac1,$fac2)->with(
         </pg-code> 
     <statement>
         <p>Leon is flying his plane to Au Gres, Michigan. He maintains a constant altitude until he passes over a marker just outside the neighboring town of Omer, when he begins his descent for landing. During the descent, his altitude, in feet, is given by
-            <me>A(x) = 128x^3 - 960x^2 + 8000</me>
+            <md><mrow>A(x) = 128x^3 - 960x^2 + 8000</mrow></md>
         where <m>x</m> is the number of miles Leon has traveled since passing over the marker in Omer.</p>
     <p><ol marker="a.">
             <li><p>What is Leon's altitude when he begins his descent?</p>
             <p><var name="$a" width="4"/> ft </p></li>
             <li><p>Graph <m>A(x)</m> in the window
-                <me>\begin{aligned}[t]
+                <md><mrow>\begin{aligned}[t]
                 \text{Xmin} \amp = 0 \amp\amp \text{Xmax} = 5\\
                 \text{Ymin} \amp = 0 \amp\amp \text{Ymax} = 8000
-                \end{aligned}</me></p></li>
+                \end{aligned}</mrow></md></p></li>
             <li><p>Use the <em>Trace</em> feature to discover how far from Omer Leon will travel before landing. (In other words, how far is Au Gres from Omer?)</p>
             <p><var name="$d" width="2"/> mi </p></li>
             <li><p>Verify your answer to part (c) algebraically.</p>
@@ -585,15 +585,15 @@ $multians = MultiAnswer($fac1,$fac2)->with(
 
 <exercise component="main"><title>Practice 6</title>
 <statement><p>Leon is flying his plane to Au Gres, Michigan. He maintains a constant altitude until he passes over a marker just outside the neighboring town of Omer, when he begins his descent for landing. During the descent, his altitude, in feet, is given by
-            <me>A(x) = 128x^3 - 960x^2 + 8000</me>
+            <md><mrow>A(x) = 128x^3 - 960x^2 + 8000</mrow></md>
 where <m>x</m> is the number of miles Leon has traveled since passing over the marker in Omer.</p>
     <p><ol marker="a.">
             <li><p>What is Leon's altitude when he begins his descent?</p></li>
             <li><p>Graph <m>A(x)</m> in the window
-                <me>\begin{aligned}[t]
+                <md><mrow>\begin{aligned}[t]
                     \text{Xmin} \amp = 0 \amp\amp \text{Xmax} = 5\\
                     \text{Ymin} \amp = 0 \amp\amp \text{Ymax} = 8000
-                    \end{aligned}</me></p></li>
+                    \end{aligned}</mrow></md></p></li>
             <li><p>Use the <em>Trace</em> feature to discover how far from Omer Leon will travel before landing. (In other words, how far is Au Gres from Omer?)</p></li>
             <li><p>Verify your answer to part (c) algebraically.</p></li>
 </ol></p></statement>

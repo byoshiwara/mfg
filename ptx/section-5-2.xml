@@ -7,7 +7,7 @@
 <subsection><title>Logarithms and Exponents</title>
 
 <p>Before we look at logarithmic functions, let's quickly review exponents and logs. For a particular base, let's say 5, taking a logarithm is the opposite operation for raising to a power. For example, if we raise base 5 to a power of <m>\alert{2}</m>, we get
-    <me> 5^\alert{2} = 25 ~~~~ \text{and thus} ~~~~ \log_5 {(25)} = \alert{2} </me>
+    <md><mrow> 5^\alert{2} = 25 ~~~~ \text{and thus} ~~~~ \log_5 {(25)} = \alert{2} </mrow></md>
 We can say that a logarithm is actually an exponent. Asking for the log base 5 of 25 is asking "what power of 5, or what exponent on base 5 will give me 25?"</p>
 
 <example><statement><p>Write each logarithmic equation as an equivalent exponential equation.</p>
@@ -49,19 +49,19 @@ We can say that a logarithm is actually an exponent. Asking for the log base 5 o
 </ol></p></statement></exercise>
 
 <p>Now we'll consider functions defined in terms of logarithms, or <term>logarithmic functions</term><idx>logarithmic function</idx>. For example,
-    <me>f(x)=\log_2 {(x)}</me>
+    <md><mrow>f(x)=\log_2 {(x)}</mrow></md>
 is a logarithmic function. In order to understand logarithmic functions better, we first investigate how they are related to more familiar functions, the exponential functions.</p>
 </subsection>
 
 <subsection><title>Inverse of the Exponential Function</title>
 
 <p>Inverse functions are really a generalization of inverse operations. For example, raising to the <m>n</m>th power and taking <m>n</m>th roots are inverse operations. In fact, we use the following rule to define cube roots:
-	<me>\sqrt[3]{b} = a ~~~~\text{ if and only if }~~~~ a^3 = b</me>
+	<md><mrow>\sqrt[3]{b} = a ~~~~\text{ if and only if }~~~~ a^3 = b</mrow></md>
 Compare this rule to the definition of inverse functions from <xref ref="Inverse-Functions" text="type-global"/>.</p>
 
 <assemblage><title>Inverse Functions</title>
     <p>Suppose <m>g</m> is the <term>inverse function</term><idx>inverse function</idx> for <m>f</m>. Then
-        <me>g(b) = a~~~~~ \text{ if and only if }~~~~~f(a) = b</me></p>
+        <md><mrow>g(b) = a~~~~~ \text{ if and only if }~~~~~f(a) = b</mrow></md></p>
 </assemblage>
 
 <p>In this case, <m>~g(x) = \sqrt[3]{x}~</m> and <m>~f(x) = x^3~</m>, and the equations above tell us that the two functions <m>~f(x) = x^3~</m> and <m>~g(x) = \sqrt[3]{x}~</m> are inverse functions.</p>
@@ -70,14 +70,14 @@ Compare this rule to the definition of inverse functions from <xref ref="Inverse
 
 <assemblage><title>Conversion Formulas for Logarithms</title>
     <p>For any base <m>b \gt 0, b\ne 1</m>,
-        <me>\blert{\log_{b}{(x)} = y} ~~~~\text{ if and only if }~~~~ \blert{b^y = x}</me></p>
+        <md><mrow>\blert{\log_{b}{(x)} = y} ~~~~\text{ if and only if }~~~~ \blert{b^y = x}</mrow></md></p>
 </assemblage>
 
 <p>We can now define the <term>logarithmic function</term>, <m>~g(x) = \log_{b}{(x)}</m>, that takes the log base <m>b</m> of its input values. The conversion formulas tell us that the log function, <m>~g(x) = \log_{b}{(x)}</m>, is the inverse of the exponential function, <m>~f(x) = b^x</m>.</p>
 
 <assemblage><title>Logarithmic Function</title>
 	<p>The <term>logarithmic function</term><idx>logarithmic function</idx> base <m>b</m>, 
-            <me>~g(x) = \log_b (x)~</me>, 
+            <md><mrow>~g(x) = \log_b (x)~</mrow></md>, 
     is the inverse of the exponential function of the same base, <m>f(x) = b^x</m>.</p>
 </assemblage>
 </subsection>
@@ -362,7 +362,7 @@ Compare this rule to the definition of inverse functions from <xref ref="Inverse
 <warning><p>Did you notice that the graphs of the log functions do not have any points with negative <m>x</m>-coordinates? This is because an exponential function has no negative (or zero) output values, so a log function has no negative or zero input values.</p>
 <p>For example, suppose that <m>~\log_5{(-25)} = x~</m>. Then <m>~5^x = -25~</m>. But this is impossible, because <m>5^x</m> cannot be negative. Thus, the log of a negative number (or zero) is undefined. In other words,</p>
 
-<me>\text{We cannot take the log of a negative number or zero.}</me></warning>
+<md><mrow>\text{We cannot take the log of a negative number or zero.}</mrow></md></warning>
 
 <p>You can also see that while an exponential growth function increases very rapidly for positive input values, its inverse, the logarithmic function, grows extremely slowly. </p>
 
@@ -490,7 +490,7 @@ Compare this rule to the definition of inverse functions from <xref ref="Inverse
 
 <exercise component="main"><title>Practice 2</title>
 <statement><p>The formula 
-        <me>T = \dfrac{\log (2) \cdot t_i}{3 \log(D_f /D_0)}</me> 
+        <md><mrow>T = \dfrac{\log (2) \cdot t_i}{3 \log(D_f /D_0)}</mrow></md> 
     is used by X-ray technicians to calculate the doubling time of a malignant tumor. <m>D_0</m> is the diameter of the tumor when first detected, <m>D_f</m> is its diameter at the next reading, and <m>t_i</m> is the time interval between readings, in days.</p>
     <p> Calculate the doubling time of the following tumor: its diameter when first detected was 1 cm, and 7 days later its diameter was 1.05 cm.</p></statement>
 <solution><p><m>T= \dfrac{\log (2) \cdot 7}{3 \log(1.05 /1)} = </m> 33 days</p>
@@ -499,7 +499,7 @@ Compare this rule to the definition of inverse functions from <xref ref="Inverse
 <p>Logarithmic functions are useful for modeling increasing functions <idx>increasing function</idx> that slow down as the input increases.</p> 
 
 <example xml:id="example-life-expectancy"><statement><p>Life expectancy at birth is the average number of years a newborn child is expected to live. In 1900, the average life expectancy at birth in the U.S. was 47.3 years, and in 1910 it had risen to 50.0 years. During rest of the twentieth century, life expectancy was modeled by the formula
-    <me>L(x)=19.13 + 28.34 \log {(x)}</me>
+    <md><mrow>L(x)=19.13 + 28.34 \log {(x)}</mrow></md>
 where <m>x</m> is the number of years after 1900. <ol marker="a.">
     <li>Graph the life expectancy function for the years 1910 to 2000.</li>
     <li>The life expectancy in 1950 was 68.2 years. What does the function <m>L(x)</m> predict for life expectancy in 1950?</li>
@@ -564,7 +564,7 @@ where <m>x</m> is the number of years after 1900. <ol marker="a.">
         \end{tikzpicture}]]>
         </latex-image></image></li>
     <li><p>We substitute <m>x=50</m> into the function to find
-        <me>L(50) = 19.13 + 28.34 \log {(50)} \approx 67.4</me>
+        <md><mrow>L(50) = 19.13 + 28.34 \log {(50)} \approx 67.4</mrow></md>
     The function predicts a life expectancy of 67.4 years in 1950.</p></li>
     <li>Between 1920 and 1930, life expectancy increased from 56.1 to 61.1, or 5 years. Between 1990 and 2000 it increased from 74.6 to 75.9, or 1.3 years.</li>
 </ol></p></solution></example>
@@ -663,7 +663,7 @@ where <m>t</m> is age in years.</p>
 
 <exercise component="main"><title>Practice 3</title>
 <statement><p>The CDC (Centers for Disease Control and Prevention) provides Growth Charts for the average height and weight of children from age 2 to 20. The average height of girl children is given in centimeters by
-            <me>H(t) = 49.29+91.3 \log {(t)}</me>
+            <md><mrow>H(t) = 49.29+91.3 \log {(t)}</mrow></md>
 where <m>t</m> is age in years.</p>
     <p><ol marker="a.">
         <li>Graph the height function for <m>2 \le t \le 20</m>.</li>
@@ -728,7 +728,7 @@ where <m>t</m> is age in years.</p>
 <subsection><title>Logarithmic Equations</title>
 
 <p>A <term>logarithmic equation</term><idx>logarithmic equation</idx> is one in which the variable appears inside of a logarithm. For example,
-       <me>\log_4 (x) = 3</me>
+       <md><mrow>\log_4 (x) = 3</mrow></md>
 is a log equation. To solve a log equation, we can use the conversion equations to rewrite the equation in exponential form.</p>
 
 <example xml:id="example-log-equations"><statement><p>Solve for <m>x</m>.</p>
@@ -739,13 +739,13 @@ is a log equation. To solve a log equation, we can use the conversion equations 
 
 <solution><p><ol marker="a.">
     <li><p>We isolate the logarithm, then rewrite the equation in exponential form:
-            <!--*****--><me>\begin{aligned}[t]
+            <!--*****--><md><mrow>\begin{aligned}[t]
                          2(\log_3 (x)) \amp = 5\amp\amp \blert{\text{Divide both sides by 5.}}\\
                          \log_3 (x) \amp = \frac{5}{2}\amp\amp \blert{\text{Convert to exponential form.}}\\
                          x \amp = 3^{5/2}
-                         \end{aligned}</me><!--*****--></p></li>
+                         \end{aligned}</mrow></md><!--*****--></p></li>
     <li><p>First, we convert the equation to exponential form.
-            <me>2x + 100 = 10^3 = 1000</me>
+            <md><mrow>2x + 100 = 10^3 = 1000</mrow></md>
     Now we can solve for <m>x</m> to find <m>2x = 900</m>, or <m>x = 450</m>.</p></li>
 </ol></p></solution></example>
 
@@ -786,7 +786,7 @@ is a log equation. To solve a log equation, we can use the conversion equations 
 <example xml:id="example-common-log-equation"><statement><p>If <m>~f(x) = \log_{10}{(x)}</m>, find <m>x</m> so that <m>f(x)=-3.2</m>.</p></statement>
 
 <solution><p>We must solve the equation <m>~\log_{10}{(x)} = -3.2</m>. Rewriting the equation in exponential form yields
-        <me>x = 10^{-3.2}\approx 0.00063</me></p>
+        <md><mrow>x = 10^{-3.2}\approx 0.00063</mrow></md></p>
 </solution></example>
 
 <note><title><!--<image source="images/icon-GC.jpg"  width="8%"><description>Graphing Calculator</description></image>-->Evaluating <m>10^x</m></title>
@@ -823,9 +823,9 @@ is a log equation. To solve a log equation, we can use the conversion equations 
 <example xml:id="example-solve-log-equation"><statement><p>Solve <m>~~\log_{10}{(x + 1)} + \log_{10}{(x - 2)}= 1</m>.</p></statement>
 
 <solution><p>We use Property (1) of logarithms (see <xref ref="properties-of-logarithms" text="custom">Properties of Logarithms</xref>) to rewrite the left-hand side as a single logarithm:
-    <me>\log_{10}{(x + 1)(x - 2)} = 1</me>
+    <md><mrow>\log_{10}{(x + 1)(x - 2)} = 1</mrow></md>
 Once the left-hand side is expressed as a single logarithm, we can rewrite the equation in exponential form as
-    <me>(x + 1)(x - 2) = 10^1</me>
+    <md><mrow>(x + 1)(x - 2) = 10^1</mrow></md>
 Simplifying the right side gives us a quadratic equation to solve.
     <md><mrow>x^2 - x - 2 \amp = 10 \amp \amp \blert{\text{Subtract 10 from both sides.}}</mrow>
         <mrow>x^2 - x - 12 \amp = 0 \amp \amp \blert{\text{Factor the left side.}}</mrow>
@@ -833,7 +833,7 @@ Simplifying the right side gives us a quadratic equation to solve.
 We find <m>x = 4</m> or <m>x = -3</m>.  But let us check both of these values in the original equation. </p>
 
 <p>For <m>x=4</m> we have
-    <me>\log_{10}{(4 + 1)(4 - 2)} = \log_{10}{(5 \cdot 2)} = \log_{10}{(10)} = 1</me>
+    <md><mrow>\log_{10}{(4 + 1)(4 - 2)} = \log_{10}{(5 \cdot 2)} = \log_{10}{(10)} = 1</mrow></md>
 so <m>x=4</m> is a solution.</p>
 
 <p>But <m>x = -3</m> is not a solution of the original equation, because neither <m>\log_{10}{(x + 1)}</m> nor <m>\log_{10}{(x - 2)}</m> is defined for <m>x = -3</m>. (Remember that we cannot take a logarithm of a negative number or zero.) We say that the apparent solution <m>x=-3</m> is <term>extraneous</term>, and the only solution of the original equation is <m>4</m>.<idx>extraneous solution</idx></p></solution></example>
@@ -982,7 +982,7 @@ so <m>x=4</m> is a solution.</p>
 
 <p>Let's take a closer look at the relationship between functions and their inverse functions. In Section 5.1 we saw that an inverse function "undoes" the effects of the function, and vice versa. In other words, if we apply a function and then its inverse to an input, we return to that input. For example, consider the function <m>~f(x)=x^3~</m> and its inverse function <m>~g(x)=\sqrt[3]{x}</m>. We'll start with an input of <m>x=5</m>, first apply the function <m>f</m>, and then apply the function <m>g</m> to the output. In function notation, that operation looks like this.
 
-    <me>g(\blert{f(5)}) = g(\blert{5^3}) = g(125) = \sqrt[3]{125} = 5</me></p>
+    <md><mrow>g(\blert{f(5)}) = g(\blert{5^3}) = g(125) = \sqrt[3]{125} = 5</mrow></md></p>
 
 <p>We start by applying the innermost function, namely <m>f</m>, to get <m>5^3 = 125</m>, and then apply <m>g</m>, to get <m>\sqrt[3]{125} = 5</m>. We have returned to out original input.</p> 
 
@@ -1000,20 +1000,20 @@ so <m>x=4</m> is a solution.</p>
 
 <assemblage><title>Functions and Inverse Functions</title>
 <p>Suppose <m>g</m> is the inverse function for <m>f</m>. Then
-        <me>g\left(f(x)\right) = x~~~\text{ and }~~~f\left(g(y)\right) = y</me>
+        <md><mrow>g\left(f(x)\right) = x~~~\text{ and }~~~f\left(g(y)\right) = y</mrow></md>
 as long as <m>x</m> is in the domain of <m>f</m>, and <m>y</m> is in the domain of <m>g</m>.</p>
 </assemblage>
 
 <p>Because a logarithmic function is the inverse of the exponential function with the same base, each undoes the effect of the other. For example, the function <m>~g(x) = \log_2 (x)~</m> is the inverse of <m>~f(x) = 2^x</m>. So, if we start with <m>x = 3</m>, apply <m>f</m>, and then apply <m>g</m> to the result, we return to the original number, 3.
 
-    <me>x=\alert{3}\mathrel{\mathop{\rightarrow}^{\blert{\text{Apply the}}}_{\blert{\text{exponential function}}}}
+    <md><mrow>x=\alert{3}\mathrel{\mathop{\rightarrow}^{\blert{\text{Apply the}}}_{\blert{\text{exponential function}}}}
          f(\alert{3})=2^{\alert{3}}=8       
         \mathrel{\mathop{\rightarrow}^{\blert{\text{Apply the}}}_{\blert{\text{log function}}}}
          g(8)=\log_2 8 = 
-        \mathrel{\mathop{\alert{3}}^{\blert{\text{Original}}}_{\blert{\text{number}}}}</me></p>
+        \mathrel{\mathop{\alert{3}}^{\blert{\text{Original}}}_{\blert{\text{number}}}}</mrow></md></p>
 
 <p>And because <m>~f(x)=b^x~</m> and <m>~g(x)=\log_b {(x)}~</m> are inverse functions, we can write these operations in one expression as
-    <me>g(f(3)) = \log_2{\left(2^{\alert{3}}\right)} = \alert{3}</me>
+    <md><mrow>g(f(3)) = \log_2{\left(2^{\alert{3}}\right)} = \alert{3}</mrow></md>
 We evaluate the expression starting with the inside function, <m>~f(3) = 2^3 = 8</m>, and then compute the log base 2 of the result. Applying the exponential function and then the log function with the same base returne us to the original input.</p>.
 
 <p>Because the log and the exponential are inverse functions, similar calculations hold for any value of <m>x</m> and any base <m>b \gt 0</m>, so that <m>~\log_b\left(b^x\right) = x</m>.</p>
@@ -1026,11 +1026,11 @@ We evaluate the expression starting with the inside function, <m>~f(3) = 2^3 = 8
 
 <solution><p><ol marker="a.">
 	<li><p>In this expression, we start with <m>6</m>, apply the exponential function with base <m>4</m>, and then take a logarithm base <m>4</m>. Because the logarithm is the inverse of the exponential function, we return to the original number, <m>6</m>.
-		<me>x=\alert{6}\mathrel{\mathop{\rightarrow}^{\blert{\text{Apply the}}}_{\blert{\text{exponential function}}}}
+		<md><mrow>x=\alert{6}\mathrel{\mathop{\rightarrow}^{\blert{\text{Apply the}}}_{\blert{\text{exponential function}}}}
 				 4^{\alert{6}}		
 				\mathrel{\mathop{\rightarrow}^{\blert{\text{Apply the}}}_{\blert{\text{log function}}}}
 				\log_{4}\left(4^{\alert{6}}\right) = 
-				\mathrel{\mathop{\alert{6}}^{\blert{\text{Original}}}_{\blert{\text{number}}}}</me></p></li>
+				\mathrel{\mathop{\alert{6}}^{\blert{\text{Original}}}_{\blert{\text{number}}}}</mrow></md></p></li>
 	<li><p>The input of the exponential function is the expression <m>2a + 3</m>. Because the bases of the log and the exponential function are both <m>8</m>, they are inverse functions, and applying them in succession returns us to the original input. Thus, <m>\log_{8}\left({8^{2a+3}}\right) = 2a + 3</m>.</p></li>
 </ol></p></solution></example>
 
@@ -1068,20 +1068,20 @@ We evaluate the expression starting with the inside function, <m>~f(3) = 2^3 = 8
 </ol></p></solution></exercise>
 
 <p>We can also apply the two functions in the opposite order. For example,
-	<me>2^{\log_2 (\alert{8}) }= \alert{8}</me>
+	<md><mrow>2^{\log_2 (\alert{8}) }= \alert{8}</mrow></md>
 To see that this equation is true, we simplify the exponent first. We start with <m>8</m>, and apply the log base <m>2</m> function. Because <m>\log_2 8 = 3</m>, we have
-	<me>\alert{8}\mathrel{\mathop{\rightarrow}^{\blert{\text{Apply the}}}_{\blert{\text{log function}}}}
+	<md><mrow>\alert{8}\mathrel{\mathop{\rightarrow}^{\blert{\text{Apply the}}}_{\blert{\text{log function}}}}
 		 \log_{2}{\alert{8}}=3		
 		\mathrel{\mathop{\rightarrow}^{\blert{\text{Apply the}}}_{\blert{\text{exponential function}}}} =
 		 2^{\log_2 \alert{8} } = 2^3 = 
-		\mathrel{\mathop{\alert{8}}^{\blert{\text{Original}}}_{\blert{\text{number}}}}</me></p>
+		\mathrel{\mathop{\alert{8}}^{\blert{\text{Original}}}_{\blert{\text{number}}}}</mrow></md></p>
 
 <p>Using function notation, the caluclation above looks ike this.
-    <me>f(g(8)) = 2^{\log_2{(\alert{8})}} = \alert{8}</me>
+    <md><mrow>f(g(8)) = 2^{\log_2{(\alert{8})}} = \alert{8}</mrow></md>
 (Remember the order of operations: do what's inside of parentheses first, to get <m>g(8) = \log_2{(8)}</m>.) In other words, applying first the log function and then the exponential function returns the original input value.</p>
 
 <p>Of course, a similar equation holds for any positive value of <m>x</m> and any base <m>b \gt 0, b\ne 1</m>:
-	<me>\blert{b^{\log_b x} = x}</me></p>
+	<md><mrow>\blert{b^{\log_b x} = x}</mrow></md></p>
 
 <example xml:id="example-exp-of-log"><statement><p>Simplify each expression.</p>
 <p><ol marker="a." cols="2">
@@ -1091,7 +1091,7 @@ To see that this equation is true, we simplify the exponent first. We start with
 
 <solution><p><ol marker="a.">
 	<li>Think of simplifying the exponent first:  <m>\log_{10}{(1000)} = 3</m>. Then
-                <me>10^{\log_{10}{(1000)}} = 10^3 = 1000</me>
+                <md><mrow>10^{\log_{10}{(1000)}} = 10^3 = 1000</mrow></md>
     We first found the exponent on 10 that gives 1000, then we raised 10 to that exponent (namely 3), so we get 1000.</li>
 	<li>The expression <m>\log_{Q}{25}</m> asks for the exponent on <m>Q</m> that gives <m>25</m>. Let's call that exponent <m>k</m>, so that <m>\log_{Q}{(25)} = k</m>. Then <m>Q^{\log_{Q}{(25)}} = Q^k</m>, which gives us <m>25</m>.</li>
 </ol></p></solution></example>
@@ -1134,7 +1134,7 @@ To see that this equation is true, we simplify the exponent first. We start with
 
 <assemblage><title>Exponential and Logarithmic Functions</title>
 <p>Because <m>~f(x) = b^x~</m> and <m>~g(x) = \log_{b}{(x)}~</m> are inverse functions for <m>b \gt 0, b\ne 1</m>,
-    <me>\blert{\log_{b}{(b^x)} = x}\text{, for all }x ~~~~~\text{ and }~~~~~\blert{b^{\log_b (x)} = x}\text{, for }x \gt 0</me></p>
+    <md><mrow>\blert{\log_{b}{(b^x)} = x}\text{, for all }x ~~~~~\text{ and }~~~~~\blert{b^{\log_b (x)} = x}\text{, for }x \gt 0</mrow></md></p>
 </assemblage>
 
 <p>In Chapter 4 we solved exponential equations by using the conversion equations to rewrite them in logarithmic form. The fact that <m>~\log_{b}{b^x} = x~</m> gives us another way to think of the solution; we can take the log of both sides of the equation. We'll use this method in the next Example. Recall from <xref ref="Inverse-Notation" text="custom">Inverse Function Notation</xref> in Section 5.1 that the inverse function for a function <m>f</m> is often denoted by <m>f^{-1}</m>.</p>
@@ -1147,12 +1147,12 @@ To see that this equation is true, we simplify the exponent first. We start with
 
 <solution><p><ol marker="a.">
 	<li><p>We write the function as <m>~y = 2^{x-3} - 4</m>, and solve for <m>x</m> in terms of <m>y</m>. First, we isolate the power:
-			<!--*****--><me>\begin{aligned}[t]
+			<!--*****--><md><mrow>\begin{aligned}[t]
 			             y + 4 \amp= 2^{x-3}\amp\amp \blert{\text{Take the log base 2 of each side.}}\\
 			             \log_{2}{(y + 4)} \amp = \log_{2}{(2)}^{x-3} \amp\amp \blert{\text{Simplify the right side.}}\\\\
                           \log_{2}{(y + 4)}\amp = x-3\\
 			              3 + \log_{2}{(y + 4)} \amp = x
-			             \end{aligned}</me><!--*****-->
+			             \end{aligned}</mrow></md><!--*****-->
 	The inverse function is <m>~f^{-1}(y) = 3 + \log_{2}{(y + 4)}</m>. However, to graph both <m>f</m> and <m>f^{-1}</m> on the same grid, we write the inverse function as <m>~f^{-1}(x) = 3 + \log_{2}{(x + 4)}</m>.</p></li>
 		
     <li><p>To graph <m>f</m>, we translate the graph of <m>~y = 2^x~</m> by <m>3</m> units to the right and <m>4</m> units down. The graph of <m>f^{-1}</m> looks like the graph of <m>y = \log_2 (x)</m>, but shifted <m>4</m> units to the left and <m>3</m> units up. The graphs are shown below, along with the line <m>y = x</m>.</p>
@@ -1160,10 +1160,10 @@ To see that this equation is true, we simplify the exponent first. We start with
 		
     <li><p>The function <m>f</m> is a translation of an exponential function, and its domain consists of all real numbers. Because the graph is shifted <m>4</m> units down, the range of <m>f</m> is <m>(-4,\infty)</m>.</p>
     <p>Because the log of a negative number or zero is undefined, for <m>~f^{-1}(x) = 3 + \log_{2}{(x + 4)}</m>, we must have <m>x + 4 \gt 0</m>, so the domain of <m>f^{-1}</m> is <m>x \gt -4</m>. We can verify on the graph that the range of <m>f^{-1}</m> includes all real numbers. Thus,
-			<!--*****--><me>\begin{aligned}[t]
+			<!--*****--><md><mrow>\begin{aligned}[t]
 			                 \amp\text{Domain}(f) = \text{all real numbers} = \text{Range}(f^{-1})\\
 			                 \amp\text{Range}(f) = (-4,\infty) = \text{Domain} (f^{-1})
-			                 \end{aligned}</me><!--*****--></p></li>
+			                 \end{aligned}</mrow></md><!--*****--></p></li>
 </ol></p></solution></example>
 
 <exercise component="webwork"><title>Practice 10</title>
@@ -1179,10 +1179,10 @@ To see that this equation is true, we simplify the exponent first. We start with
                 <li><p>Find the inverse function for <m>f(x) = 2 \log(x + 1)</m>.</p>
                 <p><m>f^{-1}(x)= </m><var name="$fi" width="10"/> </p></li>
                 <li><p>Graph <m>f</m> and <m>f^{-1}</m> in the window
-                    <me>\begin{aligned}[t]
+                    <md><mrow>\begin{aligned}[t]
                     \text{Xmin} \amp = -6 \amp\amp \text{Xmax} = 6\\
                     \text{Ymin} \amp = -4 \amp\amp \text{Ymax} = 4
-                    \end{aligned}</me></p></li>
+                    \end{aligned}</mrow></md></p></li>
                 <li><p>State the domain and range of <m>f</m> and <m>f^{-1}</m>. Use "inf" for <m>\infty</m>.</p>
                 <p>Domain of <m>f</m>: <var name="$domf" width="10"/>; Range of <m>f</m>: <var name="$ranf" width="10"/> </p>
                 <p>Domain of <m>f^{-1}</m>: <var name="$ranf" width="10"/>; Range of <m>f^{-1} </m>: <var name="$domf" width="10"/></p>
@@ -1205,10 +1205,10 @@ To see that this equation is true, we simplify the exponent first. We start with
 <statement><p><ol marker="a.">
         <li><p>Find the inverse function for <m>f(x) = 2 \log(x + 1)</m>.</p></li>
         <li><p>Graph <m>f</m> and <m>f^{-1}</m> in the window
-                    <me>\begin{aligned}[t]
+                    <md><mrow>\begin{aligned}[t]
                     \text{Xmin} \amp = -6 \amp\amp \text{Xmax} = 6\\
                     \text{Ymin} \amp = -4 \amp\amp \text{Ymax} = 4
-                    \end{aligned}</me></p></li>
+                    \end{aligned}</mrow></md></p></li>
         <li><p>State the domain and range of <m>f</m> and <m>f^{-1}</m>.</p></li>
 </ol></p></statement>
         
@@ -1240,7 +1240,7 @@ To see that this equation is true, we simplify the exponent first. We start with
 <investigation><title>Interest Compounded Continuously</title>
 
 <statement><p>We learned in <xref ref="Properties-of-Logarithms" text="type-global"/> that the amount, <m>A</m> (principal plus interest), accumulated in an account with interest compounded <m>n</m> times annually is
-	<me>A=P\left(1+\dfrac{r}{n} \right)^{nt} </me>
+	<md><mrow>A=P\left(1+\dfrac{r}{n} \right)^{nt} </mrow></md>
 where <m>P</m> is the principal invested, <m>r</m> is the interest rate, and <m>t</m> is the time period, in years.</p>
 <p><ol marker="1.">
 	<li><p>Suppose you keep <m>\$1000</m> in an account that pays <m>8\%</m> interest. How much is the amount <m>A</m> after <m>1</m> year if the interest is compounded twice a year? Four times a year?
