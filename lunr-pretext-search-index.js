@@ -39391,7 +39391,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "9.2",
   "title": "Arithmetic and Geometric Sequences",
-  "body": " Arithmetic and Geometric Sequences  Arithmetic Sequences  A charter tour bus service charges $50 plus $15 for each passenger. The cost of a tour is then a function of the number of passengers. Because the number of passengers, , can only be a positive integer, the function is a sequence. If represents the cost of a tour for passengers, then and in general  Each term of this sequence can be obtained from the previous one by adding 15. A sequence in which each term can be obtained from the previous term by adding a fixed amount is called an arithmetic sequence .  The fixed amount that we add to each term is the difference between two successive terms and is called the common difference . In the example above the common difference is 15. If we denote the first term of an arithmetic sequence by and the common difference by , then the sequence can be defined recursively by  Find the first four terms of an arithmetic sequence with first term 6 and common difference 3.  The first term is 6, so we have . To find each subsequent term, we add 3 to the previous term: The first four terms are   and .  Practice 1  Find the first four terms of an arithmetic sequence with first term and common difference .   100, 70, 40, 10  An arithmetic sequence defines a linear function of . In the figure below, compare the graph of the linear function , whose domain is the set of all real numbers, and the graph of the arithmetic sequence , whose domain is the set of positive integers.   line 2x plus 3   sequence 2n plus 3  Notice that the common difference, 2, of the sequence corresponds to the slope of the linear function.  QuickCheck 1  Fill in the blanks.  To find the next term of an arithmetic sequence, we a fixed amount.  The fixed amount is called the .  An arithmetic sequence defines function of .    The General Term of an Arithmetic Sequence  We have found a recursive definition for an arithmetic sequence, but we can also find a non-recursive definition. That is, we can find a formula for the general term. Consider an arithmetic sequence with first term and common difference . The Thus, we have the following property.  Arithmetic Sequence  The term of an arithmetic sequence is  We can use this formula to find a particular term of an arithmetic sequence if we know the first term and the common difference.  Find the fourteenth term of the arithmetic sequence  First, we find the common difference by subtracting any term from its successor: Then we use the formula with :   Practice 2  Find the 100th term of the arithmetic sequence .   You deposit $8000 in an account that pays 5% simple annual interest.   Find a formula for the amount of money in the account after years.  How much money will be in the account after 20 years?   Each year, 0.05(8000) or $400 interest is added to the account balance. Thus, the annual balances, , form an arithmetic sequence whose first term is 8400 and whose common difference is 400. Hence,  We substitute into the formula for the general term found in part (a). After 20 years there will be $16,000 in the account.   Practice 3  Find the th term of an arithmetic sequence whose first term is and whose common difference is .     Geometric Sequences  A national junior chess tournament starts with 1024 invited contestants. At the end of each round, the winners move on to the next level. Thus, after each round there are half as many contestants as before, and the number of remaining contestants is a function of the number of rounds completed. Because the number of rounds is a positive integer, the function is a sequence.  If represents the number of contestants after rounds of competition, then In general  Each term of the sequence defined above can be obtained from the previous one by multiplying by . A sequence in which each term can be obtained from the previous term by multiplying by a fixed amount is called a geometric sequence .  The fixed amount we multiply each term by is the ratio of two successive terms and is called the common ratio . In the example above the common ratio is . If we denote the first term of a geometric sequence by and the common ratio by , then the sequence can be defined recursively by  Find the first four terms of a geometric sequence whose first term is 64 and whose common ratio is .  The first term is 64, so we have . To find each subsequent term, we multipy the previous term by . The first four terms are 64, 80, 100, and 125.  Practice 4  Find the first four terms of a geometric sequence whose first term is 5 and whose common ratio is 2.  5, 10, 20, 40  A geometric sequence defines an exponential function of . In the figure below, compare the graphs of the exponential function , whose domain is the set of real numbers, and the geometric sequence , whose domain is the set of positive integers.   exponential function  geometric sequence  Notice that the common ratio of the geometric sequence corresponds to the base of the exponential function.  Recall that an arithmetic sequence defines a linear function whose slope corresponds to the common difference. Just as an exponential function grows much faster in the long run than a linear function, so does a geometric sequence grow much faster than an arithmetic sequence.  Identify the following sequences as arithmetic, geometric, or neither.        This sequence is arithmetic. Each term is obtained from the previous term by adding 2.  This sequence is geometric. Each term is obtained from the previous term by multiplying by .  This sequence is neither arithmetic or geometric.  This sequence is geometric. Each term is obtained from the previous term by multiplying by .  Practice 5  Identify each of the following sequences as arithmetic, geometric, or neither.          The General Term of a Geometric Sequence  We can now find a non-recursive formula for the general term of a geometric sequence. If we denote the first term of the geometric sequence by , then the  In general we have the following property.  Geometric Sequence  The term of a geometric sequence is  We can use the formula to find a particular term of a geometric sequence if we know the first term and the common ratio.  Find the ninth term of the geometric sequence .  First, we find the common ratio by dividing any term by its predecessor. Then we use the formula with , and .  Practice 6  Find the 12th term of the arithmetic sequence , , ,  192  You deposit $8000 in an account that pays 5% annual interest compounded annually.   Find a formula for the amount of money in the account after years.  How much money will be in the account after 20 years?   Each year, the account balance is multiplied by 1.05. Thus, the annual balances form a geometric sequence whose first term is 8400 and whose common ratio is 1.05. Hence,  We substitute into the formula for the general term found in part (a). After 20 years, there will be $21,226.38 in the account.  QuickCheck 3  Fill in the blanks.   The formula for the th term of an arithmetic sequence is  The formula for the th term of a geometric sequence is   Practice 7  Find a recursive definition for the sequence in the previous example, .  ,  Find a nonrecursive definition for each sequence.      From the definition we see that the first few terms of the sequence are 2, 5, 8, and 11. Because each new term is found by adding 3 to the previous term, we see that this is an arithmetic sequence with a common difference of 3. This means that the sequence has the form  The first four terms of this sequence are 2, 6, 18, and 54. Because each new term is found by multiplying the previous term by 3, we see that this is a geometric sequence with a common ratio of 3. This means that the sequence has the form  Practice 8  Find a nonrecursive definition for each sequence.   ,  ,        Section Summary  Vocabulary   Arithmetic sequence  Common difference  General term  Geometric sequence  Common ratio  Recursive sequence    CONCEPTS   A sequence in which each term can be obtained from the previous term by adding a fixed amount is called an arithmetic sequence .  The fixed amount between two successive terms of an arithmetic sequence is called the common difference .  An arithmetic sequence defines a linear function of .  The term of an arithmetic sequence is .  A sequence in which each term can be obtained from the previous term by multiplying by a fixed amount is called a geometric sequence .  The ratio of two successive terms of a geometridc sequence is called the common ratio .  A geometric sequence defines an exponential function of .  The term of a geometric sequence is .   STUDY QUESTIONS   What is an arithmetic sequence? What is the common difference?  State a formula for the general term of an arithemetic sequence.  An arithmetic sequence defines what kind of function of ?  What is a geometric sequence? What is the common ratio?  State a formula for the general term of a geometric sequence.  A geometric sequence defines what kind of function of ?   SKILLS Practice each skill in the Homework Problems listed.  Identify arithmetic and geometric sequences: #1 10  Evaluate the general term of an arithmetic or geometric sequence: #13 24, #33 36,  Write an expression for the general term: #25 38  Find the general term from a recursive definition: #41 48  Use a sequence as a model: #49 56     Homework 9.2   For Problems 1 12, identify the sequence as arithmetic, geometric, or neither.   Geometric     Arithmetic     Geometric     Neither     Geometric     Geometric     For Problems 13 24, find the first four terms of the sequence.                         For Problems 25 32, find the next three terms, and an expression for the general term.                    Find the twelfth term in the arithmetic sequence    Find the tenth term in the arithmetic sequence  Find the eighth term in the geometric sequence    Find the sixth term in the geometric sequence  Find the first term of a geometric sequence with fifth term and common ratio .    Find the first term of a geometric sequence with fifth term and common ratio .  How many terms are in the sequence ?     How many terms are in the sequence ?  For Problems 41 48, find a nonrecursive definition for the sequence.                   For Problems 49 56,  Write a formula for the general term of the sequence.  Answer the question in the problem.  An outdoor theater has 30 seats in the first row, 32 seats in the second row, 34 seats in the third row, and so on, with two more seats in any one row than in the previous. Let be the number of seats in the row of the theater. How many seats are there in the fiftieth row?    128   Gwynn is training for a triathlon. In her first week of training, she bicycled a total of 20 miles, then increased to 24 miles in her second week, 28 miles in her third week, and so on, increasing her mileage by 4 miles per week. Let be Gwynn's mileage in her week of training. How many miles will she bicycle in her eighteenth week of training?  The cost of drilling a well increases the deeper you drill. Mel's Wells charges $50 for the first five feet, $55 for the second five feet, $60 for the third five feet, and so on. Let be the cost of drilling the five feet. How much does Mel charge to drill from a depth of 65 feet to a depth of 70 feet?    $115   The cost of having the windows washed in a high-rise office building depends on the height of the window. We Do Windows charges $0.50 per square yard of glass below 10 feet high, $0.60 per square yard for windows between 10 and 20 feet above the ground, $0.70 per square yard for windows between 20 and 30 feet above the ground, and so on. Let be the cost of washing windows on the floor if each floor is 10 feet high. How much does We Do Windows charge to wash 100 square yards of windows on the twenty-third floor?  Valerie's grandmother deposited $500 into a college fund for Valerie on the day she was born. The fund earns 5% interest compounded annually. Let be the value of the deposit, including interest, years later. How much will the deposit be worth on Valerie's eighteenth birthday?    $1203.31   When he was 25 years old, Bruce won $2000 on the lottery and deposited the money into a retirement fund. The fund earns 6% interest compounded annually. Let be the value of the deposit, including interest, years later. How much will the deposit be worth when Bruce turns 65 years old?  One hundred kilograms of a toxic chemical was dumped illegally into a clean reservoir. A filter can remove 20% of the chemical still present each week (so that 80% of the previous amount remains.) Let be the amount of the chemical remaining after weeks. How much of the chemical will remain in the water after 20 weeks?    1.15 kg  A heart patient is given 40 milliliters of a medication by injection. Each hour, 15% of the medicine still present is eliminated from the body (so that 85% of the previous amount remains.) Let be the amount of medicine remaining in the patient's body after hours. How much of the medication is left in the patient's body after 10 hours?    "
+  "body": " Arithmetic and Geometric Sequences  Arithmetic Sequences  A charter tour bus service charges $50 plus $15 for each passenger. The cost of a tour is then a function of the number of passengers. Because the number of passengers, , can only be a positive integer, the function is a sequence. If represents the cost of a tour for passengers, then and in general  Each term of this sequence can be obtained from the previous one by adding 15. A sequence in which each term can be obtained from the previous term by adding a fixed amount is called an arithmetic sequence .  The fixed amount that we add to each term is the difference between two successive terms and is called the common difference . In the example above the common difference is 15. If we denote the first term of an arithmetic sequence by and the common difference by , then the sequence can be defined recursively by  Find the first four terms of an arithmetic sequence with first term 6 and common difference 3.  The first term is 6, so we have . To find each subsequent term, we add 3 to the previous term: The first four terms are   and .  Practice 1  Find the first four terms of an arithmetic sequence with first term and common difference .   100, 70, 40, 10  An arithmetic sequence defines a linear function of . In the figure below, compare the graph of the linear function , whose domain is the set of all real numbers, and the graph of the arithmetic sequence , whose domain is the set of positive integers.   line 2x plus 3   sequence 2n plus 3  Notice that the common difference, 2, of the sequence corresponds to the slope of the linear function.  QuickCheck 1  Fill in the blanks.  To find the next term of an arithmetic sequence, we a fixed amount.  The fixed amount is called the .  An arithmetic sequence defines function of .    The General Term of an Arithmetic Sequence  We have found a recursive definition for an arithmetic sequence, but we can also find a non-recursive definition. That is, we can find a formula for the general term. Consider an arithmetic sequence with first term and common difference . The Thus, we have the following property.  Arithmetic Sequence  The term of an arithmetic sequence is  We can use this formula to find a particular term of an arithmetic sequence if we know the first term and the common difference.  Find the fourteenth term of the arithmetic sequence  First, we find the common difference by subtracting any term from its successor: Then we use the formula with :   Practice 2  Find the 100th term of the arithmetic sequence .   You deposit $8000 in an account that pays 5% simple annual interest.   Find a formula for the amount of money in the account after years.  How much money will be in the account after 20 years?   Each year, 0.05(8000) or $400 interest is added to the account balance. Thus, the annual balances, , form an arithmetic sequence whose first term is 8400 and whose common difference is 400. Hence,  We substitute into the formula for the general term found in part (a). After 20 years there will be $16,000 in the account.   Practice 3  Find the th term of an arithmetic sequence whose first term is and whose common difference is .     Geometric Sequences  A national junior chess tournament starts with 1024 invited contestants. At the end of each round, the winners move on to the next level. Thus, after each round there are half as many contestants as before, and the number of remaining contestants is a function of the number of rounds completed. Because the number of rounds is a positive integer, the function is a sequence.  If represents the number of contestants after rounds of competition, then In general  Each term of the sequence defined above can be obtained from the previous one by multiplying by . A sequence in which each term can be obtained from the previous term by multiplying by a fixed amount is called a geometric sequence .  The fixed amount we multiply each term by is the ratio of two successive terms and is called the common ratio . In the example above the common ratio is . If we denote the first term of a geometric sequence by and the common ratio by , then the sequence can be defined recursively by  Find the first four terms of a geometric sequence whose first term is 64 and whose common ratio is .  The first term is 64, so we have . To find each subsequent term, we multipy the previous term by . The first four terms are 64, 80, 100, and 125.  Practice 4  Find the first four terms of a geometric sequence whose first term is 5 and whose common ratio is 2.  5, 10, 20, 40  A geometric sequence defines an exponential function of . In the figure below, compare the graphs of the exponential function , whose domain is the set of real numbers, and the geometric sequence , whose domain is the set of positive integers.   exponential function  geometric sequence  Notice that the common ratio of the geometric sequence corresponds to the base of the exponential function.  Recall that an arithmetic sequence defines a linear function whose slope corresponds to the common difference. Just as an exponential function grows much faster in the long run than a linear function, so does a geometric sequence grow much faster than an arithmetic sequence.  QuickCheck 2  Fill in the blanks.   To find the next term of a geometric sequence, we  The fixed amount is called the .  A geometric sequence defines function of .   Identify the following sequences as arithmetic, geometric, or neither.        This sequence is arithmetic. Each term is obtained from the previous term by adding 2.  This sequence is geometric. Each term is obtained from the previous term by multiplying by .  This sequence is neither arithmetic or geometric.  This sequence is geometric. Each term is obtained from the previous term by multiplying by .  Practice 5  Identify each of the following sequences as arithmetic, geometric, or neither.          The General Term of a Geometric Sequence  We can now find a non-recursive formula for the general term of a geometric sequence. If we denote the first term of the geometric sequence by , then the  In general we have the following property.  Geometric Sequence  The term of a geometric sequence is  We can use the formula to find a particular term of a geometric sequence if we know the first term and the common ratio.  Find the ninth term of the geometric sequence .  First, we find the common ratio by dividing any term by its predecessor. Then we use the formula with , and .  Practice 6  Find the 12th term of the arithmetic sequence , , ,  192  You deposit $8000 in an account that pays 5% annual interest compounded annually.   Find a formula for the amount of money in the account after years.  How much money will be in the account after 20 years?   Each year, the account balance is multiplied by 1.05. Thus, the annual balances form a geometric sequence whose first term is 8400 and whose common ratio is 1.05. Hence,  We substitute into the formula for the general term found in part (a). After 20 years, there will be $21,226.38 in the account.  QuickCheck 3  Fill in the blanks.   The formula for the th term of an arithmetic sequence is  The formula for the th term of a geometric sequence is   Practice 7  Find a recursive definition for the sequence in the previous example, .  ,  Find a nonrecursive definition for each sequence.      From the definition we see that the first few terms of the sequence are 2, 5, 8, and 11. Because each new term is found by adding 3 to the previous term, we see that this is an arithmetic sequence with a common difference of 3. This means that the sequence has the form  The first four terms of this sequence are 2, 6, 18, and 54. Because each new term is found by multiplying the previous term by 3, we see that this is a geometric sequence with a common ratio of 3. This means that the sequence has the form  Practice 8  Find a nonrecursive definition for each sequence.   ,  ,        Section Summary  Vocabulary   Arithmetic sequence  Common difference  General term  Geometric sequence  Common ratio  Recursive sequence    CONCEPTS   A sequence in which each term can be obtained from the previous term by adding a fixed amount is called an arithmetic sequence .  The fixed amount between two successive terms of an arithmetic sequence is called the common difference .  An arithmetic sequence defines a linear function of .  The term of an arithmetic sequence is .  A sequence in which each term can be obtained from the previous term by multiplying by a fixed amount is called a geometric sequence .  The ratio of two successive terms of a geometridc sequence is called the common ratio .  A geometric sequence defines an exponential function of .  The term of a geometric sequence is .   STUDY QUESTIONS   What is an arithmetic sequence? What is the common difference?  State a formula for the general term of an arithemetic sequence.  An arithmetic sequence defines what kind of function of ?  What is a geometric sequence? What is the common ratio?  State a formula for the general term of a geometric sequence.  A geometric sequence defines what kind of function of ?   SKILLS Practice each skill in the Homework Problems listed.  Identify arithmetic and geometric sequences: #1 10  Evaluate the general term of an arithmetic or geometric sequence: #13 24, #33 36,  Write an expression for the general term: #25 38  Find the general term from a recursive definition: #41 48  Use a sequence as a model: #49 56     Homework 9.2   For Problems 1 12, identify the sequence as arithmetic, geometric, or neither.   Geometric     Arithmetic     Geometric     Neither     Geometric     Geometric     For Problems 13 24, find the first four terms of the sequence.                         For Problems 25 32, find the next three terms, and an expression for the general term.                    Find the twelfth term in the arithmetic sequence    Find the tenth term in the arithmetic sequence  Find the eighth term in the geometric sequence    Find the sixth term in the geometric sequence  Find the first term of a geometric sequence with fifth term and common ratio .    Find the first term of a geometric sequence with fifth term and common ratio .  How many terms are in the sequence ?     How many terms are in the sequence ?  For Problems 41 48, find a nonrecursive definition for the sequence.                   For Problems 49 56,  Write a formula for the general term of the sequence.  Answer the question in the problem.  An outdoor theater has 30 seats in the first row, 32 seats in the second row, 34 seats in the third row, and so on, with two more seats in any one row than in the previous. Let be the number of seats in the row of the theater. How many seats are there in the fiftieth row?    128   Gwynn is training for a triathlon. In her first week of training, she bicycled a total of 20 miles, then increased to 24 miles in her second week, 28 miles in her third week, and so on, increasing her mileage by 4 miles per week. Let be Gwynn's mileage in her week of training. How many miles will she bicycle in her eighteenth week of training?  The cost of drilling a well increases the deeper you drill. Mel's Wells charges $50 for the first five feet, $55 for the second five feet, $60 for the third five feet, and so on. Let be the cost of drilling the five feet. How much does Mel charge to drill from a depth of 65 feet to a depth of 70 feet?    $115   The cost of having the windows washed in a high-rise office building depends on the height of the window. We Do Windows charges $0.50 per square yard of glass below 10 feet high, $0.60 per square yard for windows between 10 and 20 feet above the ground, $0.70 per square yard for windows between 20 and 30 feet above the ground, and so on. Let be the cost of washing windows on the floor if each floor is 10 feet high. How much does We Do Windows charge to wash 100 square yards of windows on the twenty-third floor?  Valerie's grandmother deposited $500 into a college fund for Valerie on the day she was born. The fund earns 5% interest compounded annually. Let be the value of the deposit, including interest, years later. How much will the deposit be worth on Valerie's eighteenth birthday?    $1203.31   When he was 25 years old, Bruce won $2000 on the lottery and deposited the money into a retirement fund. The fund earns 6% interest compounded annually. Let be the value of the deposit, including interest, years later. How much will the deposit be worth when Bruce turns 65 years old?  One hundred kilograms of a toxic chemical was dumped illegally into a clean reservoir. A filter can remove 20% of the chemical still present each week (so that 80% of the previous amount remains.) Let be the amount of the chemical remaining after weeks. How much of the chemical will remain in the water after 20 weeks?    1.15 kg  A heart patient is given 40 milliliters of a medication by injection. Each hour, 15% of the medicine still present is eliminated from the body (so that 85% of the previous amount remains.) Let be the amount of medicine remaining in the patient's body after hours. How much of the medication is left in the patient's body after 10 hours?    "
 },
 {
   "id": "Arithmetic-and-Geometric-Sequences-2-3",
@@ -39532,17 +39532,26 @@ var ptx_lunr_docs = [
   "id": "Arithmetic-and-Geometric-Sequences-4-12",
   "level": "2",
   "url": "Arithmetic-and-Geometric-Sequences.html#Arithmetic-and-Geometric-Sequences-4-12",
-  "type": "Example",
+  "type": "Checkpoint",
   "number": "9.31",
-  "title": "",
-  "body": "Identify the following sequences as arithmetic, geometric, or neither.        This sequence is arithmetic. Each term is obtained from the previous term by adding 2.  This sequence is geometric. Each term is obtained from the previous term by multiplying by .  This sequence is neither arithmetic or geometric.  This sequence is geometric. Each term is obtained from the previous term by multiplying by . "
+  "title": "QuickCheck 2.",
+  "body": "QuickCheck 2  Fill in the blanks.   To find the next term of a geometric sequence, we  The fixed amount is called the .  A geometric sequence defines function of .  "
 },
 {
   "id": "Arithmetic-and-Geometric-Sequences-4-13",
   "level": "2",
   "url": "Arithmetic-and-Geometric-Sequences.html#Arithmetic-and-Geometric-Sequences-4-13",
-  "type": "Checkpoint",
+  "type": "Example",
   "number": "9.32",
+  "title": "",
+  "body": "Identify the following sequences as arithmetic, geometric, or neither.        This sequence is arithmetic. Each term is obtained from the previous term by adding 2.  This sequence is geometric. Each term is obtained from the previous term by multiplying by .  This sequence is neither arithmetic or geometric.  This sequence is geometric. Each term is obtained from the previous term by multiplying by . "
+},
+{
+  "id": "Arithmetic-and-Geometric-Sequences-4-14",
+  "level": "2",
+  "url": "Arithmetic-and-Geometric-Sequences.html#Arithmetic-and-Geometric-Sequences-4-14",
+  "type": "Checkpoint",
+  "number": "9.33",
   "title": "Practice 5.",
   "body": "Practice 5  Identify each of the following sequences as arithmetic, geometric, or neither.        "
 },
@@ -39551,7 +39560,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Arithmetic-and-Geometric-Sequences.html#Arithmetic-and-Geometric-Sequences-5-6",
   "type": "Example",
-  "number": "9.33",
+  "number": "9.34",
   "title": "",
   "body": "Find the ninth term of the geometric sequence .  First, we find the common ratio by dividing any term by its predecessor. Then we use the formula with , and . "
 },
@@ -39560,7 +39569,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Arithmetic-and-Geometric-Sequences.html#Arithmetic-and-Geometric-Sequences-5-7",
   "type": "Checkpoint",
-  "number": "9.34",
+  "number": "9.35",
   "title": "Practice 6.",
   "body": "Practice 6  Find the 12th term of the arithmetic sequence , , ,  192 "
 },
@@ -39569,7 +39578,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Arithmetic-and-Geometric-Sequences.html#Arithmetic-and-Geometric-Sequences-5-8",
   "type": "Example",
-  "number": "9.35",
+  "number": "9.36",
   "title": "",
   "body": "You deposit $8000 in an account that pays 5% annual interest compounded annually.   Find a formula for the amount of money in the account after years.  How much money will be in the account after 20 years?   Each year, the account balance is multiplied by 1.05. Thus, the annual balances form a geometric sequence whose first term is 8400 and whose common ratio is 1.05. Hence,  We substitute into the formula for the general term found in part (a). After 20 years, there will be $21,226.38 in the account. "
 },
@@ -39578,7 +39587,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Arithmetic-and-Geometric-Sequences.html#Arithmetic-and-Geometric-Sequences-5-9",
   "type": "Checkpoint",
-  "number": "9.36",
+  "number": "9.37",
   "title": "QuickCheck 3.",
   "body": "QuickCheck 3  Fill in the blanks.   The formula for the th term of an arithmetic sequence is  The formula for the th term of a geometric sequence is  "
 },
@@ -39587,7 +39596,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Arithmetic-and-Geometric-Sequences.html#Arithmetic-and-Geometric-Sequences-5-10",
   "type": "Checkpoint",
-  "number": "9.37",
+  "number": "9.38",
   "title": "Practice 7.",
   "body": "Practice 7  Find a recursive definition for the sequence in the previous example, .  , "
 },
@@ -39596,7 +39605,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Arithmetic-and-Geometric-Sequences.html#Arithmetic-and-Geometric-Sequences-5-11",
   "type": "Example",
-  "number": "9.38",
+  "number": "9.39",
   "title": "",
   "body": "Find a nonrecursive definition for each sequence.      From the definition we see that the first few terms of the sequence are 2, 5, 8, and 11. Because each new term is found by adding 3 to the previous term, we see that this is an arithmetic sequence with a common difference of 3. This means that the sequence has the form  The first four terms of this sequence are 2, 6, 18, and 54. Because each new term is found by multiplying the previous term by 3, we see that this is a geometric sequence with a common ratio of 3. This means that the sequence has the form "
 },
@@ -39605,7 +39614,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Arithmetic-and-Geometric-Sequences.html#Arithmetic-and-Geometric-Sequences-5-12",
   "type": "Checkpoint",
-  "number": "9.39",
+  "number": "9.40",
   "title": "Practice 8.",
   "body": "Practice 8  Find a nonrecursive definition for each sequence.   ,  ,     "
 },
@@ -40145,7 +40154,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Sequence-vs-series",
   "type": "Note",
-  "number": "9.40",
+  "number": "9.41",
   "title": "",
   "body": "Although the words \"sequence\" and \"series\" are often used interchangeably in everyday English, they have different meanings in mathematics. A sequence is a list of numbers, whereas a series is a single number obtained by computing a sum. For example, the list of numbers is a sequence. The sum of those five terms is the series  "
 },
@@ -40154,7 +40163,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-2-5",
   "type": "Checkpoint",
-  "number": "9.41",
+  "number": "9.42",
   "title": "QuickCheck 1.",
   "body": "QuickCheck 1  What is the difference between a sequence and a series?   The order of the terms in a series is important, but not in a sequence.  A sequence is a list of numbers, and a series is a single number.\"  A series can be used in applications.  There is no difference; they are the same.  "
 },
@@ -40163,7 +40172,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-2-7",
   "type": "Example",
-  "number": "9.42",
+  "number": "9.43",
   "title": "",
   "body": "Find the series for the sequence with general term .   The first six terms of the sequence are     and Thus,  "
 },
@@ -40172,7 +40181,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-2-8",
   "type": "Checkpoint",
-  "number": "9.43",
+  "number": "9.44",
   "title": "Practice 1.",
   "body": "Practice 1  Find the series for the sequence with general term .  "
 },
@@ -40181,7 +40190,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-3-3",
   "type": "Investigation",
-  "number": "9.44",
+  "number": "9.45",
   "title": "Sum of an Arithmetic Sequence.",
   "body": "Sum of an Arithmetic Sequence  Consider the sum of the first 12 terms of the sequence with general term . That is, In mathematics, as in other fields, making discoveries often depends on looking at familiar objects in a new way.   Let's write the terms of the series in the opposite order:  Now add these two equations term by term, to find  Each term of the sum is the same, namely, 54! (Do you see why?) Also, the term 54 occurs 12 times because we are adding 12 terms of the sequence. We have discoverd that so   Notice that the number 54 is the sum of the first term of the arithmetic series, 5, and the last term, 49. In other words, . This is the key observation we need to produce our formula.  In general, this sum occurs times and results in twice the series we want. Thus, and dividing both sides by 2 gives us the following formula for computing an arithmetic series.  "
 },
@@ -40190,7 +40199,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-3-5",
   "type": "Example",
-  "number": "9.45",
+  "number": "9.46",
   "title": "",
   "body": "Find the sum of the first 15 odd integers.  The odd integers form an arithmetic sequence with first term and common difference 2. Thus, the general term of the sequence is , and we would like to find the series . We begin by finding the last term of the series, . Next we use the formula for with and : "
 },
@@ -40199,7 +40208,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-3-6",
   "type": "Checkpoint",
-  "number": "9.46",
+  "number": "9.47",
   "title": "Practice 2.",
   "body": "Practice 2  Find the sum of the first 100 terms of the sequence .  15,050 "
 },
@@ -40208,7 +40217,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-3-7",
   "type": "Example",
-  "number": "9.47",
+  "number": "9.48",
   "title": "",
   "body": "Arlene starts a part-time job in a print shop at a salary of $800 per month. If she keeps up with the training program her salary will increase by $35 per month. How much will Arlene have earned at the end of the 18-month training program?  Arlene's monthly salary is an arithmetic sequence with and . Thus, the general tern of the sequence is , and we would like to find the series . We begin by finding the last term of the series, . Next we use the formula for with , and . Arlene's total earnings for the 18 months will be $19,755. "
 },
@@ -40217,7 +40226,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-3-8",
   "type": "Checkpoint",
-  "number": "9.48",
+  "number": "9.49",
   "title": "Practice 3.",
   "body": "Practice 3  Arlene from the previous example decides to start a savings account. After her first paycheck, she deposits $50, and plans to increase her deposits by $5 per month. How much will she have in the savings account at the end of the 18-month training program?   $1665 "
 },
@@ -40226,7 +40235,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-4-3",
   "type": "Investigation",
-  "number": "9.49",
+  "number": "9.50",
   "title": "Sum of a Geometric Sequence.",
   "body": "Sum of a Geometric Sequence  We'll compute the sum of the first 9 terms of the geometric sequence with and . Its general term is , or . Then   Instead of writing the terms in the opposite order, as we did for the arithmetic series, this time we will multiply each term of by the common ratio, 3. or  Next we subtract the first equation from the second equation. Most of the terms will cancel out in the subtraction.    Thus so  Notice that the second term of the numerator is (3 in this example) and the first term is or .  Although you might not guess it from this example, the denominator of the expression, 2, is equal to . In general, we can derive the following formula for computing a geometric series.  "
 },
@@ -40235,7 +40244,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-4-5",
   "type": "Checkpoint",
-  "number": "9.50",
+  "number": "9.51",
   "title": "QuickCheck 2.",
   "body": "QuickCheck 2  To find the series for a given sequence, we   Compute the last term of the sequence.  Find the average value of the terms.  Add the terms.  List the terms in the opposite order.  "
 },
@@ -40244,7 +40253,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-4-6",
   "type": "Example",
-  "number": "9.51",
+  "number": "9.52",
   "title": "",
   "body": "Find the sum of the first five terms of the sequence .  The sequence is geometric with . We find by dividing by 5. Thus, the general term of the series is . We use the formula for a geometric series with , We substitute , and . Thus  "
 },
@@ -40253,7 +40262,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-4-7",
   "type": "Checkpoint",
-  "number": "9.52",
+  "number": "9.53",
   "title": "Practice 4.",
   "body": "Practice 4  Find the sum of the first ten terms of the geometric sequence , , .  1593.74 "
 },
@@ -40262,7 +40271,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-4-8",
   "type": "Example",
-  "number": "9.53",
+  "number": "9.54",
   "title": "",
   "body": "Payam's starting salary as an engineer is $60,000 with a 5% annual raise for each of the next five years, depending on suitable progress. If Payam receives each salary increase, how much will he make over the next six years?  Payam's salary is multiplied each year by a factor of 1.05, so its values form a geometric sequence with a common ratio of . The general term of the sequence is . His total income over the six years will be the sum of the first six terms of the sequence. Thus, Payam will earn $408,114.77 over the next six years. "
 },
@@ -40271,7 +40280,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Series.html#Series-4-9",
   "type": "Checkpoint",
-  "number": "9.54",
+  "number": "9.55",
   "title": "Practice 5.",
   "body": "Practice 5  Show that the formula for a geometric series can also be written as  Chomplete the statements.   The sum of the first terms of a geometric series is  We can write as  So the numerator from part (a) can be rewritten as   "
 },
@@ -40667,7 +40676,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-2-3",
   "type": "Note",
-  "number": "9.55",
+  "number": "9.56",
   "title": "",
   "body": "Any letter can be used for the index of summation; and are other common choices. Of course, the letter used for the index of summation does not affect the sum. "
 },
@@ -40676,7 +40685,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-2-4",
   "type": "Example",
-  "number": "9.56",
+  "number": "9.57",
   "title": "",
   "body": "Use sigma notation to represent the sum of the first 20 terms of the sequence  The general term of the sequence is , and the first term is , which we find by letting in the formula for the general term. Thus, "
 },
@@ -40685,7 +40694,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-2-5",
   "type": "Checkpoint",
-  "number": "9.57",
+  "number": "9.58",
   "title": "Practice 1.",
   "body": "Practice 1  Use sigma notation to represent the sum of the first 20 terms of the sequence   "
 },
@@ -40694,7 +40703,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-2-6",
   "type": "Checkpoint",
-  "number": "9.58",
+  "number": "9.59",
   "title": "QuickCheck 1.",
   "body": "QuickCheck 1  What does the notation mean?   List 8 terms of the sequence .  Add the numbers from 1 to 8 and take the reciprocal of the sum.  Add the reciprocals of the numbers from 1 to 8.  Add the first and eighth term of the sequence described.  "
 },
@@ -40712,7 +40721,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-2-8",
   "type": "Note",
-  "number": "9.59",
+  "number": "9.60",
   "title": "",
   "body": "Notice that the series above has five terms, which is one more than the difference of the upper and lower limits of summation, . "
 },
@@ -40721,7 +40730,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-2-10",
   "type": "Example",
-  "number": "9.60",
+  "number": "9.61",
   "title": "",
   "body": "Compute the value of each series.      Because the general term is linear, this is an arithmetic series. By writing out the first few terms of the series, we can verify that the first term of the series is and the common difference is . We also need to know the last term of the series, so we substitute in the general term to find Thus,  The general term of this series is exponential, so the series is geometric. By writing out a few terms of the series, we confirm that the first term of the series is and the common ratio is . The series has 10 terms, from to , so . Finally, we substitute these values into the formula for geometric series to obtain  "
 },
@@ -40730,7 +40739,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-2-11",
   "type": "Checkpoint",
-  "number": "9.61",
+  "number": "9.62",
   "title": "Practice 2.",
   "body": "Practice 2  Compute the value of each series.       3925  111,111,110  "
 },
@@ -40739,7 +40748,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-2-13",
   "type": "Example",
-  "number": "9.62",
+  "number": "9.63",
   "title": "",
   "body": "Compute the value of each series.      Because the general term, , is neither linear nor exponential, we know that the series is not arithmetic or geometric. However, we can expand the series and evaluate it directly.  The general term is the number 5. Because the index runs from 1 to 800, we are adding 800 terms, each of which is 5. Thus "
 },
@@ -40748,7 +40757,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-2-14",
   "type": "Checkpoint",
-  "number": "9.63",
+  "number": "9.64",
   "title": "Practice 3.",
   "body": "Practice 3  Compute the value of each series.         "
 },
@@ -40757,7 +40766,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-2-15",
   "type": "Checkpoint",
-  "number": "9.64",
+  "number": "9.65",
   "title": "QuickCheck 2.",
   "body": "QuickCheck 2  Which of these series is neither arithmetic nor geometric? `      "
 },
@@ -40784,7 +40793,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-3-4",
   "type": "Note",
-  "number": "9.65",
+  "number": "9.66",
   "title": "",
   "body": "Will the partial sums ever be greater than 1? No, because each new term added is half the difference between and 1. "
 },
@@ -40793,7 +40802,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-3-12",
   "type": "Checkpoint",
-  "number": "9.66",
+  "number": "9.67",
   "title": "QuickCheck 3.",
   "body": "QuickCheck 3  Under what circumstances does the series have a finite sum?   If  If  If  If  > "
 },
@@ -40802,7 +40811,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-3-13",
   "type": "Example",
-  "number": "9.67",
+  "number": "9.68",
   "title": "",
   "body": "Make a table showing the first five partial sums of each series. Then use the formula to find the sum, if it exists.       First, we evaluate the general term for and compute the partial sums. For example, and so on. The results, rounded to hundredths, are shown in the table.                  This is an infinite geometric series with and . The series has a sum because . Thus,  We evaluate the general term for and compute the partial sums. For example, and so on. The results, rounded to hundredths, are shown in the table.                  This is a geometric series with and . The infinite series does not have a sum because .  "
 },
@@ -40811,7 +40820,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-3-14",
   "type": "Checkpoint",
-  "number": "9.68",
+  "number": "9.69",
   "title": "Practice 4.",
   "body": "Practice 4  Find the sum, if it exists.      No sum  59  "
 },
@@ -40820,7 +40829,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-4-4",
   "type": "Example",
-  "number": "9.69",
+  "number": "9.70",
   "title": "",
   "body": "Find a common fraction equivalent to .  The decimal can be written as . We will find a fraction equivalent to the repeating decimal and add that to , or . We write as a series: This is an infinite geometric series with first term and common ratio . The sum of the series is given by Finally, we add and to find  "
 },
@@ -40829,7 +40838,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Infinite-Geometric-Series.html#Infinite-Geometric-Series-4-5",
   "type": "Checkpoint",
-  "number": "9.70",
+  "number": "9.71",
   "title": "Practice 5.",
   "body": "Practice 5  Find a common fraction equivalent to .  "
 },
@@ -41387,7 +41396,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-2-2",
   "type": "Investigation",
-  "number": "9.71",
+  "number": "9.72",
   "title": "Powers of Binomials.",
   "body": "Powers of Binomials  In this investigation we will look for patterns in the expansion of . We begin by computing several such powers.  Expand each power and fill in the blanks. Arrange the terms in each expansion in descending powers of .       Hint: Start by writing and use your answer to #3.   Hint: Start by writing and use your answer to #4.   Do you see a relationship between the exponent and the number of terms in the expansion of ? (Notice that for we have , which has one term.) Fill in the table below.     Number of terms  in                     First observation: In general, the expansion of has terms.  Next we'll consider the exponents on and in each term of the expansions. Refer to your expanded powers in parts 1-5, and fill in the next table.     First term of  Last term of  Sum of exponents on and in each term                                 Second observation: In any term of the expansion of , the sum of the exponents on and on is  In fact, we can be more specific in describing the exponents in the expansions. We will use to label the terms in the expansion of , starting with . For example, for we label the terms as follows: . We can make a table showing the exponents on and in each term of :  Case :         Exponent on      Exponent on      Complete the tables shown below for the cases and .  Case :          Exponent on       Exponent on       Case :           Exponent on        Exponent on        Case :            Exponent on         Exponent on         Third observation: The variable factors of the term in the expansion of may be expressed as . (Fill in the correct powers in terms of and for and .)   In the next investigation we will look for patterns in the coefficients of the terms of the expansions.  "
 },
@@ -41396,7 +41405,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-3-3",
   "type": "Example",
-  "number": "9.72",
+  "number": "9.73",
   "title": "",
   "body": "Expand each power of a binomial.      We know from the Investigation that We replace with and with 1 to get   This time we take the expansion from the Investigation and let and .   "
 },
@@ -41405,7 +41414,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-3-4",
   "type": "Checkpoint",
-  "number": "9.73",
+  "number": "9.74",
   "title": "Practice 1.",
   "body": "Practice 1  Expand  "
 },
@@ -41432,7 +41441,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-4-7",
   "type": "Example",
-  "number": "9.74",
+  "number": "9.75",
   "title": "",
   "body": "Use your expansions from the Investigation to evaluate the following binomial coefficients.      is the coefficient of the term containing in the expansion of . Referring to Step 5 in the Investigation, we see that the coefficient of the term is 4. Thus, .  is the coefficient of the term containing in the expansion of . Referring to Step 6 in the Investigation, we see that the coefficient of the term is 10. Thus, . "
 },
@@ -41441,7 +41450,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-4-8",
   "type": "Checkpoint",
-  "number": "9.75",
+  "number": "9.76",
   "title": "Practice 2.",
   "body": "Practice 2  Evaluate the binomial coefficients.      5  1  "
 },
@@ -41450,7 +41459,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-4-9",
   "type": "Investigation",
-  "number": "9.76",
+  "number": "9.77",
   "title": "Pascal’s Triangle.",
   "body": "Pascal's Triangle  To get a clearer picture of the binomial coefficients, consider again the expansions of you calculated in the last Investigation, but this time look only at the numerical coefficients of each term:                             This triangular array of numbers is known as Pascal's triangle . It has many interesting and surprising properties that have been extensively studied. We might first make the following observations.  Each row of Pascal's triangle begins with the number and ends with the number .  The second number and the next-to-last number in the row are .  There is an interesting pattern for the rest of the numbers in each row. Pick any number in the row , and look at the two closest numbers in the previous row. (For example, if you picked 6, the two closest numbers in the previous row are 3 and 3.) Do you see a relationship between the numbers? Try the same thing with several numbers in row to test your theory.  Starting with the row , any number in the triangle (except the first and last 1's in each row) can be found by .  Using your answer to question #3, continue Pascal's triangle to include the row for .  The numbers in Pascal's triangle are the binomial coefficients we have been looking for. Specifically, the number in the position (starting with ) of the row of the triangle is . Thus, we can use the numbers in Pascal's triangle to expand .   Use Pascal's triangle to find the binomial coefficient .  Expand: :  Expand: : . (Hint: Use your answer to #6, replacing by and by .)  Continue Pascal's triangle to include the row for .  "
 },
@@ -41459,7 +41468,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-5-3",
   "type": "Example",
-  "number": "9.77",
+  "number": "9.78",
   "title": "",
   "body": "Find the expanded form of without performing the multiplication.  Next, fill in the blanks with the binomial coefficients from Pascal's triangle. Finally, replace by and replace by , then simplify to find  "
 },
@@ -41468,7 +41477,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-5-4",
   "type": "Checkpoint",
-  "number": "9.78",
+  "number": "9.79",
   "title": "Practice 3.",
   "body": "Practice 3  Expand .    "
 },
@@ -41486,7 +41495,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-6-5",
   "type": "Note",
-  "number": "9.79",
+  "number": "9.80",
   "title": "",
   "body": "The factorial symbol applies only to the variable or number it follows; for example, is not equal to . "
 },
@@ -41495,7 +41504,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-6-6",
   "type": "Example",
-  "number": "9.80",
+  "number": "9.81",
   "title": "",
   "body": "Write each expression in expanded form and simplify.   for  for     "
 },
@@ -41504,7 +41513,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-6-7",
   "type": "Checkpoint",
-  "number": "9.81",
+  "number": "9.82",
   "title": "Practice 4.",
   "body": "Practice 4  Evalute  24 "
 },
@@ -41513,7 +41522,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-6-8",
   "type": "Example",
-  "number": "9.82",
+  "number": "9.83",
   "title": "",
   "body": "Write in factored form, showing the first three factors and the last three factors.  "
 },
@@ -41522,7 +41531,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-6-9",
   "type": "Checkpoint",
-  "number": "9.83",
+  "number": "9.84",
   "title": "Practice 5.",
   "body": "Practice 5  Write the first three factors of        "
 },
@@ -41531,7 +41540,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-6-13",
   "type": "Example",
-  "number": "9.84",
+  "number": "9.85",
   "title": "",
   "body": "Write each expression in expanded form and simplify.        "
 },
@@ -41540,7 +41549,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-6-14",
   "type": "Caution",
-  "number": "9.85",
+  "number": "9.86",
   "title": "",
   "body": "In the previous Example, note that is not equal to . "
 },
@@ -41549,7 +41558,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-6-15",
   "type": "Checkpoint",
-  "number": "9.86",
+  "number": "9.87",
   "title": "Practice 6.",
   "body": "Practice 6  Write in expanded form and simplify.  "
 },
@@ -41558,7 +41567,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-7-4",
   "type": "Example",
-  "number": "9.87",
+  "number": "9.88",
   "title": "",
   "body": "Evaluate each binomial coefficient.        "
 },
@@ -41567,7 +41576,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-7-5",
   "type": "Checkpoint",
-  "number": "9.88",
+  "number": "9.89",
   "title": "Practice 7.",
   "body": "Practice 7  Evaluate the binomial coefficient .  "
 },
@@ -41576,7 +41585,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-7-6",
   "type": "Note",
-  "number": "9.89",
+  "number": "9.90",
   "title": "",
   "body": "You can check that the formula works for when we use . You should find that so the formula correctly gives us the coefficient of in the expansion of . "
 },
@@ -41585,7 +41594,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-7-8",
   "type": "Example",
-  "number": "9.90",
+  "number": "9.91",
   "title": "",
   "body": "Find the coefficient of in the expansion of .  We are simply replacing with and with in the expansion of , so the term containing has and , and its coefficient is . The coefficient of is . "
 },
@@ -41594,7 +41603,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-7-9",
   "type": "Checkpoint",
-  "number": "9.91",
+  "number": "9.92",
   "title": "Practice 8.",
   "body": "Practice 8  Find the coefficient of in the expansion of .  "
 },
@@ -41612,7 +41621,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-8-5",
   "type": "Example",
-  "number": "9.92",
+  "number": "9.93",
   "title": "",
   "body": " Use sigma notation to write the expanded form for .  Find the term containing , and simplify.   We apply the binomial theorem with , replacing by and by , to get  The term containing corresponds to . The term looks like The value of is and . Thus, the term we want is "
 },
@@ -41621,7 +41630,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "The-Binomial-Expansion.html#The-Binomial-Expansion-8-6",
   "type": "Checkpoint",
-  "number": "9.93",
+  "number": "9.94",
   "title": "Practice 9.",
   "body": "Practice 9   Use sigma notation to write the expanded form for .  Find the term containing , and simplify.     "
 },
@@ -42584,7 +42593,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap9-rev-projects.html#chap9-rev-projects-2",
   "type": "Project",
-  "number": "9.94",
+  "number": "9.95",
   "title": "Fish Population.",
   "body": "Fish Population  Here is a simplified model for the growth of a population of fish. The size of the stock is measured by the combined weight of the population, called the biomass. The population begins with two fish, a male and a female, each weighing one unit. The fish grow one unit of mass each year, and die after their third year. Every pair of fish gives birth to a new pair of unit-mass fish each year.   Let and represent the number of one-unit, two-unit, and three-unit fish in the population in year , and let be the total biomass of the stock in year . Complete the table.                                                                Plot the biomass as a function of the year, and connect the data points with a smooth curve.  Write recursive formulas for and , starting with and .  Write a recursive formula for in terms of and . Can you express using only terms of the sequence ?  "
 },
@@ -42593,7 +42602,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap9-rev-projects.html#chap9-rev-projects-3",
   "type": "Project",
-  "number": "9.95",
+  "number": "9.96",
   "title": "A Logistic Model.",
   "body": "A Logistic Model  The model in the previous project is only useful for a limited time, because the fish population cannot continue to grow indefinitely. The model described below is called a logistic model . Suppose a fishery starts with a stock of 20 fish, so . The growth of the population in year is given by and   Make a table showing values of and up to , rounding values of to whole numbers.  Plot the values of . What is the shape of the graph? In what year does the fish population grow the most?  Plot the values of . What is the limiting value of the fish population? Describe the growth of the population. "
 },
@@ -42602,7 +42611,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap9-rev-projects.html#chap9-rev-projects-5",
   "type": "Project",
-  "number": "9.96",
+  "number": "9.97",
   "title": "",
   "body": "In this project we will find a formula for the sum of the arithmetic series This is the sum of the first positive integers.   How many terms are in the series?  If we call this sum , then Rewrite the sum by reversing the order of the terms on the right side of the equation and add the result \"columnwise\" to the equation above. What is the sum of the two numbers in any one column on the right side?  From part (a) you know how many columns there are. Based on that number and your answer to part (b), write an expression for and solve for .  Use your answer from part (c) to write a formula for the sum of the arithmetic series   "
 },
@@ -42611,7 +42620,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap9-rev-projects.html#chap9-rev-projects-6",
   "type": "Project",
-  "number": "9.97",
+  "number": "9.98",
   "title": "",
   "body": "In this problem we will find a formula for the sum of an arithmetic series when we are given the first term the last term , the common difference and the number of terms .   If we call the sum , then Rewrite the sum by reversing the order of the terms on the right side of the equation and add the result \"columnwise\" to the equation above. What is the sum of the two numbers in any one column on the right side?  You know that the original series has terms. Based on your answer to part (a), write an expression for and solve for .  Use your answer from part (c) to write a formula for the sum of an arithmetic series when we are given the first term the last term , the common difference and the number of terms .  "
 },
@@ -42620,7 +42629,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap9-rev-projects.html#chap9-rev-projects-7",
   "type": "Project",
-  "number": "9.98",
+  "number": "9.99",
   "title": "",
   "body": "In this problem we will find a formula for the sum of a geometric series where is an arbitrary constant.   What is the common ratio of consecutive terms?  If we call the sum , then Multiply both sides of the equation by the common ratio. What is the result?  Subtract your last equation from the equation for given above and simplify. What is the result?  Starting with your answer to part (c), solve for . (Hint: Start by factoring out on the left side of the equation.)  Use your answer from part (d) to write a formula for .  "
 },
@@ -42629,7 +42638,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap9-rev-projects.html#chap9-rev-projects-8",
   "type": "Project",
-  "number": "9.99",
+  "number": "9.100",
   "title": "",
   "body": "In this problem we will find a formula for the sum of a geometric series where and are arbitrary constants   What is the common ratio of consecutive terms?  If we call this sum , then Multiply both sides of the equation by the common ratio. What is the result?  Subtract your last equation from the equation for given above, simplify, and factor out on the left side of the equation and on the right. What is the result?  Starting with your answer to part (c), solve for .  Use your answer from part (d) to write a formula for .  "
 },
@@ -42638,7 +42647,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap9-rev-projects.html#chap9-rev-projects-9",
   "type": "Project",
-  "number": "9.100",
+  "number": "9.101",
   "title": "",
   "body": "In this problem we will find a formula for the sum of an arithmetic series when we are given the first term , the common difference , and the number of terms , but we are not given the last term.   Because the common difference is , when we add to a term we get the next term. The first term is , so the second term is , and the third term is . How can you express the third term? How can you express the ninth term?  How can you express the th (or last) term of the series in terms of , , and ?  Now you know the first term , the last term , the common difference , and the number of terms . Find a formula for the value of the series.  "
 },
@@ -42647,7 +42656,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap9-rev-projects.html#chap9-rev-projects-10",
   "type": "Project",
-  "number": "9.101",
+  "number": "9.102",
   "title": "",
   "body": "In this problem we will find a formula for the sum of a geometric series where and are arbitrary constants. and are positive integers with .   What is the common ratio of consecutive terms?  If we call this sum , then Multiply both sides of the equation by the common ratio. What is the result?  Subtract your last equation from the equation for given above, simplify, and factor out on the left side of the equation and on the right. What is the result?  Starting with your answer to part (c), solve for .  Use your answer from part (d) to write a formula for the value of the geometric series  "
 },
@@ -42656,7 +42665,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "chap9-rev-projects.html#chap9-rev-projects-11",
   "type": "Project",
-  "number": "9.102",
+  "number": "9.103",
   "title": "Other Properties of Pascal’s Triangle.",
   "body": "Other Properties of Pascal's Triangle  Pascal's triangle has other interesting properties besides providing the binomial coefficients.   Add up the numbers in each row of your Pascal's triangle and fill in the table.    Row  Sum of Entries                        The sum of the entries in row of Pascal's triangle is .  Now add entries of Pascal's triangle along the diagonal lines indicated below. Fill in two more rows of Pascal's triangle and find two more diagonal sums.  Pascals triangle  Write the sequence of numbers obtained by taking sums along the diagonal lines. What is the name of this sequence?   The binomial coefficient also gives the number of different ways you can choose distinct items from a set of items. Finding these numbers is important in determining the probability that certain events will occur.  Find the number of different choices you can make for a four-flavor ice cream sundae if there are six flavors to choose from. (Caution: When you are deciding which entry in the row corresponds to , remember that the left-most entry corresponds to .)  How many ways can you choose a debate team of three members from a debate club of 5 members?  Evaluate the series .  (Hint: This is the sum of all the binomial coefficients in the expansion of . What did you learn in Step 2 about the sum of the terms in a row of Pascal's triangle?)  Evaluate the series .  How many ways can you choose 6 objects from a set of 49? (This is the number of possible choices in a lottery where you pick 6 numbers from 1 to 49.)  How many ways can you choose 5 cards out of a deck of 52 distinct cards? (This is the number of different poker hands.)  "
 },
